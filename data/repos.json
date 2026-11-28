@@ -1,8 +1,745 @@
 {
- "date": "2026-11-27",
- "generated": "2026-11-27T14:00+00:00",
+ "date": "2026-11-28",
+ "generated": "2026-11-28T13:02+00:00",
  "model": "",
  "items": [
+  {
+   "full": "convex/convex-backend-skill",
+   "url": "https://github.com/convex/convex-backend-skill",
+   "desc": "Convex backend skill for building reactive, type-safe, production-grade backends",
+   "lang": "JavaScript",
+   "stars": 12,
+   "forks": 8,
+   "growth": 0.0,
+   "hn_points": 325,
+   "hn_comments": 106,
+   "hn_url": "https://news.ycombinator.com/item?id=50669765",
+   "topics": [],
+   "created": "2026-05-16",
+   "pushed": "2026-11-28",
+   "license": "",
+   "homepage": "https://convex.dev",
+   "src": [
+    "hn"
+   ],
+   "buzz": 9.326,
+   "first_seen": "2026-11-28",
+   "downloads": 0,
+   "score": 100.0
+  },
+  {
+   "full": "trustno1-coder/VIctory-NVIDIA",
+   "url": "https://github.com/trustno1-coder/VIctory-NVIDIA",
+   "desc": "VIctory (Xbox Series compatibility layer) tuned for NVIDIA RTX cards: Series X at 2560x1440 with DLSS, about 26-30 fps on an RTX 5070, DLSS frame generation 2x-6x, an F1 settings menu and F3 stats panel, open water without dark blocks. Built on many repos combined into one. No game files or NVIDIA files included.",
+   "lang": "Rust",
+   "stars": 5256,
+   "forks": 1840,
+   "growth": 1752.0,
+   "hn_points": 0,
+   "hn_comments": 0,
+   "hn_url": "",
+   "topics": [
+    "compatibility-layer",
+    "directx-12",
+    "dlss",
+    "frame-generation",
+    "nvidia",
+    "rust"
+   ],
+   "created": "2026-11-25",
+   "pushed": "2026-11-28",
+   "license": "GPL-3.0",
+   "homepage": "",
+   "src": [
+    "új"
+   ],
+   "buzz": 9.183,
+   "first_seen": "2026-11-28",
+   "downloads": 115653,
+   "score": 98.5
+  },
+  {
+   "full": "milind-soni/OpenMausBot",
+   "url": "https://github.com/milind-soni/OpenMausBot",
+   "desc": "Open-source Grok Bot alternative with a virtual machine that bots can use",
+   "lang": "TypeScript",
+   "stars": 28691,
+   "forks": 4091,
+   "growth": 723.2,
+   "hn_points": 0,
+   "hn_comments": 0,
+   "hn_url": "",
+   "topics": [
+    "ai-agents",
+    "claude-code",
+    "codex",
+    "computer-use",
+    "docker",
+    "electron"
+   ],
+   "created": "2026-08-11",
+   "pushed": "2026-11-28",
+   "license": "Apache-2.0",
+   "homepage": "https://www.mausbot.com/",
+   "src": [],
+   "buzz": 8.638,
+   "first_seen": "2026-11-28",
+   "downloads": 1181347,
+   "score": 92.6
+  },
+  {
+   "full": "flint63-code/gitdesk-windows",
+   "url": "https://github.com/flint63-code/gitdesk-windows",
+   "desc": "Free open-source Git GUI client for Windows with visual commit history, branch management, SSH, Git LFS and more.",
+   "lang": "C#",
+   "stars": 1248,
+   "forks": 0,
+   "growth": 1248.0,
+   "hn_points": 0,
+   "hn_comments": 0,
+   "hn_url": "",
+   "topics": [
+    "bitbucket",
+    "cross-platform",
+    "desktop",
+    "developer-tools",
+    "dotnet",
+    "git"
+   ],
+   "created": "2026-11-27",
+   "pushed": "2026-11-27",
+   "license": "MIT",
+   "homepage": "",
+   "src": [
+    "új"
+   ],
+   "buzz": 8.556,
+   "first_seen": "2026-11-28",
+   "downloads": 14,
+   "score": 91.7
+  },
+  {
+   "full": "riveran0226/windows-explorer-blur-mica",
+   "url": "https://github.com/riveran0226/windows-explorer-blur-mica",
+   "desc": "Free Windows 10 & 11 Explorer customization tool for Acrylic, Mica, transparency and background blur effects.",
+   "lang": "C++",
+   "stars": 1246,
+   "forks": 0,
+   "growth": 1246.0,
+   "hn_points": 0,
+   "hn_comments": 0,
+   "hn_url": "",
+   "topics": [
+    "acrylic",
+    "blur",
+    "cpp",
+    "customization",
+    "dark-mode",
+    "desktop"
+   ],
+   "created": "2026-11-27",
+   "pushed": "2026-11-27",
+   "license": "MIT",
+   "homepage": "",
+   "src": [
+    "új"
+   ],
+   "buzz": 8.554,
+   "first_seen": "2026-11-28",
+   "downloads": 13,
+   "score": 91.7
+  },
+  {
+   "full": "mist-8659/windows-mouse-keyboard-sharing-kvm",
+   "url": "https://github.com/mist-8659/windows-mouse-keyboard-sharing-kvm",
+   "desc": "Free open-source KVM software to share one keyboard and mouse across multiple Windows, macOS and Linux computers.",
+   "lang": "C++",
+   "stars": 1243,
+   "forks": 0,
+   "growth": 1243.0,
+   "hn_points": 0,
+   "hn_comments": 0,
+   "hn_url": "",
+   "topics": [
+    "c-plus-plus",
+    "clipboard",
+    "cross-platform",
+    "desktop",
+    "desktop-app",
+    "input-sharing"
+   ],
+   "created": "2026-11-27",
+   "pushed": "2026-11-27",
+   "license": "MIT",
+   "homepage": "",
+   "src": [
+    "új"
+   ],
+   "buzz": 8.551,
+   "first_seen": "2026-11-28",
+   "downloads": 10,
+   "score": 91.7
+  },
+  {
+   "full": "nocta1554/windows-video-downloader-gui",
+   "url": "https://github.com/nocta1554/windows-video-downloader-gui",
+   "desc": "Free open-source Windows video downloader GUI for YouTube and 1,000+ websites, powered by yt-dlp.",
+   "lang": "C++",
+   "stars": 1238,
+   "forks": 0,
+   "growth": 1238.0,
+   "hn_points": 0,
+   "hn_comments": 0,
+   "hn_url": "",
+   "topics": [
+    "audio",
+    "c-plus-plus",
+    "desktop-application",
+    "downloader",
+    "graphical-interface",
+    "gui"
+   ],
+   "created": "2026-11-27",
+   "pushed": "2026-11-27",
+   "license": "MIT",
+   "homepage": "",
+   "src": [
+    "új"
+   ],
+   "buzz": 8.546,
+   "first_seen": "2026-11-28",
+   "downloads": 9,
+   "score": 91.6
+  },
+  {
+   "full": "hollow-445/windows-keyboard-manager",
+   "url": "https://github.com/hollow-445/windows-keyboard-manager",
+   "desc": "Free open-source keyboard remapping software for Windows with custom layouts, programmable keys, layers and tap-hold actions.",
+   "lang": "Haskell",
+   "stars": 1233,
+   "forks": 0,
+   "growth": 1233.0,
+   "hn_points": 0,
+   "hn_comments": 0,
+   "hn_url": "",
+   "topics": [
+    "automation",
+    "configuration",
+    "cross-platform",
+    "customization",
+    "desktop",
+    "haskell"
+   ],
+   "created": "2026-11-27",
+   "pushed": "2026-11-27",
+   "license": "MIT",
+   "homepage": "",
+   "src": [
+    "új"
+   ],
+   "buzz": 8.542,
+   "first_seen": "2026-11-28",
+   "downloads": 11,
+   "score": 91.6
+  },
+  {
+   "full": "Quill400/windows-image-viewer",
+   "url": "https://github.com/Quill400/windows-image-viewer",
+   "desc": "Fast, free Windows image viewer with photo browsing, editing, folder management, and optional video playback.",
+   "lang": "C++",
+   "stars": 1227,
+   "forks": 0,
+   "growth": 1227.0,
+   "hn_points": 0,
+   "hn_comments": 0,
+   "hn_url": "",
+   "topics": [
+    "c-plus-plus",
+    "cross-platform",
+    "desktop-application",
+    "image-browser",
+    "image-editor",
+    "image-processing"
+   ],
+   "created": "2026-11-27",
+   "pushed": "2026-11-27",
+   "license": "MIT",
+   "homepage": "",
+   "src": [
+    "új"
+   ],
+   "buzz": 8.536,
+   "first_seen": "2026-11-28",
+   "downloads": 13,
+   "score": 91.5
+  },
+  {
+   "full": "quartzdev666/windows-pdf-editor",
+   "url": "https://github.com/quartzdev666/windows-pdf-editor",
+   "desc": "Free open-source Windows PDF editor to merge, split, rotate, crop, reorder and organize PDF pages with a visual interface.",
+   "lang": "Python",
+   "stars": 1226,
+   "forks": 0,
+   "growth": 1226.0,
+   "hn_points": 0,
+   "hn_comments": 0,
+   "hn_url": "",
+   "topics": [
+    "desktop-application",
+    "document-editor",
+    "document-management",
+    "gtk",
+    "gtk3",
+    "linux"
+   ],
+   "created": "2026-11-27",
+   "pushed": "2026-11-27",
+   "license": "MIT",
+   "homepage": "",
+   "src": [
+    "új"
+   ],
+   "buzz": 8.535,
+   "first_seen": "2026-11-28",
+   "downloads": 10,
+   "score": 91.5
+  },
+  {
+   "full": "Riven-639/windows-dwm-blur-glass-customizer",
+   "url": "https://github.com/Riven-639/windows-dwm-blur-glass-customizer",
+   "desc": "Free Windows 10 & 11 DWM customization tool for Aero, Acrylic, Mica, blur and transparent title bar effects.",
+   "lang": "C++",
+   "stars": 1222,
+   "forks": 0,
+   "growth": 1222.0,
+   "hn_points": 0,
+   "hn_comments": 0,
+   "hn_url": "",
+   "topics": [
+    "acrylic",
+    "aero",
+    "aeroglass",
+    "blur",
+    "c",
+    "desktop"
+   ],
+   "created": "2026-11-27",
+   "pushed": "2026-11-27",
+   "license": "MIT",
+   "homepage": "",
+   "src": [
+    "új"
+   ],
+   "buzz": 8.531,
+   "first_seen": "2026-11-28",
+   "downloads": 12,
+   "score": 91.5
+  },
+  {
+   "full": "Loris-593/notebook-fan-control-windows",
+   "url": "https://github.com/Loris-593/notebook-fan-control-windows",
+   "desc": "Free open-source Windows laptop fan control software with custom cooling profiles and notebook temperature management.",
+   "lang": "C#",
+   "stars": 1219,
+   "forks": 0,
+   "growth": 1219.0,
+   "hn_points": 0,
+   "hn_comments": 0,
+   "hn_url": "",
+   "topics": [
+    "c-sharp",
+    "computer",
+    "desktop-application",
+    "dotnet",
+    "fan-control",
+    "fan-speed-control"
+   ],
+   "created": "2026-11-27",
+   "pushed": "2026-11-27",
+   "license": "MIT",
+   "homepage": "",
+   "src": [
+    "új"
+   ],
+   "buzz": 8.528,
+   "first_seen": "2026-11-28",
+   "downloads": 12,
+   "score": 91.4
+  },
+  {
+   "full": "Leaf82770/windows-mica-backdrop-customizer",
+   "url": "https://github.com/Leaf82770/windows-mica-backdrop-customizer",
+   "desc": "Free Windows 11 desktop app to customize Mica, Acrylic, and system backdrop effects for Win32 applications.",
+   "lang": "C#",
+   "stars": 1217,
+   "forks": 0,
+   "growth": 1217.0,
+   "hn_points": 0,
+   "hn_comments": 0,
+   "hn_url": "",
+   "topics": [
+    "acrylic",
+    "backdrop",
+    "customization",
+    "desktop",
+    "desktop-app",
+    "dotnet"
+   ],
+   "created": "2026-11-27",
+   "pushed": "2026-11-27",
+   "license": "MIT",
+   "homepage": "",
+   "src": [
+    "új"
+   ],
+   "buzz": 8.526,
+   "first_seen": "2026-11-28",
+   "downloads": 10,
+   "score": 91.4
+  },
+  {
+   "full": "Codelab781/windows-clipboard-sync-manager",
+   "url": "https://github.com/Codelab781/windows-clipboard-sync-manager",
+   "desc": "Free open-source clipboard manager for Windows with cross-device sync, clipboard history, and text, image & file sharing.",
+   "lang": "C#",
+   "stars": 1214,
+   "forks": 0,
+   "growth": 1214.0,
+   "hn_points": 0,
+   "hn_comments": 0,
+   "hn_url": "",
+   "topics": [
+    "avalonia",
+    "clipboard",
+    "clipboard-history",
+    "clipboard-manager",
+    "clipboard-sharing",
+    "clipboard-sync"
+   ],
+   "created": "2026-11-27",
+   "pushed": "2026-11-27",
+   "license": "MIT",
+   "homepage": "",
+   "src": [
+    "új"
+   ],
+   "buzz": 8.523,
+   "first_seen": "2026-11-28",
+   "downloads": 19,
+   "score": 91.4
+  },
+  {
+   "full": "Ash793318/windows-hardware-monitor",
+   "url": "https://github.com/Ash793318/windows-hardware-monitor",
+   "desc": "Free open-source Windows hardware monitoring app for CPU, GPU, RAM, SSD temperatures, fan speeds and system performance.",
+   "lang": "C#",
+   "stars": 1151,
+   "forks": 0,
+   "growth": 1151.0,
+   "hn_points": 0,
+   "hn_comments": 0,
+   "hn_url": "",
+   "topics": [
+    "cpu",
+    "desktop",
+    "desktop-application",
+    "dotnet",
+    "free",
+    "gpu"
+   ],
+   "created": "2026-11-27",
+   "pushed": "2026-11-27",
+   "license": "MIT",
+   "homepage": "",
+   "src": [
+    "új"
+   ],
+   "buzz": 8.459,
+   "first_seen": "2026-11-28",
+   "downloads": 11,
+   "score": 90.7
+  },
+  {
+   "full": "leaf7684/windows-modern-media-player",
+   "url": "https://github.com/leaf7684/windows-modern-media-player",
+   "desc": "Free open-source Windows media player with VLC playback, video streaming, subtitles and picture-in-picture.",
+   "lang": "C#",
+   "stars": 1138,
+   "forks": 0,
+   "growth": 1138.0,
+   "hn_points": 0,
+   "hn_comments": 0,
+   "hn_url": "",
+   "topics": [
+    "audio-player",
+    "chromecast",
+    "csharp",
+    "desktop-app",
+    "dotnet",
+    "libvlc"
+   ],
+   "created": "2026-11-27",
+   "pushed": "2026-11-27",
+   "license": "MIT",
+   "homepage": "",
+   "src": [
+    "új"
+   ],
+   "buzz": 8.445,
+   "first_seen": "2026-11-28",
+   "downloads": 13,
+   "score": 90.6
+  },
+  {
+   "full": "Red2076-arch/waifu2x-image-upscaler-windows",
+   "url": "https://github.com/Red2076-arch/waifu2x-image-upscaler-windows",
+   "desc": "Free AI image upscaler and photo denoiser for Windows powered by Vulkan GPU acceleration and ncnn neural networks.",
+   "lang": "C++",
+   "stars": 1116,
+   "forks": 0,
+   "growth": 1116.0,
+   "hn_points": 0,
+   "hn_comments": 0,
+   "hn_url": "",
+   "topics": [
+    "amd",
+    "artificial-intelligence",
+    "computer-vision",
+    "deep-learning",
+    "denoising",
+    "gpu"
+   ],
+   "created": "2026-11-27",
+   "pushed": "2026-11-27",
+   "license": "MIT",
+   "homepage": "",
+   "src": [
+    "új"
+   ],
+   "buzz": 8.422,
+   "first_seen": "2026-11-28",
+   "downloads": 16,
+   "score": 90.3
+  },
+  {
+   "full": "ProjectLeonida/mandy",
+   "url": "https://github.com/ProjectLeonida/mandy",
+   "desc": "A continuation of Leonida, the Xbox > PC port interface for GTA VI",
+   "lang": "Python",
+   "stars": 3113,
+   "forks": 673,
+   "growth": 622.6,
+   "hn_points": 0,
+   "hn_comments": 0,
+   "hn_url": "",
+   "topics": [],
+   "created": "2026-11-23",
+   "pushed": "2026-11-28",
+   "license": "GPL-3.0",
+   "homepage": "https://leonida.now",
+   "src": [
+    "új"
+   ],
+   "buzz": 8.044,
+   "first_seen": "2026-11-28",
+   "downloads": 0,
+   "score": 86.3
+  },
+  {
+   "full": "skeeto/prospero",
+   "url": "https://github.com/skeeto/prospero",
+   "desc": "Prospero coding harness",
+   "lang": "C++",
+   "stars": 292,
+   "forks": 23,
+   "growth": 0.0,
+   "hn_points": 81,
+   "hn_comments": 34,
+   "hn_url": "https://news.ycombinator.com/item?id=50671275",
+   "topics": [],
+   "created": "2026-10-21",
+   "pushed": "2026-11-28",
+   "license": "Unlicense",
+   "homepage": "https://skeeto.itch.io/prospero",
+   "src": [
+    "hn"
+   ],
+   "buzz": 7.846,
+   "first_seen": "2026-11-28",
+   "downloads": 693,
+   "score": 84.1
+  },
+  {
+   "full": "DeadInternetStudios/100x-engineer-skill",
+   "url": "https://github.com/DeadInternetStudios/100x-engineer-skill",
+   "desc": "100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code",
+   "lang": "JavaScript",
+   "stars": 1391,
+   "forks": 218,
+   "growth": 278.2,
+   "hn_points": 0,
+   "hn_comments": 0,
+   "hn_url": "",
+   "topics": [
+    "agent-skills",
+    "ai-agents",
+    "claude-code",
+    "codex",
+    "cursor",
+    "formal-verification"
+   ],
+   "created": "2026-11-23",
+   "pushed": "2026-11-28",
+   "license": "MIT",
+   "homepage": "",
+   "src": [
+    "új"
+   ],
+   "buzz": 7.08,
+   "first_seen": "2026-11-28",
+   "downloads": 162,
+   "score": 75.9
+  },
+  {
+   "full": "NYLLON-SOFTWARE/SignuDoc",
+   "url": "https://github.com/NYLLON-SOFTWARE/SignuDoc",
+   "desc": "Open-source document signature platform. Not affiliated with DocuSign. ",
+   "lang": "TypeScript",
+   "stars": 3639,
+   "forks": 779,
+   "growth": 197.0,
+   "hn_points": 0,
+   "hn_comments": 0,
+   "hn_url": "",
+   "topics": [],
+   "created": "2026-03-26",
+   "pushed": "2026-11-27",
+   "license": "MIT",
+   "homepage": "",
+   "src": [
+    "trending"
+   ],
+   "buzz": 6.928,
+   "first_seen": "2026-11-28",
+   "downloads": 334,
+   "score": 74.3
+  },
+  {
+   "full": "unslothai/unsloth",
+   "url": "https://github.com/unslothai/unsloth",
+   "desc": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen3.8, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+   "lang": "Python",
+   "stars": 80411,
+   "forks": 7507,
+   "growth": 55.6,
+   "hn_points": 0,
+   "hn_comments": 0,
+   "hn_url": "",
+   "topics": [
+    "agent",
+    "ai",
+    "chatgpt",
+    "deepseek",
+    "fine-tuning",
+    "gemma"
+   ],
+   "created": "2023-11-29",
+   "pushed": "2026-11-28",
+   "license": "Apache-2.0",
+   "homepage": "https://unsloth.ai/docs",
+   "src": [],
+   "buzz": 6.295,
+   "first_seen": "2026-11-28",
+   "downloads": 1770435,
+   "score": 67.5
+  },
+  {
+   "full": "QuantumNous/new-api",
+   "url": "https://github.com/QuantumNous/new-api",
+   "desc": "Open-source AI gateway. Self-hosted LLM gateway with OpenAI-, Claude- and Gemini-compatible APIs, model routing, access control, usage tracking and cost accounting.",
+   "lang": "Go",
+   "stars": 52674,
+   "forks": 12899,
+   "growth": 57.4,
+   "hn_points": 0,
+   "hn_comments": 0,
+   "hn_url": "",
+   "topics": [
+    "ai-gateway",
+    "api-management",
+    "claude",
+    "deepseek",
+    "gemini",
+    "llm-gateway"
+   ],
+   "created": "2023-11-10",
+   "pushed": "2026-11-27",
+   "license": "AGPL-3.0",
+   "homepage": "https://www.newapi.ai",
+   "src": [],
+   "buzz": 6.242,
+   "first_seen": "2026-11-28",
+   "downloads": 57548,
+   "score": 66.9
+  },
+  {
+   "full": "shanraisshan/claude-code-best-practice",
+   "url": "https://github.com/shanraisshan/claude-code-best-practice",
+   "desc": "from vibe coding to agentic engineering - practice makes claude perfect",
+   "lang": "HTML",
+   "stars": 69474,
+   "forks": 6889,
+   "growth": 39.3,
+   "hn_points": 0,
+   "hn_comments": 0,
+   "hn_url": "",
+   "topics": [
+    "agentic-ai",
+    "agentic-coding",
+    "agentic-engineering",
+    "agentic-workflow",
+    "ai",
+    "ai-agents"
+   ],
+   "created": "2025-10-31",
+   "pushed": "2026-11-28",
+   "license": "MIT",
+   "homepage": "https://linkedin.com/in/shanraisshan",
+   "src": [],
+   "buzz": 5.926,
+   "first_seen": "2026-11-28",
+   "downloads": 0,
+   "score": 63.5
+  },
+  {
+   "full": "dgtlmoon/changedetection.io",
+   "url": "https://github.com/dgtlmoon/changedetection.io",
+   "desc": "Best and simplest tool for website change detection, web page monitoring, and website change alerts. Perfect for tracking content changes, price drops, restock alerts, and website defacement monitoring— MCP included! all for free or enjoy our SaaS plan!",
+   "lang": "Python",
+   "stars": 36107,
+   "forks": 2279,
+   "growth": 40.0,
+   "hn_points": 0,
+   "hn_comments": 0,
+   "hn_url": "",
+   "topics": [
+    "back-in-stock",
+    "change-alert",
+    "change-detection",
+    "change-monitoring",
+    "monitoring",
+    "notifications"
+   ],
+   "created": "2021-01-27",
+   "pushed": "2026-11-27",
+   "license": "Apache-2.0",
+   "homepage": "https://changedetection.io",
+   "src": [],
+   "buzz": 5.812,
+   "first_seen": "2026-11-28",
+   "downloads": 0,
+   "score": 62.3
+  },
   {
    "full": "gary23w/f-ck_data_brokers",
    "url": "https://github.com/gary23w/f-ck_data_brokers",
@@ -33,7 +770,8 @@
    "buzz": 15.644,
    "first_seen": "2026-11-27",
    "downloads": 0,
-   "score": 100.0
+   "score": 100.0,
+   "old": true
   },
   {
    "full": "antonpictures/youtube-punisher",
@@ -65,7 +803,8 @@
    "buzz": 14.955,
    "first_seen": "2026-11-27",
    "downloads": 0,
-   "score": 95.6
+   "score": 95.6,
+   "old": true
   },
   {
    "full": "openai/math",
@@ -89,7 +828,8 @@
    "buzz": 14.177,
    "first_seen": "2026-11-27",
    "downloads": 0,
-   "score": 90.6
+   "score": 90.6,
+   "old": true
   },
   {
    "full": "samueleverett01/bss-permanent-separations",
@@ -114,7 +854,8 @@
    "buzz": 11.423,
    "first_seen": "2026-11-27",
    "downloads": 0,
-   "score": 73.0
+   "score": 73.0,
+   "old": true
   },
   {
    "full": "obra/superpowers",
@@ -145,7 +886,8 @@
    "buzz": 9.361,
    "first_seen": "2026-11-27",
    "downloads": 0,
-   "score": 59.8
+   "score": 59.8,
+   "old": true
   },
   {
    "full": "eisenzopf/rvoip",
@@ -176,7 +918,8 @@
    "buzz": 8.616,
    "first_seen": "2026-11-27",
    "downloads": 155,
-   "score": 55.1
+   "score": 55.1,
+   "old": true
   },
   {
    "full": "Pixel679-cmyk/windows-titlebar-blur-customizer",
@@ -207,7 +950,8 @@
    "buzz": 8.366,
    "first_seen": "2026-11-27",
    "downloads": 19,
-   "score": 53.5
+   "score": 53.5,
+   "old": true
   },
   {
    "full": "nexu-io/opengame",
@@ -238,7 +982,8 @@
    "buzz": 8.329,
    "first_seen": "2026-11-27",
    "downloads": 0,
-   "score": 53.2
+   "score": 53.2,
+   "old": true
   },
   {
    "full": "rxliuli/sim-drop",
@@ -263,7 +1008,8 @@
    "buzz": 8.066,
    "first_seen": "2026-11-27",
    "downloads": 39,
-   "score": 51.6
+   "score": 51.6,
+   "old": true
   },
   {
    "full": "superdesigndev/treg",
@@ -294,7 +1040,8 @@
    "buzz": 8.054,
    "first_seen": "2026-11-27",
    "downloads": 17621,
-   "score": 51.5
+   "score": 51.5,
+   "old": true
   },
   {
    "full": "DoubleGhosty/cool_fox",
@@ -318,7 +1065,8 @@
    "buzz": 8.036,
    "first_seen": "2026-11-27",
    "downloads": 0,
-   "score": 51.4
+   "score": 51.4,
+   "old": true
   },
   {
    "full": "Reukix/Reloc",
@@ -342,7 +1090,8 @@
    "buzz": 7.881,
    "first_seen": "2026-11-27",
    "downloads": 5017,
-   "score": 50.4
+   "score": 50.4,
+   "old": true
   },
   {
    "full": "0x1A6C1A9Y/focus-clock",
@@ -366,7 +1115,8 @@
    "buzz": 7.572,
    "first_seen": "2026-11-27",
    "downloads": 0,
-   "score": 48.4
+   "score": 48.4,
+   "old": true
   },
   {
    "full": "cursor/plugins",
@@ -390,7 +1140,8 @@
    "buzz": 7.473,
    "first_seen": "2026-11-27",
    "downloads": 0,
-   "score": 47.8
+   "score": 47.8,
+   "old": true
   },
   {
    "full": "ZigZagBoi1/ScarlettPort",
@@ -421,7 +1172,8 @@
    "buzz": 7.181,
    "first_seen": "2026-11-27",
    "downloads": 13573,
-   "score": 45.9
+   "score": 45.9,
+   "old": true
   },
   {
    "full": "Moh4696/inkworks-skill",
@@ -452,7 +1204,8 @@
    "buzz": 6.799,
    "first_seen": "2026-11-27",
    "downloads": 0,
-   "score": 43.5
+   "score": 43.5,
+   "old": true
   },
   {
    "full": "zortos293/XSEmu",
@@ -483,7 +1236,8 @@
    "buzz": 6.679,
    "first_seen": "2026-11-27",
    "downloads": 2048,
-   "score": 42.7
+   "score": 42.7,
+   "old": true
   },
   {
    "full": "ProjectLeonidaL/leonida",
@@ -514,7 +1268,8 @@
    "buzz": 6.437,
    "first_seen": "2026-11-27",
    "downloads": 0,
-   "score": 41.1
+   "score": 41.1,
+   "old": true
   },
   {
    "full": "peak85-sketch/stardew-valley-mod-manager",
@@ -545,7 +1300,8 @@
    "buzz": 6.101,
    "first_seen": "2026-11-27",
    "downloads": 22,
-   "score": 39.0
+   "score": 39.0,
+   "old": true
   },
   {
    "full": "flutter/flutter",
@@ -574,7 +1330,8 @@
    "buzz": 6.014,
    "first_seen": "2026-11-27",
    "downloads": 0,
-   "score": 38.4
+   "score": 38.4,
+   "old": true
   },
   {
    "full": "Developer-Y/cs-video-courses",
@@ -603,7 +1360,8 @@
    "buzz": 5.893,
    "first_seen": "2026-11-27",
    "downloads": 0,
-   "score": 37.7
+   "score": 37.7,
+   "old": true
   },
   {
    "full": "samuelgursky/davinci-resolve-mcp",
@@ -634,7 +1392,8 @@
    "buzz": 5.885,
    "first_seen": "2026-11-27",
    "downloads": 0,
-   "score": 37.6
+   "score": 37.6,
+   "old": true
   },
   {
    "full": "tianma-if/edgeever",
@@ -665,7 +1424,8 @@
    "buzz": 5.717,
    "first_seen": "2026-11-27",
    "downloads": 55584,
-   "score": 36.5
+   "score": 36.5,
+   "old": true
   },
   {
    "full": "sxyazi/yazi",
@@ -694,7 +1454,8 @@
    "buzz": 5.504,
    "first_seen": "2026-11-27",
    "downloads": 692683,
-   "score": 35.2
+   "score": 35.2,
+   "old": true
   },
   {
    "full": "DioxusLabs/dioxus",
@@ -723,7 +1484,8 @@
    "buzz": 5.064,
    "first_seen": "2026-11-27",
    "downloads": 309540,
-   "score": 32.4
+   "score": 32.4,
+   "old": true
   },
   {
    "full": "lsernau/grh-lean",
@@ -2216,719 +2978,6 @@
    "first_seen": "2026-11-25",
    "downloads": 48804,
    "score": 36.4,
-   "old": true
-  },
-  {
-   "full": "mikuta0407/win4wine",
-   "url": "https://github.com/mikuta0407/win4wine",
-   "desc": "Windows XP の Explorer を Wine 上で Linux のデスクトップシェルとして動かす / Run Windows XP's shell as the Linux desktop on Wine",
-   "lang": "Python",
-   "stars": 339,
-   "forks": 11,
-   "growth": 149.0,
-   "hn_points": 242,
-   "hn_comments": 125,
-   "hn_url": "https://news.ycombinator.com/item?id=50610743",
-   "topics": [],
-   "created": "2026-10-11",
-   "pushed": "2026-10-22",
-   "license": "LGPL-2.1",
-   "homepage": "",
-   "src": [
-    "hn"
-   ],
-   "buzz": 14.703,
-   "first_seen": "2026-11-24",
-   "downloads": 0,
-   "score": 100.0,
-   "old": true
-  },
-  {
-   "full": "glushchenko/fsnotes",
-   "url": "https://github.com/glushchenko/fsnotes",
-   "desc": "Fast Markdown note-taking app for Mac and iPhone",
-   "lang": "Swift",
-   "stars": 7605,
-   "forks": 589,
-   "growth": 0.0,
-   "hn_points": 603,
-   "hn_comments": 149,
-   "hn_url": "https://news.ycombinator.com/item?id=50616933",
-   "topics": [
-    "ios",
-    "macos",
-    "markdown",
-    "note-taking",
-    "notebook",
-    "notes-app"
-   ],
-   "created": "2017-07-20",
-   "pushed": "2026-11-15",
-   "license": "MIT",
-   "homepage": "https://fsnot.es",
-   "src": [
-    "hn"
-   ],
-   "buzz": 11.476,
-   "first_seen": "2026-11-24",
-   "downloads": 40140,
-   "score": 78.1,
-   "old": true
-  },
-  {
-   "full": "Marvisak/VIctory",
-   "url": "https://github.com/Marvisak/VIctory",
-   "desc": "An attempt at running GTA VI on PC",
-   "lang": "Rust",
-   "stars": 9177,
-   "forks": 1259,
-   "growth": 9177.0,
-   "hn_points": 0,
-   "hn_comments": 0,
-   "hn_url": "",
-   "topics": [],
-   "created": "2026-11-23",
-   "pushed": "2026-11-24",
-   "license": "GPL-3.0",
-   "homepage": "",
-   "src": [
-    "új"
-   ],
-   "buzz": 10.949,
-   "first_seen": "2026-11-24",
-   "downloads": 0,
-   "score": 74.5,
-   "old": true
-  },
-  {
-   "full": "anthropics/formal-math",
-   "url": "https://github.com/anthropics/formal-math",
-   "desc": "",
-   "lang": "Lean",
-   "stars": 865,
-   "forks": 122,
-   "growth": 0.0,
-   "hn_points": 343,
-   "hn_comments": 311,
-   "hn_url": "https://news.ycombinator.com/item?id=50620102",
-   "topics": [],
-   "created": "2026-08-06",
-   "pushed": "2026-11-23",
-   "license": "Apache-2.0",
-   "homepage": "",
-   "src": [
-    "hn"
-   ],
-   "buzz": 10.659,
-   "first_seen": "2026-11-24",
-   "downloads": 0,
-   "score": 72.5,
-   "old": true
-  },
-  {
-   "full": "ivall/xcl",
-   "url": "https://github.com/ivall/xcl",
-   "desc": "Xbox Series compatibility layer for Windows - runs console game code natively, reimplements the console system libraries and recompiles RDNA2 shaders to DXIL",
-   "lang": "Rust",
-   "stars": 6839,
-   "forks": 841,
-   "growth": 6445.0,
-   "hn_points": 0,
-   "hn_comments": 0,
-   "hn_url": "",
-   "topics": [
-    "d3d12",
-    "gdk",
-    "rdna2",
-    "xbox"
-   ],
-   "created": "2026-11-20",
-   "pushed": "2026-11-24",
-   "license": "GPL-2.0",
-   "homepage": "https://discord.gg/xcl",
-   "src": [
-    "új"
-   ],
-   "buzz": 10.537,
-   "first_seen": "2026-11-24",
-   "downloads": 0,
-   "score": 71.7,
-   "old": true
-  },
-  {
-   "full": "zed-industries/gpui",
-   "url": "https://github.com/zed-industries/gpui",
-   "desc": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes.",
-   "lang": "",
-   "stars": 1293,
-   "forks": 12,
-   "growth": 0.0,
-   "hn_points": 332,
-   "hn_comments": 117,
-   "hn_url": "https://news.ycombinator.com/item?id=50619103",
-   "topics": [
-    "cross-platform",
-    "desktop",
-    "frameowrk",
-    "gpu",
-    "gpu-acceleration",
-    "gpui"
-   ],
-   "created": "2022-06-20",
-   "pushed": "2026-11-23",
-   "license": "",
-   "homepage": "https://gpui.rs/",
-   "src": [
-    "hn"
-   ],
-   "buzz": 10.311,
-   "first_seen": "2026-11-24",
-   "downloads": 0,
-   "score": 70.1,
-   "old": true
-  },
-  {
-   "full": "ubiquitarianism/leonida",
-   "url": "https://github.com/ubiquitarianism/leonida",
-   "desc": "A continuation of Leonida, the Xbox > PC port interface of GTA VI",
-   "lang": "Python",
-   "stars": 1298,
-   "forks": 270,
-   "growth": 1298.0,
-   "hn_points": 0,
-   "hn_comments": 0,
-   "hn_url": "",
-   "topics": [],
-   "created": "2026-11-23",
-   "pushed": "2026-11-24",
-   "license": "GPL-3.0",
-   "homepage": "https://leonida.now",
-   "src": [
-    "új"
-   ],
-   "buzz": 8.603,
-   "first_seen": "2026-11-24",
-   "downloads": 0,
-   "score": 58.5,
-   "old": true
-  },
-  {
-   "full": "4lwayz/portwatch-vi",
-   "url": "https://github.com/4lwayz/portwatch-vi",
-   "desc": "Does GTA VI run on PC yet? A live tracker of community recompilation and emulation efforts, updated daily.",
-   "lang": "JavaScript",
-   "stars": 1993,
-   "forks": 48,
-   "growth": 664.3,
-   "hn_points": 0,
-   "hn_comments": 0,
-   "hn_url": "",
-   "topics": [],
-   "created": "2026-11-21",
-   "pushed": "2026-11-24",
-   "license": "",
-   "homepage": "portwatch-vi.xyz",
-   "src": [
-    "új"
-   ],
-   "buzz": 8.02,
-   "first_seen": "2026-11-24",
-   "downloads": 0,
-   "score": 54.5,
-   "old": true
-  },
-  {
-   "full": "ZhuLinsen/daily_stock_analysis",
-   "url": "https://github.com/ZhuLinsen/daily_stock_analysis",
-   "desc": "LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。  LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.",
-   "lang": "Python",
-   "stars": 74250,
-   "forks": 58390,
-   "growth": 240.9,
-   "hn_points": 0,
-   "hn_comments": 0,
-   "hn_url": "",
-   "topics": [
-    "a-stock",
-    "ai-agent",
-    "aigc",
-    "llm",
-    "quant",
-    "quantitative-finance"
-   ],
-   "created": "2026-01-10",
-   "pushed": "2026-11-24",
-   "license": "MIT",
-   "homepage": "https://dsa.zhulinsen.tech",
-   "src": [],
-   "buzz": 7.732,
-   "first_seen": "2026-11-24",
-   "downloads": 80868,
-   "score": 52.6,
-   "old": true
-  },
-  {
-   "full": "stass/type-c",
-   "url": "https://github.com/stass/type-c",
-   "desc": "C11 with the types C is missing: variants, options, generics and exhaustive matching",
-   "lang": "OCaml",
-   "stars": 21,
-   "forks": 0,
-   "growth": 2.1,
-   "hn_points": 46,
-   "hn_comments": 21,
-   "hn_url": "https://news.ycombinator.com/item?id=50602561",
-   "topics": [],
-   "created": "2026-11-14",
-   "pushed": "2026-11-24",
-   "license": "BSD-2-Clause",
-   "homepage": "",
-   "src": [
-    "új",
-    "hn"
-   ],
-   "buzz": 7.606,
-   "first_seen": "2026-11-24",
-   "downloads": 0,
-   "score": 51.7,
-   "old": true
-  },
-  {
-   "full": "CeleritasCelery/rune",
-   "url": "https://github.com/CeleritasCelery/rune",
-   "desc": "Rust VM for Emacs",
-   "lang": "Emacs Lisp",
-   "stars": 838,
-   "forks": 52,
-   "growth": 0.0,
-   "hn_points": 53,
-   "hn_comments": 15,
-   "hn_url": "https://news.ycombinator.com/item?id=50622804",
-   "topics": [],
-   "created": "2021-02-08",
-   "pushed": "2026-10-16",
-   "license": "GPL-3.0",
-   "homepage": "",
-   "src": [
-    "hn"
-   ],
-   "buzz": 7.242,
-   "first_seen": "2026-11-24",
-   "downloads": 0,
-   "score": 49.3,
-   "old": true
-  },
-  {
-   "full": "LeonidaReforge/Leonida",
-   "url": "https://github.com/LeonidaReforge/Leonida",
-   "desc": "Community-driven continuation of the Leonida project",
-   "lang": "Python",
-   "stars": 381,
-   "forks": 50,
-   "growth": 381.0,
-   "hn_points": 0,
-   "hn_comments": 0,
-   "hn_url": "",
-   "topics": [],
-   "created": "2026-11-24",
-   "pushed": "2026-11-24",
-   "license": "GPL-3.0",
-   "homepage": "",
-   "src": [
-    "új"
-   ],
-   "buzz": 7.135,
-   "first_seen": "2026-11-24",
-   "downloads": 0,
-   "score": 48.5,
-   "old": true
-  },
-  {
-   "full": "chanke17/KuroCat",
-   "url": "https://github.com/chanke17/KuroCat",
-   "desc": "🐱 Native macOS & Windows desktop cat pet with full-state keyboard/mouse capture (typing & gaming), 2.5D head tracking, hunting boba eyes, and Black/Siamese skins",
-   "lang": "C++",
-   "stars": 346,
-   "forks": 40,
-   "growth": 346.0,
-   "hn_points": 0,
-   "hn_comments": 0,
-   "hn_url": "",
-   "topics": [
-    "bongo-cat",
-    "cat",
-    "cpp",
-    "desktop-pet",
-    "keyboard-monitor",
-    "kurocat"
-   ],
-   "created": "2026-11-23",
-   "pushed": "2026-11-24",
-   "license": "MIT",
-   "homepage": "",
-   "src": [
-    "új"
-   ],
-   "buzz": 7.019,
-   "first_seen": "2026-11-24",
-   "downloads": 5374,
-   "score": 47.7,
-   "old": true
-  },
-  {
-   "full": "Avaneesh-Inamdar/Stream-Tube-Desktop",
-   "url": "https://github.com/Avaneesh-Inamdar/Stream-Tube-Desktop",
-   "desc": "Native YouTube client for Windows in Rust, with SponsorBlock, DeArrow and Return YouTube Dislike built in",
-   "lang": "Rust",
-   "stars": 606,
-   "forks": 46,
-   "growth": 303.0,
-   "hn_points": 0,
-   "hn_comments": 0,
-   "hn_url": "",
-   "topics": [
-    "dearrow",
-    "desktop-app",
-    "gpui",
-    "mpv",
-    "rust",
-    "sponsorblock"
-   ],
-   "created": "2026-11-22",
-   "pushed": "2026-11-24",
-   "license": "MIT",
-   "homepage": "",
-   "src": [
-    "új"
-   ],
-   "buzz": 6.999,
-   "first_seen": "2026-11-24",
-   "downloads": 5501,
-   "score": 47.6,
-   "old": true
-  },
-  {
-   "full": "erkamyaman/safe-anything",
-   "url": "https://github.com/erkamyaman/safe-anything",
-   "desc": "Find the holes before someone else does. A fast, 100% Rust vulnerability scanner: XSS, SQL injection, leaked secrets, dependency CVEs and AI agent setups.",
-   "lang": "Rust",
-   "stars": 585,
-   "forks": 46,
-   "growth": 292.5,
-   "hn_points": 0,
-   "hn_comments": 0,
-   "hn_url": "",
-   "topics": [
-    "ai-agents",
-    "claude-code",
-    "claude-code-plugin",
-    "cli",
-    "codex",
-    "cursor"
-   ],
-   "created": "2026-11-22",
-   "pushed": "2026-11-24",
-   "license": "MIT",
-   "homepage": "",
-   "src": [
-    "új"
-   ],
-   "buzz": 6.957,
-   "first_seen": "2026-11-24",
-   "downloads": 532,
-   "score": 47.3,
-   "old": true
-  },
-  {
-   "full": "deterministic-machines/deslop-please",
-   "url": "https://github.com/deterministic-machines/deslop-please",
-   "desc": "Bring (back) sanity to your code",
-   "lang": "Rust",
-   "stars": 541,
-   "forks": 21,
-   "growth": 270.5,
-   "hn_points": 0,
-   "hn_comments": 0,
-   "hn_url": "",
-   "topics": [],
-   "created": "2026-11-22",
-   "pushed": "2026-11-24",
-   "license": "MIT",
-   "homepage": "",
-   "src": [
-    "új"
-   ],
-   "buzz": 6.863,
-   "first_seen": "2026-11-24",
-   "downloads": 252,
-   "score": 46.7,
-   "old": true
-  },
-  {
-   "full": "bytedance/deer-flow",
-   "url": "https://github.com/bytedance/deer-flow",
-   "desc": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.",
-   "lang": "Python",
-   "stars": 85742,
-   "forks": 12099,
-   "growth": 85.0,
-   "hn_points": 0,
-   "hn_comments": 0,
-   "hn_url": "",
-   "topics": [
-    "agent",
-    "agentic",
-    "agentic-framework",
-    "agentic-workflow",
-    "ai",
-    "ai-agents"
-   ],
-   "created": "2025-05-07",
-   "pushed": "2026-11-24",
-   "license": "MIT",
-   "homepage": "https://deerflow.tech",
-   "src": [],
-   "buzz": 6.726,
-   "first_seen": "2026-11-24",
-   "downloads": 0,
-   "score": 45.7,
-   "old": true
-  },
-  {
-   "full": "Ahmet-Dedeler/awesome-gta6-reverse-engineering",
-   "url": "https://github.com/Ahmet-Dedeler/awesome-gta6-reverse-engineering",
-   "desc": "Curated list of open-source GTA VI (GTA 6) reverse engineering tools, RAGE 9 / RPF9 archive explorers, TTPF texture & ADAT/AWC audio decoders, format docs, and Xbox Series / PS5 translation layers.",
-   "lang": "HTML",
-   "stars": 658,
-   "forks": 30,
-   "growth": 219.3,
-   "hn_points": 0,
-   "hn_comments": 0,
-   "hn_url": "",
-   "topics": [
-    "awesome",
-    "awesome-list",
-    "game-preservation",
-    "grand-theft-auto-vi",
-    "gta-6",
-    "gta-vi"
-   ],
-   "created": "2026-11-21",
-   "pushed": "2026-11-24",
-   "license": "",
-   "homepage": "",
-   "src": [
-    "új"
-   ],
-   "buzz": 6.693,
-   "first_seen": "2026-11-24",
-   "downloads": 0,
-   "score": 45.5,
-   "old": true
-  },
-  {
-   "full": "asgeirtj/system_prompts_leaks",
-   "url": "https://github.com/asgeirtj/system_prompts_leaks",
-   "desc": "Leaked system prompts of ChatGPT, Claude, Gemini and more. The hidden system prompt of every popular chatbot, in full, every version since May 2025. Also Anthropic Claude Code, OpenAI Codex, Google Antigravity, xAI Grok, Meta Muse, Moonshot Kimi, Alibaba Qwen, Z.ai GLM ZCode, MiniMax, Cursor, Perplexity, DeepSeek and 30+ others. Updated daily.",
-   "lang": "Python",
-   "stars": 72558,
-   "forks": 11693,
-   "growth": 79.7,
-   "hn_points": 0,
-   "hn_comments": 0,
-   "hn_url": "",
-   "topics": [
-    "ai",
-    "ai-agents",
-    "ai-prompts",
-    "anthropic",
-    "chatbot",
-    "chatgpt"
-   ],
-   "created": "2025-05-03",
-   "pushed": "2026-11-24",
-   "license": "CC0-1.0",
-   "homepage": "",
-   "src": [],
-   "buzz": 6.63,
-   "first_seen": "2026-11-24",
-   "downloads": 0,
-   "score": 45.1,
-   "old": true
-  },
-  {
-   "full": "crhywun/g1-acq",
-   "url": "https://github.com/crhywun/g1-acq",
-   "desc": "",
-   "lang": "JavaScript",
-   "stars": 411,
-   "forks": 136,
-   "growth": 205.5,
-   "hn_points": 0,
-   "hn_comments": 0,
-   "hn_url": "",
-   "topics": [],
-   "created": "2026-11-22",
-   "pushed": "2026-11-23",
-   "license": "",
-   "homepage": "",
-   "src": [
-    "új"
-   ],
-   "buzz": 6.535,
-   "first_seen": "2026-11-24",
-   "downloads": 0,
-   "score": 44.4,
-   "old": true
-  },
-  {
-   "full": "qianyiai/kurocat",
-   "url": "https://github.com/qianyiai/kurocat",
-   "desc": "KuroCat — Free open-source desktop typing cat pet & OBS overlay (Bongo Cat alternative, Tauri v2 + Rust + MCP)｜轻量级透明置顶桌面打字小黑猫伴侣（6款猫咪+鲸鱼娘大肥鱼 / 输密码防偷窥 / OBS透明源 / AI捏猫 / Win·Mac·Linux·Android）",
-   "lang": "TypeScript",
-   "stars": 562,
-   "forks": 90,
-   "growth": 187.3,
-   "hn_points": 0,
-   "hn_comments": 0,
-   "hn_url": "",
-   "topics": [
-    "android",
-    "bongo-cat",
-    "bongocat",
-    "cross-platform",
-    "desktop-pet",
-    "keyboard-visualizer"
-   ],
-   "created": "2026-11-21",
-   "pushed": "2026-11-24",
-   "license": "MIT",
-   "homepage": "https://qianyi.one/kurocat/",
-   "src": [
-    "új"
-   ],
-   "buzz": 6.505,
-   "first_seen": "2026-11-24",
-   "downloads": 37233,
-   "score": 44.2,
-   "old": true
-  },
-  {
-   "full": "louislam/uptime-kuma",
-   "url": "https://github.com/louislam/uptime-kuma",
-   "desc": "A fancy self-hosted monitoring tool",
-   "lang": "JavaScript",
-   "stars": 94827,
-   "forks": 8872,
-   "growth": 64.9,
-   "hn_points": 0,
-   "hn_comments": 0,
-   "hn_url": "",
-   "topics": [
-    "docker",
-    "monitor",
-    "monitoring",
-    "responsive",
-    "self-hosted",
-    "selfhosted"
-   ],
-   "created": "2021-07-03",
-   "pushed": "2026-11-24",
-   "license": "MIT",
-   "homepage": "https://uptime.kuma.pet",
-   "src": [],
-   "buzz": 6.48,
-   "first_seen": "2026-11-24",
-   "downloads": 62517,
-   "score": 44.1,
-   "old": true
-  },
-  {
-   "full": "agentscope-ai/QwenPaw",
-   "url": "https://github.com/agentscope-ai/QwenPaw",
-   "desc": "Your Personal AI Assistant; easy to install, deploy on your own machine or on the cloud; supports multiple chat apps with easily extensible capabilities.",
-   "lang": "Python",
-   "stars": 38171,
-   "forks": 3309,
-   "growth": 68.7,
-   "hn_points": 0,
-   "hn_comments": 0,
-   "hn_url": "",
-   "topics": [
-    "agent",
-    "agent-harness",
-    "agentscope",
-    "ai-agent",
-    "ai-agents",
-    "chatbot"
-   ],
-   "created": "2026-02-24",
-   "pushed": "2026-11-24",
-   "license": "Apache-2.0",
-   "homepage": "http://qwenpaw.agentscope.io/",
-   "src": [],
-   "buzz": 6.355,
-   "first_seen": "2026-11-24",
-   "downloads": 8900,
-   "score": 43.2,
-   "old": true
-  },
-  {
-   "full": "upstash/context7",
-   "url": "https://github.com/upstash/context7",
-   "desc": "Context7 Platform -- Up-to-date docs for AI agents",
-   "lang": "TypeScript",
-   "stars": 65385,
-   "forks": 3268,
-   "growth": 58.5,
-   "hn_points": 0,
-   "hn_comments": 0,
-   "hn_url": "",
-   "topics": [
-    "llm",
-    "mcp",
-    "mcp-server",
-    "vibe-coding"
-   ],
-   "created": "2025-03-26",
-   "pushed": "2026-11-24",
-   "license": "MIT",
-   "homepage": "https://context7.com",
-   "src": [],
-   "buzz": 6.304,
-   "first_seen": "2026-11-24",
-   "downloads": 60,
-   "score": 42.9,
-   "old": true
-  },
-  {
-   "full": "mem0ai/mem0",
-   "url": "https://github.com/mem0ai/mem0",
-   "desc": "The Memory Layer for AI Agents - Drop-in memory infrastructure for AI agents and apps. Context that persists. Built for production.",
-   "lang": "Python",
-   "stars": 69417,
-   "forks": 8255,
-   "growth": 54.8,
-   "hn_points": 0,
-   "hn_comments": 0,
-   "hn_url": "",
-   "topics": [
-    "agentic-memory",
-    "agentic-memory-system",
-    "agents",
-    "ai",
-    "ai-agents",
-    "chatgpt"
-   ],
-   "created": "2023-06-20",
-   "pushed": "2026-11-24",
-   "license": "Apache-2.0",
-   "homepage": "https://mem0.ai",
-   "src": [],
-   "buzz": 6.251,
-   "first_seen": "2026-11-24",
-   "downloads": 0,
-   "score": 42.5,
    "old": true
   }
  ]
