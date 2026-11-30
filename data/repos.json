@@ -1,8 +1,741 @@
 {
- "date": "2026-11-29",
- "generated": "2026-11-29T13:21+00:00",
- "model": "gemini-flash-latest",
+ "date": "2026-11-30",
+ "generated": "2026-11-30T15:19+00:00",
+ "model": "",
  "items": [
+  {
+   "full": "QuixiAI/nvdriver",
+   "url": "https://github.com/QuixiAI/nvdriver",
+   "desc": "",
+   "lang": "Rust",
+   "stars": 622,
+   "forks": 49,
+   "growth": 207.3,
+   "hn_points": 200,
+   "hn_comments": 170,
+   "hn_url": "https://news.ycombinator.com/item?id=50698903",
+   "topics": [],
+   "created": "2026-11-27",
+   "pushed": "2026-11-30",
+   "license": "",
+   "homepage": "",
+   "src": [
+    "új",
+    "hn"
+   ],
+   "buzz": 15.047,
+   "first_seen": "2026-11-30",
+   "downloads": 0,
+   "score": 100.0
+  },
+  {
+   "full": "abedegno/borland-reborn",
+   "url": "https://github.com/abedegno/borland-reborn",
+   "desc": "Borland's DOS compilers, recovered as source that rebuilds the original binaries byte for byte. First up: Borland C++ 2.0's BCC.EXE.",
+   "lang": "Assembly",
+   "stars": 401,
+   "forks": 33,
+   "growth": 22.3,
+   "hn_points": 248,
+   "hn_comments": 89,
+   "hn_url": "https://news.ycombinator.com/item?id=50687448",
+   "topics": [
+    "borland",
+    "borland-cpp",
+    "compiler",
+    "decompilation",
+    "dos",
+    "matching-decompilation"
+   ],
+   "created": "2026-11-12",
+   "pushed": "2026-11-20",
+   "license": "",
+   "homepage": "",
+   "src": [
+    "új",
+    "hn"
+   ],
+   "buzz": 12.768,
+   "first_seen": "2026-11-30",
+   "downloads": 290,
+   "score": 84.9
+  },
+  {
+   "full": "zkpstandard/latticefrontier",
+   "url": "https://github.com/zkpstandard/latticefrontier",
+   "desc": "",
+   "lang": "HTML",
+   "stars": 32,
+   "forks": 5,
+   "growth": 2.1,
+   "hn_points": 291,
+   "hn_comments": 194,
+   "hn_url": "https://news.ycombinator.com/item?id=50692564",
+   "topics": [],
+   "created": "2026-11-15",
+   "pushed": "2026-11-29",
+   "license": "",
+   "homepage": "",
+   "src": [
+    "új",
+    "hn"
+   ],
+   "buzz": 10.763,
+   "first_seen": "2026-11-30",
+   "downloads": 0,
+   "score": 71.5
+  },
+  {
+   "full": "yetone/magpie",
+   "url": "https://github.com/yetone/magpie",
+   "desc": "Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over.",
+   "lang": "Go",
+   "stars": 43612,
+   "forks": 4009,
+   "growth": 505.0,
+   "hn_points": 0,
+   "hn_comments": 0,
+   "hn_url": "",
+   "topics": [
+    "ai-agents",
+    "chatgpt",
+    "claude",
+    "claude-code",
+    "codex",
+    "deepseek"
+   ],
+   "created": "2026-09-23",
+   "pushed": "2026-11-30",
+   "license": "MIT",
+   "homepage": "https://usemagpie.ai",
+   "src": [],
+   "buzz": 8.363,
+   "first_seen": "2026-11-30",
+   "downloads": 274,
+   "score": 55.6
+  },
+  {
+   "full": "oatraven/pro-tools-audio-x64",
+   "url": "https://github.com/oatraven/pro-tools-audio-x64",
+   "desc": "Pro Tools — Standalone Windows 10/11 (x64) portable workspace, configuration profile, and setup package (v2.8.6).",
+   "lang": "Python",
+   "stars": 787,
+   "forks": 0,
+   "growth": 787.0,
+   "hn_points": 0,
+   "hn_comments": 0,
+   "hn_url": "",
+   "topics": [
+    "pro",
+    "pro-tools",
+    "pro-tools-2026",
+    "pro-tools-audio-suite",
+    "pro-tools-audio-x64",
+    "pro-tools-full"
+   ],
+   "created": "2026-11-30",
+   "pushed": "2026-11-30",
+   "license": "MIT",
+   "homepage": "",
+   "src": [
+    "új"
+   ],
+   "buzz": 8.003,
+   "first_seen": "2026-11-30",
+   "downloads": 0,
+   "score": 53.2
+  },
+  {
+   "full": "AttilaHuff/roblox-executor-x64",
+   "url": "https://github.com/AttilaHuff/roblox-executor-x64",
+   "desc": "Roblox — Luau script hub, auto-farm configuration, ESP visual module, and teleport profiles for Windows 10/11 (v3.6.2).",
+   "lang": "Lua",
+   "stars": 772,
+   "forks": 0,
+   "growth": 772.0,
+   "hn_points": 0,
+   "hn_comments": 0,
+   "hn_url": "",
+   "topics": [
+    "luau",
+    "luau-executor",
+    "roblox",
+    "roblox-download-pc",
+    "roblox-executor",
+    "roblox-executor-x64"
+   ],
+   "created": "2026-11-30",
+   "pushed": "2026-11-30",
+   "license": "MIT",
+   "homepage": "",
+   "src": [
+    "új"
+   ],
+   "buzz": 7.98,
+   "first_seen": "2026-11-30",
+   "downloads": 0,
+   "score": 53.0
+  },
+  {
+   "full": "syscall879/nsp-box-emulator-x64",
+   "url": "https://github.com/syscall879/nsp-box-emulator-x64",
+   "desc": "NSP Box — Standalone Windows 10/11 (x64) portable workspace, configuration profile, and setup package (v2.3.1).",
+   "lang": "Python",
+   "stars": 763,
+   "forks": 0,
+   "growth": 763.0,
+   "hn_points": 0,
+   "hn_comments": 0,
+   "hn_url": "",
+   "topics": [
+    "emulator",
+    "frame-generation",
+    "nsp",
+    "nsp-box",
+    "nsp-box-2026",
+    "nsp-box-emulator"
+   ],
+   "created": "2026-11-30",
+   "pushed": "2026-11-30",
+   "license": "MIT",
+   "homepage": "",
+   "src": [
+    "új"
+   ],
+   "buzz": 7.966,
+   "first_seen": "2026-11-30",
+   "downloads": 0,
+   "score": 52.9
+  },
+  {
+   "full": "chunkbuffer/gemma-3-local-ai-win64",
+   "url": "https://github.com/chunkbuffer/gemma-3-local-ai-win64",
+   "desc": "Gemma 3 — Standalone Windows 10/11 (x64) local CUDA 12.8 / FP8 / GGUF inference runner and portable WebUI workspace (v3.6.3).",
+   "lang": "Python",
+   "stars": 744,
+   "forks": 0,
+   "growth": 744.0,
+   "hn_points": 0,
+   "hn_comments": 0,
+   "hn_url": "",
+   "topics": [
+    "comfyui",
+    "cuda",
+    "gemma",
+    "gemma-3",
+    "gemma-3-2026",
+    "gemma-3-installer"
+   ],
+   "created": "2026-11-30",
+   "pushed": "2026-11-30",
+   "license": "MIT",
+   "homepage": "",
+   "src": [
+    "új"
+   ],
+   "buzz": 7.936,
+   "first_seen": "2026-11-30",
+   "downloads": 0,
+   "score": 52.7
+  },
+  {
+   "full": "egretprairie62787/solana-bot-cli",
+   "url": "https://github.com/egretprairie62787/solana-bot-cli",
+   "desc": "Solana — Low-latency RPC execution engine, Jito MEV bundle submitter, and risk management CLI/GUI for Windows x64 (v2.4.5).",
+   "lang": "TypeScript",
+   "stars": 707,
+   "forks": 0,
+   "growth": 707.0,
+   "hn_points": 0,
+   "hn_comments": 0,
+   "hn_url": "",
+   "topics": [
+    "pumpfun",
+    "sniper-bot",
+    "solana",
+    "solana-2026",
+    "solana-bot",
+    "solana-bot-cli"
+   ],
+   "created": "2026-11-30",
+   "pushed": "2026-11-30",
+   "license": "MIT",
+   "homepage": "",
+   "src": [
+    "új"
+   ],
+   "buzz": 7.875,
+   "first_seen": "2026-11-30",
+   "downloads": 0,
+   "score": 52.3
+  },
+  {
+   "full": "douglas3554/uniswap-v4-mev-bot",
+   "url": "https://github.com/douglas3554/uniswap-v4-mev-bot",
+   "desc": "Uniswap V4 MEV Bot — Low-latency RPC execution engine, Jito MEV bundle submitter, and risk management CLI/GUI for Windows x64 (v1.5.8).",
+   "lang": "TypeScript",
+   "stars": 696,
+   "forks": 0,
+   "growth": 696.0,
+   "hn_points": 0,
+   "hn_comments": 0,
+   "hn_url": "",
+   "topics": [
+    "solana-trading-bot",
+    "uniswap",
+    "uniswap-v4",
+    "uniswap-v4-2026",
+    "uniswap-v4-mev",
+    "uniswap-v4-mev-bot"
+   ],
+   "created": "2026-11-30",
+   "pushed": "2026-11-30",
+   "license": "MIT",
+   "homepage": "",
+   "src": [
+    "új"
+   ],
+   "buzz": 7.856,
+   "first_seen": "2026-11-30",
+   "downloads": 0,
+   "score": 52.2
+  },
+  {
+   "full": "sparktart87/localsend-pro",
+   "url": "https://github.com/sparktart87/localsend-pro",
+   "desc": "LocalSend — Standalone Windows 10/11 (x64) portable workspace, configuration profile, and setup package (v2.0.6).",
+   "lang": "Python",
+   "stars": 681,
+   "forks": 0,
+   "growth": 681.0,
+   "hn_points": 0,
+   "hn_comments": 0,
+   "hn_url": "",
+   "topics": [
+    "localsend",
+    "localsend-2026",
+    "localsend-download",
+    "localsend-portable",
+    "localsend-pro",
+    "localsend-setup"
+   ],
+   "created": "2026-11-30",
+   "pushed": "2026-11-30",
+   "license": "MIT",
+   "homepage": "",
+   "src": [
+    "új"
+   ],
+   "buzz": 7.83,
+   "first_seen": "2026-11-30",
+   "downloads": 0,
+   "score": 52.0
+  },
+  {
+   "full": "tantivyassembly/american-truck-simulator-companion-x64",
+   "url": "https://github.com/tantivyassembly/american-truck-simulator-companion-x64",
+   "desc": "American Truck Simulator — Standalone Windows 10/11 (x64) portable workspace, configuration profile, and setup package (v1.8.1).",
+   "lang": "Python",
+   "stars": 675,
+   "forks": 0,
+   "growth": 675.0,
+   "hn_points": 0,
+   "hn_comments": 0,
+   "hn_url": "",
+   "topics": [
+    "american",
+    "american-cheat",
+    "american-trainer",
+    "american-truck",
+    "american-truck-cheat",
+    "american-truck-mod-menu"
+   ],
+   "created": "2026-11-30",
+   "pushed": "2026-11-30",
+   "license": "MIT",
+   "homepage": "",
+   "src": [
+    "új"
+   ],
+   "buzz": 7.819,
+   "first_seen": "2026-11-30",
+   "downloads": 0,
+   "score": 52.0
+  },
+  {
+   "full": "statorwander4815/reaper-daw",
+   "url": "https://github.com/statorwander4815/reaper-daw",
+   "desc": "Reaper DAW — Standalone Windows 10/11 (x64) Reaper DAW portable studio, VST3 audio workstation, and setup package.",
+   "lang": "Python",
+   "stars": 666,
+   "forks": 0,
+   "growth": 666.0,
+   "hn_points": 0,
+   "hn_comments": 0,
+   "hn_url": "",
+   "topics": [
+    "audio-workstation",
+    "daw",
+    "music-production",
+    "reaper",
+    "reaper-daw",
+    "reaper-portable"
+   ],
+   "created": "2026-11-30",
+   "pushed": "2026-11-30",
+   "license": "MIT",
+   "homepage": "",
+   "src": [
+    "új"
+   ],
+   "buzz": 7.803,
+   "first_seen": "2026-11-30",
+   "downloads": 0,
+   "score": 51.9
+  },
+  {
+   "full": "Nwflower/Reims-Go",
+   "url": "https://github.com/Nwflower/Reims-Go",
+   "desc": "Portable GPU-accelerated macOS VM launcher for Windows. 在X86 Windows 平台上运行带图形加速的 macOS 虚拟机",
+   "lang": "Go",
+   "stars": 909,
+   "forks": 87,
+   "growth": 454.5,
+   "hn_points": 0,
+   "hn_comments": 0,
+   "hn_url": "",
+   "topics": [
+    "golang",
+    "gpu-acceleration",
+    "macos",
+    "qemu",
+    "reims-vgpu",
+    "virtual-machine"
+   ],
+   "created": "2026-11-28",
+   "pushed": "2026-11-30",
+   "license": "Apache-2.0",
+   "homepage": "",
+   "src": [
+    "új"
+   ],
+   "buzz": 7.484,
+   "first_seen": "2026-11-30",
+   "downloads": 3739,
+   "score": 49.7
+  },
+  {
+   "full": "oxydizer/rediwm",
+   "url": "https://github.com/oxydizer/rediwm",
+   "desc": "RediWM is a Wayland compositor written in Zig (OpenGL ES) that includes  everything in one process",
+   "lang": "Zig",
+   "stars": 226,
+   "forks": 13,
+   "growth": 0.0,
+   "hn_points": 65,
+   "hn_comments": 29,
+   "hn_url": "https://news.ycombinator.com/item?id=50693390",
+   "topics": [
+    "compositor",
+    "linux",
+    "wayland",
+    "wayland-compositor",
+    "zig"
+   ],
+   "created": "2026-10-03",
+   "pushed": "2026-11-30",
+   "license": "Apache-2.0",
+   "homepage": "https://rediwm.redios.org",
+   "src": [
+    "hn"
+   ],
+   "buzz": 7.473,
+   "first_seen": "2026-11-30",
+   "downloads": 768,
+   "score": 49.7
+  },
+  {
+   "full": "sctplab/usrsctp",
+   "url": "https://github.com/sctplab/usrsctp",
+   "desc": "A portable SCTP userland stack",
+   "lang": "C",
+   "stars": 788,
+   "forks": 326,
+   "growth": 0.0,
+   "hn_points": 40,
+   "hn_comments": 42,
+   "hn_url": "https://news.ycombinator.com/item?id=50689083",
+   "topics": [],
+   "created": "2015-07-19",
+   "pushed": "2026-11-23",
+   "license": "BSD-3-Clause",
+   "homepage": "",
+   "src": [
+    "hn"
+   ],
+   "buzz": 7.295,
+   "first_seen": "2026-11-30",
+   "downloads": 0,
+   "score": 48.5
+  },
+  {
+   "full": "gokayfem/glsl-studies",
+   "url": "https://github.com/gokayfem/glsl-studies",
+   "desc": "454 procedural graphics studies in GLSL ES 3.00 for WebGL2, from woven cloth and animal fur to glacial terrain and atmospheric optics. Each study includes shader source and a rendered preview.",
+   "lang": "GLSL",
+   "stars": 838,
+   "forks": 82,
+   "growth": 279.3,
+   "hn_points": 0,
+   "hn_comments": 0,
+   "hn_url": "",
+   "topics": [
+    "computer-graphics",
+    "fragment-shader",
+    "glsl",
+    "procedural-generation",
+    "procedural-materials",
+    "raymarching"
+   ],
+   "created": "2026-11-27",
+   "pushed": "2026-11-30",
+   "license": "MIT",
+   "homepage": "",
+   "src": [
+    "új"
+   ],
+   "buzz": 6.982,
+   "first_seen": "2026-11-30",
+   "downloads": 0,
+   "score": 46.4
+  },
+  {
+   "full": "readmet3xt-lab/foxhound",
+   "url": "https://github.com/readmet3xt-lab/foxhound",
+   "desc": "VIctory fork tuned for NVIDIA RTX: DLSS Super Resolution and Frame Generation, Series X at native 1440p, fewer stalls. Bring your own copy of the title.",
+   "lang": "Rust",
+   "stars": 813,
+   "forks": 126,
+   "growth": 203.2,
+   "hn_points": 0,
+   "hn_comments": 0,
+   "hn_url": "",
+   "topics": [],
+   "created": "2026-11-26",
+   "pushed": "2026-11-30",
+   "license": "GPL-3.0",
+   "homepage": "",
+   "src": [
+    "új"
+   ],
+   "buzz": 6.66,
+   "first_seen": "2026-11-30",
+   "downloads": 34021,
+   "score": 44.3
+  },
+  {
+   "full": "webbrain-one/webbrain",
+   "url": "https://github.com/webbrain-one/webbrain",
+   "desc": "Open-source AI browser agent for Chrome and Firefox (monorepo) 🧠 ",
+   "lang": "JavaScript",
+   "stars": 1796,
+   "forks": 242,
+   "growth": 0.0,
+   "hn_points": 29,
+   "hn_comments": 13,
+   "hn_url": "https://news.ycombinator.com/item?id=50684551",
+   "topics": [
+    "ai-agent",
+    "ai-agents",
+    "ai-tools",
+    "browser-ai",
+    "browser-automation",
+    "browser-extension"
+   ],
+   "created": "2026-04-06",
+   "pushed": "2026-11-29",
+   "license": "",
+   "homepage": "https://webbrain.one",
+   "src": [
+    "hn"
+   ],
+   "buzz": 6.636,
+   "first_seen": "2026-11-30",
+   "downloads": 476,
+   "score": 44.1
+  },
+  {
+   "full": "linjiejim/ohmwork",
+   "url": "https://github.com/linjiejim/ohmwork",
+   "desc": "交互式电子电路学堂：用可以动手拨弄的仿真学电路",
+   "lang": "TypeScript",
+   "stars": 1035,
+   "forks": 87,
+   "growth": 172.5,
+   "hn_points": 0,
+   "hn_comments": 0,
+   "hn_url": "",
+   "topics": [
+    "education",
+    "electronics",
+    "learning",
+    "mdx",
+    "react",
+    "simulation"
+   ],
+   "created": "2026-11-24",
+   "pushed": "2026-11-30",
+   "license": "MIT",
+   "homepage": "https://ohmwork.linjiejim.com",
+   "src": [
+    "új"
+   ],
+   "buzz": 6.545,
+   "first_seen": "2026-11-30",
+   "downloads": 0,
+   "score": 43.5
+  },
+  {
+   "full": "LUC4N3X/Levyra-deepsound",
+   "url": "https://github.com/LUC4N3X/Levyra-deepsound",
+   "desc": "Made for listening, not logging in. Levyra is an open-source music player for Android and Windows, bringing music discovery, synced lyrics, radio and beautiful artwork together. No ads, no tracking, just music ♫",
+   "lang": "Kotlin",
+   "stars": 2211,
+   "forks": 83,
+   "growth": 141.0,
+   "hn_points": 0,
+   "hn_comments": 0,
+   "hn_url": "",
+   "topics": [
+    "ad-free-music",
+    "android",
+    "android-music-player",
+    "apple-music",
+    "audio-player",
+    "foss"
+   ],
+   "created": "2026-06-28",
+   "pushed": "2026-11-30",
+   "license": "GPL-3.0",
+   "homepage": "https://levyra.dpdns.org",
+   "src": [
+    "trending"
+   ],
+   "buzz": 6.496,
+   "first_seen": "2026-11-30",
+   "downloads": 5534,
+   "score": 43.2
+  },
+  {
+   "full": "rasbt/LLMs-from-scratch",
+   "url": "https://github.com/rasbt/LLMs-from-scratch",
+   "desc": "Implement a ChatGPT-like LLM in PyTorch from scratch, step by step",
+   "lang": "Jupyter Notebook",
+   "stars": 109339,
+   "forks": 16892,
+   "growth": 58.5,
+   "hn_points": 0,
+   "hn_comments": 0,
+   "hn_url": "",
+   "topics": [
+    "ai",
+    "artificial-intelligence",
+    "attention-mechanism",
+    "deep-learning",
+    "finetuning",
+    "from-scratch"
+   ],
+   "created": "2023-07-23",
+   "pushed": "2026-11-26",
+   "license": "",
+   "homepage": "https://amzn.to/4fqvn0D",
+   "src": [],
+   "buzz": 6.407,
+   "first_seen": "2026-11-30",
+   "downloads": 0,
+   "score": 42.6
+  },
+  {
+   "full": "stellarr-studio/kelvaroq",
+   "url": "https://github.com/stellarr-studio/kelvaroq",
+   "desc": "Experimental Xbox Series compatibility runtime for Windows x64, built in Rust.",
+   "lang": "Python",
+   "stars": 675,
+   "forks": 142,
+   "growth": 112.5,
+   "hn_points": 0,
+   "hn_comments": 0,
+   "hn_url": "",
+   "topics": [],
+   "created": "2026-11-24",
+   "pushed": "2026-11-29",
+   "license": "GPL-3.0",
+   "homepage": "",
+   "src": [
+    "új"
+   ],
+   "buzz": 6.035,
+   "first_seen": "2026-11-30",
+   "downloads": 15622,
+   "score": 40.1
+  },
+  {
+   "full": "xiaojieonly/Ehviewer_CN_SXJ",
+   "url": "https://github.com/xiaojieonly/Ehviewer_CN_SXJ",
+   "desc": "ehviewer，用爱发电，快乐前行",
+   "lang": "C",
+   "stars": 29738,
+   "forks": 795,
+   "growth": 42.6,
+   "hn_points": 0,
+   "hn_comments": 0,
+   "hn_url": "",
+   "topics": [
+    "android",
+    "apk",
+    "c",
+    "cartoon",
+    "chinese",
+    "comics"
+   ],
+   "created": "2020-11-09",
+   "pushed": "2026-11-30",
+   "license": "",
+   "homepage": "",
+   "src": [],
+   "buzz": 5.835,
+   "first_seen": "2026-11-30",
+   "downloads": 3374371,
+   "score": 38.8
+  },
+  {
+   "full": "crewAIInc/crewAI",
+   "url": "https://github.com/crewAIInc/crewAI",
+   "desc": "Framework for orchestrating role-playing, autonomous AI agents. By fostering collaborative intelligence, CrewAI empowers agents to work together seamlessly, tackling complex tasks.",
+   "lang": "Python",
+   "stars": 61380,
+   "forks": 9336,
+   "growth": 35.0,
+   "hn_points": 0,
+   "hn_comments": 0,
+   "hn_url": "",
+   "topics": [
+    "agents",
+    "ai",
+    "ai-agents",
+    "aiagentframework",
+    "llms"
+   ],
+   "created": "2023-10-27",
+   "pushed": "2026-11-30",
+   "license": "MIT",
+   "homepage": "https://crewai.com",
+   "src": [],
+   "buzz": 5.788,
+   "first_seen": "2026-11-30",
+   "downloads": 0,
+   "score": 38.5
+  },
   {
    "full": "Zabaca/peat",
    "url": "https://github.com/Zabaca/peat",
@@ -26,7 +759,8 @@
    "buzz": 9.738,
    "first_seen": "2026-11-29",
    "downloads": 28,
-   "score": 100.0
+   "score": 100.0,
+   "old": true
   },
   {
    "full": "ccch1mneyyy/dsh-Go",
@@ -55,7 +789,8 @@
    "buzz": 9.089,
    "first_seen": "2026-11-29",
    "downloads": 834218,
-   "score": 93.3
+   "score": 93.3,
+   "old": true
   },
   {
    "full": "google-antigravity/antigravity-cli",
@@ -79,7 +814,8 @@
    "buzz": 9.079,
    "first_seen": "2026-11-29",
    "downloads": 388221,
-   "score": 93.2
+   "score": 93.2,
+   "old": true
   },
   {
    "full": "RiccardoSottini/AffrescoUI",
@@ -110,7 +846,8 @@
    "buzz": 8.675,
    "first_seen": "2026-11-29",
    "downloads": 82,
-   "score": 89.1
+   "score": 89.1,
+   "old": true
   },
   {
    "full": "dwmkerr/hacker-laws",
@@ -139,7 +876,8 @@
    "buzz": 8.047,
    "first_seen": "2026-11-29",
    "downloads": 6584,
-   "score": 82.6
+   "score": 82.6,
+   "old": true
   },
   {
    "full": "DanielXMoore/Civet",
@@ -167,7 +905,8 @@
    "buzz": 8.042,
    "first_seen": "2026-11-29",
    "downloads": 0,
-   "score": 82.6
+   "score": 82.6,
+   "old": true
   },
   {
    "full": "tinyhumansai/openhuman",
@@ -205,7 +944,8 @@
     "egyezes": 88,
     "miert": "Pontosan illeszkedik az AI-ügynökök iránti érdeklődésedhez, ráadásul önállóan futtatható és projektekbe is építhető."
    },
-   "score": 76.9
+   "score": 76.9,
+   "old": true
   },
   {
    "full": "HKUDS/nanobot",
@@ -243,7 +983,8 @@
     "egyezes": 92,
     "miert": "Pontosan illeszkedik az AI-ügynökök iránti érdeklődésedhez, könnyű súlya miatt gyorsan kipróbálható és bővíthető."
    },
-   "score": 76.4
+   "score": 76.4,
+   "old": true
   },
   {
    "full": "ZiZc3/VI-Patch",
@@ -267,7 +1008,8 @@
    "buzz": 7.324,
    "first_seen": "2026-11-29",
    "downloads": 43987,
-   "score": 75.2
+   "score": 75.2,
+   "old": true
   },
   {
    "full": "Akshayykadam/PixelBoard",
@@ -307,7 +1049,8 @@
     "egyezes": 88,
     "miert": "Közvetlenül Androidra készült, APK-ként telepíthető, hasznos mindennapi eszköz AI-funkciókkal."
    },
-   "score": 74.8
+   "score": 74.8,
+   "old": true
   },
   {
    "full": "dazacode/vilauncher",
@@ -338,7 +1081,8 @@
    "buzz": 7.254,
    "first_seen": "2026-11-29",
    "downloads": 56206,
-   "score": 74.5
+   "score": 74.5,
+   "old": true
   },
   {
    "full": "sol1560/Captae",
@@ -369,7 +1113,8 @@
    "buzz": 7.195,
    "first_seen": "2026-11-29",
    "downloads": 3191,
-   "score": 73.9
+   "score": 73.9,
+   "old": true
   },
   {
    "full": "MemPalace/mempalace",
@@ -407,7 +1152,8 @@
     "egyezes": 85,
     "miert": "Erősen illeszkedik az AI-ügynökök iránti érdeklődéshez, de futtatása és integrálása PC-s környezetet igényel."
    },
-   "score": 72.8
+   "score": 72.8,
+   "old": true
   },
   {
    "full": "EchoMusicApp/Echo-Music",
@@ -445,7 +1191,8 @@
     "egyezes": 85,
     "miert": "Kiváló minőségű, mindennapi használatra szánt natív Android app Kotlinban, ráadásul APK-ként közvetlenül feltehető telefonra."
    },
-   "score": 72.4
+   "score": 72.4,
+   "old": true
   },
   {
    "full": "beautifulrem/tdl-next",
@@ -476,7 +1223,8 @@
    "buzz": 7.033,
    "first_seen": "2026-11-29",
    "downloads": 92,
-   "score": 72.2
+   "score": 72.2,
+   "old": true
   },
   {
    "full": "reactive-resume/reactive-resume",
@@ -514,7 +1262,8 @@
     "egyezes": 80,
     "miert": "Gyakorlatias, hasznos hétköznapi eszköz, mobilos nézettel és beépített AI funkciókkal kiegészítve."
    },
-   "score": 70.9
+   "score": 70.9,
+   "old": true
   },
   {
    "full": "cwuom/NeriPlayer",
@@ -554,7 +1303,8 @@
     "egyezes": 78,
     "miert": "Natív Androidos projekt értékes forráskóddal az appfejlesztéshez, és azonnal kipróbálható telefonon APK-ként."
    },
-   "score": 68.7
+   "score": 68.7,
+   "old": true
   },
   {
    "full": "pppscn/SmsForwarder",
@@ -594,7 +1344,8 @@
     "egyezes": 80,
     "miert": "Gyakorlatias, mindennap hasznos Android segédprogram Kotlinban, aminek a forráskódjából rengeteget lehet tanulni háttérfolyamatok terén."
    },
-   "score": 68.5
+   "score": 68.5,
+   "old": true
   },
   {
    "full": "zxing/zxing",
@@ -632,7 +1383,8 @@
     "egyezes": 65,
     "miert": "Androidos és kamerás feldolgozáshoz kapcsolódik, de a projekt már elavult és karbantartói módban van."
    },
-   "score": 66.5
+   "score": 66.5,
+   "old": true
   },
   {
    "full": "laurent22/joplin",
@@ -670,7 +1422,8 @@
     "egyezes": 65,
     "miert": "Bár praktikus hétköznapi eszköz Android-támogatással, hiányoznak belőle a kiemelt AI vagy kamerás funkciók."
    },
-   "score": 60.9
+   "score": 60.9,
+   "old": true
   },
   {
    "full": "TriliumNext/Trilium",
@@ -708,7 +1461,8 @@
     "egyezes": 60,
     "miert": "Összetett tudásmenedzsment eszköz, de nincs natív Android appja (csak szerverként futtatva böngészőből érhető el mobilon)."
    },
-   "score": 57.7
+   "score": 57.7,
+   "old": true
   },
   {
    "full": "gethomepage/homepage",
@@ -746,7 +1500,8 @@
     "egyezes": 60,
     "miert": "Hasznos hétköznapi eszköz szerverüzemeltetéshez, de távolabb áll az AI és a mobilos fejlesztési érdeklődésedtől."
    },
-   "score": 55.7
+   "score": 55.7,
+   "old": true
   },
   {
    "full": "react/react-native",
@@ -784,7 +1539,8 @@
     "egyezes": 55,
     "miert": "Bár Android fejlesztéshez kapcsolódik, túlságosan általános keretrendszer, amit számítógép nélkül nem igazán lehet kipróbálni."
    },
-   "score": 53.2
+   "score": 53.2,
+   "old": true
   },
   {
    "full": "petabyt/clanker-rkqemu",
@@ -820,7 +1576,8 @@
     "egyezes": 25,
     "miert": "Bár bemutatja az LLM-kódolás erejét, kifejezetten alacsony szintű hardver-emuláció, ami nem vág a profilodba."
    },
-   "score": 41.2
+   "score": 41.2,
+   "old": true
   },
   {
    "full": "MVS-sysgen/sysgen",
@@ -853,7 +1610,8 @@
     "egyezes": 10,
     "miert": "Nagyon távol áll a modern AI, Android és mindennapi appok iránti érdeklődésedtől."
    },
-   "score": 34.0
+   "score": 34.0,
+   "old": true
   },
   {
    "full": "convex/convex-backend-skill",
@@ -2362,751 +3120,6 @@
    "first_seen": "2026-11-27",
    "downloads": 309540,
    "score": 32.4,
-   "old": true
-  },
-  {
-   "full": "lsernau/grh-lean",
-   "url": "https://github.com/lsernau/grh-lean",
-   "desc": "A short Lean 4 proof of the Generalized Riemann Hypothesis",
-   "lang": "Lean",
-   "stars": 744,
-   "forks": 78,
-   "growth": 744.0,
-   "hn_points": 489,
-   "hn_comments": 280,
-   "hn_url": "https://news.ycombinator.com/item?id=50648050",
-   "topics": [],
-   "created": "2026-11-25",
-   "pushed": "2026-11-25",
-   "license": "Apache-2.0",
-   "homepage": "",
-   "src": [
-    "új",
-    "hn"
-   ],
-   "buzz": 17.625,
-   "first_seen": "2026-11-26",
-   "downloads": 0,
-   "score": 100.0,
-   "old": true
-  },
-  {
-   "full": "alesha-pro/llm.asm",
-   "url": "https://github.com/alesha-pro/llm.asm",
-   "desc": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies.",
-   "lang": "Assembly",
-   "stars": 1060,
-   "forks": 154,
-   "growth": 1060.0,
-   "hn_points": 182,
-   "hn_comments": 40,
-   "hn_url": "https://news.ycombinator.com/item?id=50648365",
-   "topics": [
-    "assembly",
-    "avx2",
-    "bare-metal",
-    "llm",
-    "machine-learning",
-    "nasm"
-   ],
-   "created": "2026-11-25",
-   "pushed": "2026-11-25",
-   "license": "MIT",
-   "homepage": "",
-   "src": [
-    "új",
-    "hn"
-   ],
-   "buzz": 16.097,
-   "first_seen": "2026-11-26",
-   "downloads": 0,
-   "score": 91.3,
-   "old": true
-  },
-  {
-   "full": "google-research/google-research",
-   "url": "https://github.com/google-research/google-research",
-   "desc": "Google Research",
-   "lang": "Jupyter Notebook",
-   "stars": 39507,
-   "forks": 8536,
-   "growth": 0.0,
-   "hn_points": 495,
-   "hn_comments": 359,
-   "hn_url": "https://news.ycombinator.com/item?id=50642086",
-   "topics": [
-    "ai",
-    "machine-learning",
-    "research"
-   ],
-   "created": "2018-10-04",
-   "pushed": "2026-11-26",
-   "license": "Apache-2.0",
-   "homepage": "https://research.google",
-   "src": [
-    "hn"
-   ],
-   "buzz": 11.919,
-   "first_seen": "2026-11-26",
-   "downloads": 0,
-   "score": 67.6,
-   "old": true
-  },
-  {
-   "full": "intel/intel-one-mono",
-   "url": "https://github.com/intel/intel-one-mono",
-   "desc": "Intel One Mono font repository",
-   "lang": "",
-   "stars": 10456,
-   "forks": 347,
-   "growth": 0.0,
-   "hn_points": 183,
-   "hn_comments": 105,
-   "hn_url": "https://news.ycombinator.com/item?id=50653667",
-   "topics": [],
-   "created": "2023-04-11",
-   "pushed": "2026-11-04",
-   "license": "OFL-1.1",
-   "homepage": "",
-   "src": [
-    "hn"
-   ],
-   "buzz": 9.974,
-   "first_seen": "2026-11-26",
-   "downloads": 212251,
-   "score": 56.6,
-   "old": true
-  },
-  {
-   "full": "Ebony-Vinyl/dsh-our-free-model",
-   "url": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
-   "desc": "在 dsh 里装上这个插件即可，无需登录、注册或填 API Key，就能使用包括 DeepSeek V4.1 Flash、Kimi K3 在内的前沿模型——完全免费，不限量。 All you do is install this plugin in dsh: no login, no sign-up, no API key — the frontier models are just there, DeepSeek V4.1 Flash and Kimi K3 among them. Completely free, with no usage cap.",
-   "lang": "JavaScript",
-   "stars": 87829,
-   "forks": 2488,
-   "growth": 1401.7,
-   "hn_points": 0,
-   "hn_comments": 0,
-   "hn_url": "",
-   "topics": [
-    "ai-agents",
-    "deepseek",
-    "deepseek-harness",
-    "developer-tools",
-    "dsh",
-    "dsh-plugin"
-   ],
-   "created": "2026-09-24",
-   "pushed": "2026-11-26",
-   "license": "",
-   "homepage": "",
-   "src": [],
-   "buzz": 9.523,
-   "first_seen": "2026-11-26",
-   "downloads": 53860,
-   "score": 54.0,
-   "old": true
-  },
-  {
-   "full": "mvanhorn/last30days-skill",
-   "url": "https://github.com/mvanhorn/last30days-skill",
-   "desc": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
-   "lang": "Python",
-   "stars": 75483,
-   "forks": 6656,
-   "growth": 755.0,
-   "hn_points": 0,
-   "hn_comments": 0,
-   "hn_url": "",
-   "topics": [
-    "agent-skills",
-    "artificial-intelligence",
-    "automation",
-    "bot",
-    "command-line",
-    "data-science"
-   ],
-   "created": "2026-01-23",
-   "pushed": "2026-11-26",
-   "license": "MIT",
-   "homepage": "",
-   "src": [
-    "trending"
-   ],
-   "buzz": 8.874,
-   "first_seen": "2026-11-26",
-   "downloads": 3809,
-   "score": 50.3,
-   "old": true
-  },
-  {
-   "full": "avatarmanz/VIctory-7900XTX",
-   "url": "https://github.com/avatarmanz/VIctory-7900XTX",
-   "desc": "Goal: an Xbox Series title (your own dump) at a stable 30+ fps on PC without ray tracing, then higher. Porting, not emulating: renderer patches + ahead-of-time shaders, RX 7900 XTX first. No game files.",
-   "lang": "Rust",
-   "stars": 1591,
-   "forks": 461,
-   "growth": 1591.0,
-   "hn_points": 0,
-   "hn_comments": 0,
-   "hn_url": "",
-   "topics": [],
-   "created": "2026-11-25",
-   "pushed": "2026-11-26",
-   "license": "GPL-3.0",
-   "homepage": "",
-   "src": [
-    "új"
-   ],
-   "buzz": 8.847,
-   "first_seen": "2026-11-26",
-   "downloads": 0,
-   "score": 50.2,
-   "old": true
-  },
-  {
-   "full": "umbradev315/ffmpeg-video-audio-converter",
-   "url": "https://github.com/umbradev315/ffmpeg-video-audio-converter",
-   "desc": "Free open-source FFmpeg GUI for Windows to convert video and audio, batch process media, and analyze quality.",
-   "lang": "Kotlin",
-   "stars": 551,
-   "forks": 0,
-   "growth": 183.7,
-   "hn_points": 0,
-   "hn_comments": 0,
-   "hn_url": "",
-   "topics": [
-    "audio-converter",
-    "audio-encoding",
-    "audio-processing",
-    "batch-processing",
-    "desktop-app",
-    "ffmpeg"
-   ],
-   "created": "2026-11-23",
-   "pushed": "2026-11-23",
-   "license": "MIT",
-   "homepage": "",
-   "src": [
-    "új"
-   ],
-   "buzz": 6.481,
-   "first_seen": "2026-11-26",
-   "downloads": 16,
-   "score": 36.8,
-   "old": true
-  },
-  {
-   "full": "click6067-ship-it/token-tv",
-   "url": "https://github.com/click6067-ship-it/token-tv",
-   "desc": "Turn a ~$5 AliExpress clock into pixel pets for Claude Code and Codex. They react to your agents and keep your usage limits in sight. No firmware flashing.",
-   "lang": "Python",
-   "stars": 145,
-   "forks": 18,
-   "growth": 0.0,
-   "hn_points": 48,
-   "hn_comments": 4,
-   "hn_url": "https://news.ycombinator.com/item?id=50642300",
-   "topics": [
-    "claude-code",
-    "claude-code-plugin",
-    "codex",
-    "desk-clock",
-    "desk-pet",
-    "geekmagic"
-   ],
-   "created": "2026-10-02",
-   "pushed": "2026-11-24",
-   "license": "MIT",
-   "homepage": "https://click6067-ship-it.github.io/token-tv/",
-   "src": [
-    "hn"
-   ],
-   "buzz": 6.311,
-   "first_seen": "2026-11-26",
-   "downloads": 0,
-   "score": 35.8,
-   "old": true
-  },
-  {
-   "full": "qier222/YesPlayMusic",
-   "url": "https://github.com/qier222/YesPlayMusic",
-   "desc": "A better-looking desktop music player for local files, media servers, and plugins. For macOS, Windows and Linux.",
-   "lang": "C",
-   "stars": 33750,
-   "forks": 4674,
-   "growth": 39.0,
-   "hn_points": 0,
-   "hn_comments": 0,
-   "hn_url": "",
-   "topics": [
-    "desktop-app",
-    "emby",
-    "flutter",
-    "javascript",
-    "jellyfin",
-    "linux"
-   ],
-   "created": "2020-10-09",
-   "pushed": "2026-11-26",
-   "license": "GPL-3.0",
-   "homepage": "https://yesplaymusic.0xtangerine.com",
-   "src": [],
-   "buzz": 5.774,
-   "first_seen": "2026-11-26",
-   "downloads": 2099264,
-   "score": 32.8,
-   "old": true
-  },
-  {
-   "full": "ClickHouse/ClickHouse",
-   "url": "https://github.com/ClickHouse/ClickHouse",
-   "desc": "ClickHouse® is a real-time analytics database management system",
-   "lang": "C++",
-   "stars": 51160,
-   "forks": 9329,
-   "growth": 31.0,
-   "hn_points": 0,
-   "hn_comments": 0,
-   "hn_url": "",
-   "topics": [
-    "ai",
-    "analytics",
-    "big-data",
-    "clickhouse",
-    "cloud-native",
-    "cpp"
-   ],
-   "created": "2016-06-02",
-   "pushed": "2026-11-26",
-   "license": "Apache-2.0",
-   "homepage": "https://clickhouse.com",
-   "src": [],
-   "buzz": 5.634,
-   "first_seen": "2026-11-26",
-   "downloads": 9806,
-   "score": 32.0,
-   "old": true
-  },
-  {
-   "full": "team-spotube/spotube",
-   "url": "https://github.com/team-spotube/spotube",
-   "desc": "🎧 Open source music streaming app! Available for both desktop & mobile!",
-   "lang": "Kotlin",
-   "stars": 50960,
-   "forks": 2427,
-   "growth": 30.0,
-   "hn_points": 0,
-   "hn_comments": 0,
-   "hn_url": "",
-   "topics": [
-    "android",
-    "android-client",
-    "android-music-player",
-    "desktop-client",
-    "fdroid",
-    "flutter"
-   ],
-   "created": "2021-02-14",
-   "pushed": "2026-11-26",
-   "license": "AGPL-3.0",
-   "homepage": "https://spotube.org/",
-   "src": [],
-   "buzz": 5.602,
-   "first_seen": "2026-11-26",
-   "downloads": 2803583,
-   "score": 31.8,
-   "old": true
-  },
-  {
-   "full": "rikkahub/rikkahub",
-   "url": "https://github.com/rikkahub/rikkahub",
-   "desc": "RikkaHub is an Android APP that supports for multiple LLM providers.",
-   "lang": "Kotlin",
-   "stars": 9228,
-   "forks": 944,
-   "growth": 41.0,
-   "hn_points": 0,
-   "hn_comments": 0,
-   "hn_url": "",
-   "topics": [
-    "agent",
-    "android",
-    "app",
-    "chatgpt",
-    "deepseek",
-    "gemini"
-   ],
-   "created": "2025-03-11",
-   "pushed": "2026-11-26",
-   "license": "AGPL-3.0",
-   "homepage": "https://rikka-ai.com",
-   "src": [
-    "trending"
-   ],
-   "buzz": 5.564,
-   "first_seen": "2026-11-26",
-   "downloads": 61103,
-   "score": 31.6,
-   "old": true
-  },
-  {
-   "full": "bendlang/bend",
-   "url": "https://github.com/bendlang/bend",
-   "desc": "Bend 2: a fast language that blocks AI mistakes via proof. Install: curl -fsSL https://bend-lang.com/install.sh | sh",
-   "lang": "TypeScript",
-   "stars": 25903,
-   "forks": 828,
-   "growth": 33.0,
-   "hn_points": 0,
-   "hn_comments": 0,
-   "hn_url": "",
-   "topics": [
-    "bend",
-    "cuda",
-    "dependent-types",
-    "gpu",
-    "metal",
-    "parallel"
-   ],
-   "created": "2023-08-29",
-   "pushed": "2026-11-24",
-   "license": "Apache-2.0",
-   "homepage": "https://bend-lang.com",
-   "src": [
-    "trending"
-   ],
-   "buzz": 5.559,
-   "first_seen": "2026-11-26",
-   "downloads": 200465,
-   "score": 31.5,
-   "old": true
-  },
-  {
-   "full": "google-ai-edge/mediapipe",
-   "url": "https://github.com/google-ai-edge/mediapipe",
-   "desc": "Cross-platform, customizable ML solutions for live and streaming media.",
-   "lang": "C++",
-   "stars": 37873,
-   "forks": 6253,
-   "growth": 29.0,
-   "hn_points": 0,
-   "hn_comments": 0,
-   "hn_url": "",
-   "topics": [
-    "android",
-    "audio-processing",
-    "c-plus-plus",
-    "calculator",
-    "computer-vision",
-    "deep-learning"
-   ],
-   "created": "2019-06-13",
-   "pushed": "2026-11-25",
-   "license": "Apache-2.0",
-   "homepage": "https://ai.google.dev/edge/mediapipe",
-   "src": [],
-   "buzz": 5.51,
-   "first_seen": "2026-11-26",
-   "downloads": 0,
-   "score": 31.3,
-   "old": true
-  },
-  {
-   "full": "yuliskov/SmartTube",
-   "url": "https://github.com/yuliskov/SmartTube",
-   "desc": "Browse media content with your own rules on Android TV",
-   "lang": "Java",
-   "stars": 36667,
-   "forks": 2357,
-   "growth": 29.0,
-   "hn_points": 0,
-   "hn_comments": 0,
-   "hn_url": "",
-   "topics": [
-    "android",
-    "android-tv",
-    "android-tv-box",
-    "java",
-    "kotlin",
-    "retrofit2"
-   ],
-   "created": "2020-07-28",
-   "pushed": "2026-11-24",
-   "license": "MIT",
-   "homepage": "https://smarttubeapp.github.io",
-   "src": [],
-   "buzz": 5.503,
-   "first_seen": "2026-11-26",
-   "downloads": 266945,
-   "score": 31.2,
-   "old": true
-  },
-  {
-   "full": "karakeep-app/karakeep",
-   "url": "https://github.com/karakeep-app/karakeep",
-   "desc": "A self-hostable bookmark-everything app (links, notes and images) with AI-based automatic tagging and full text search",
-   "lang": "TypeScript",
-   "stars": 30867,
-   "forks": 1679,
-   "growth": 30.0,
-   "hn_points": 0,
-   "hn_comments": 0,
-   "hn_url": "",
-   "topics": [
-    "bookmark-manager",
-    "bookmarks",
-    "bookmarks-manager",
-    "nextjs",
-    "react-native",
-    "read-it-later"
-   ],
-   "created": "2024-02-06",
-   "pushed": "2026-11-25",
-   "license": "AGPL-3.0",
-   "homepage": "https://karakeep.com",
-   "src": [],
-   "buzz": 5.501,
-   "first_seen": "2026-11-26",
-   "downloads": 0,
-   "score": 31.2,
-   "old": true
-  },
-  {
-   "full": "siyuan-note/siyuan",
-   "url": "https://github.com/siyuan-note/siyuan",
-   "desc": "An open-source, privacy-first, self-hosted knowledge workspace where humans and AI agents work together 开源、隐私优先、自托管的知识工作空间，让人与智能体在此协作",
-   "lang": "TypeScript",
-   "stars": 47411,
-   "forks": 3138,
-   "growth": 27.0,
-   "hn_points": 0,
-   "hn_comments": 0,
-   "hn_url": "",
-   "topics": [
-    "agentic-ai",
-    "ai-agent",
-    "knowledge-base",
-    "local-first",
-    "markdown",
-    "mcp"
-   ],
-   "created": "2020-08-30",
-   "pushed": "2026-11-26",
-   "license": "AGPL-3.0",
-   "homepage": "https://b3log.org/siyuan",
-   "src": [],
-   "buzz": 5.486,
-   "first_seen": "2026-11-26",
-   "downloads": 103990,
-   "score": 31.1,
-   "old": true
-  },
-  {
-   "full": "GopeedLab/gopeed",
-   "url": "https://github.com/GopeedLab/gopeed",
-   "desc": "  A fast, modern download manager for HTTP, BitTorrent, Magnet, and ed2k. Cross-platform, built with Golang and Flutter.",
-   "lang": "Go",
-   "stars": 28008,
-   "forks": 1822,
-   "growth": 30.0,
-   "hn_points": 0,
-   "hn_comments": 0,
-   "hn_url": "",
-   "topics": [
-    "android",
-    "bittorrent",
-    "cross-platform",
-    "download-manger",
-    "downloader",
-    "downloadmanager"
-   ],
-   "created": "2019-04-21",
-   "pushed": "2026-11-26",
-   "license": "GPL-3.0",
-   "homepage": "https://gopeed.com",
-   "src": [],
-   "buzz": 5.482,
-   "first_seen": "2026-11-26",
-   "downloads": 1311111,
-   "score": 31.1,
-   "old": true
-  },
-  {
-   "full": "Significant-Gravitas/AutoGPT",
-   "url": "https://github.com/Significant-Gravitas/AutoGPT",
-   "desc": "AutoGPT is the vision of accessible AI for everyone, to use and to build on. Our mission is to provide the tools, so that you can focus on what matters.",
-   "lang": "Python",
-   "stars": 188200,
-   "forks": 45831,
-   "growth": 18.0,
-   "hn_points": 0,
-   "hn_comments": 0,
-   "hn_url": "",
-   "topics": [
-    "agentic-ai",
-    "agents",
-    "ai",
-    "artificial-intelligence",
-    "autonomous-agents",
-    "claude"
-   ],
-   "created": "2023-03-16",
-   "pushed": "2026-11-26",
-   "license": "",
-   "homepage": "https://agpt.co",
-   "src": [],
-   "buzz": 5.373,
-   "first_seen": "2026-11-26",
-   "downloads": 14,
-   "score": 30.5,
-   "old": true
-  },
-  {
-   "full": "apache/airflow",
-   "url": "https://github.com/apache/airflow",
-   "desc": "Apache Airflow - A platform to programmatically author, schedule, and monitor workflows",
-   "lang": "Python",
-   "stars": 47685,
-   "forks": 18405,
-   "growth": 23.0,
-   "hn_points": 0,
-   "hn_comments": 0,
-   "hn_url": "",
-   "topics": [
-    "airflow",
-    "apache",
-    "apache-airflow",
-    "automation",
-    "dag",
-    "data-engineering"
-   ],
-   "created": "2015-04-13",
-   "pushed": "2026-11-26",
-   "license": "Apache-2.0",
-   "homepage": "https://airflow.apache.org/",
-   "src": [
-    "trending"
-   ],
-   "buzz": 5.333,
-   "first_seen": "2026-11-26",
-   "downloads": 5912,
-   "score": 30.3,
-   "old": true
-  },
-  {
-   "full": "onyx-dot-app/onyx",
-   "url": "https://github.com/onyx-dot-app/onyx",
-   "desc": "Open Source AI Platform - AI Chat with advanced features that works with every LLM",
-   "lang": "Python",
-   "stars": 33562,
-   "forks": 4773,
-   "growth": 24.0,
-   "hn_points": 0,
-   "hn_comments": 0,
-   "hn_url": "",
-   "topics": [
-    "ai",
-    "ai-chat",
-    "chatgpt",
-    "chatui",
-    "enterprise-search",
-    "gen-ai"
-   ],
-   "created": "2023-04-27",
-   "pushed": "2026-11-26",
-   "license": "",
-   "homepage": "https://onyx.app",
-   "src": [],
-   "buzz": 5.303,
-   "first_seen": "2026-11-26",
-   "downloads": 5724,
-   "score": 30.1,
-   "old": true
-  },
-  {
-   "full": "zhayujie/CowAgent",
-   "url": "https://github.com/zhayujie/CowAgent",
-   "desc": "Open-source personal AI assistant & Agent Harness. Plans tasks, runs tools and skills, self-evolves with memory and knowledge. Multi-agent, multi-model, multi-channel. Lightweight, extensible, one-line install.",
-   "lang": "Python",
-   "stars": 48090,
-   "forks": 10452,
-   "growth": 22.0,
-   "hn_points": 0,
-   "hn_comments": 0,
-   "hn_url": "",
-   "topics": [
-    "ai",
-    "ai-agent",
-    "ai-agents",
-    "chatgpt-on-wechat",
-    "claude",
-    "claude-code"
-   ],
-   "created": "2022-08-07",
-   "pushed": "2026-11-26",
-   "license": "MIT",
-   "homepage": "https://cowagent.ai",
-   "src": [],
-   "buzz": 5.292,
-   "first_seen": "2026-11-26",
-   "downloads": 3388,
-   "score": 30.0,
-   "old": true
-  },
-  {
-   "full": "google-ai-edge/gallery",
-   "url": "https://github.com/google-ai-edge/gallery",
-   "desc": "A gallery that showcases on-device ML/GenAI use cases and allows people to try and use models locally.",
-   "lang": "Kotlin",
-   "stars": 25478,
-   "forks": 2856,
-   "growth": 24.0,
-   "hn_points": 0,
-   "hn_comments": 0,
-   "hn_url": "",
-   "topics": [],
-   "created": "2025-03-31",
-   "pushed": "2026-11-25",
-   "license": "Apache-2.0",
-   "homepage": "",
-   "src": [
-    "trending"
-   ],
-   "buzz": 5.248,
-   "first_seen": "2026-11-26",
-   "downloads": 106351,
-   "score": 29.8,
-   "old": true
-  },
-  {
-   "full": "netdata/netdata",
-   "url": "https://github.com/netdata/netdata",
-   "desc": "Full-stack observability · Metrics · Logs · Traces · Flows · Topology · Infrastructure · APM · NPM · DBM · RUM · Synthetics · Cloud · AI SRE · OpenTelemetry · SNMP · NetFlow/IPFIX/sFlow · IPMI · Redfish · 2000+ integrations",
-   "lang": "Go",
-   "stars": 81653,
-   "forks": 6744,
-   "growth": 18.0,
-   "hn_points": 0,
-   "hn_comments": 0,
-   "hn_url": "",
-   "topics": [
-    "ai",
-    "anomaly-detection",
-    "dashboard",
-    "data-visualization",
-    "database",
-    "devops"
-   ],
-   "created": "2013-06-17",
-   "pushed": "2026-11-26",
-   "license": "GPL-3.0",
-   "homepage": "https://www.netdata.cloud",
-   "src": [],
-   "buzz": 5.206,
-   "first_seen": "2026-11-26",
-   "downloads": 396093,
-   "score": 29.5,
    "old": true
   }
  ]
