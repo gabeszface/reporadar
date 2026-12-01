@@ -1,8 +1,838 @@
 {
- "date": "2026-11-30",
- "generated": "2026-11-30T15:19+00:00",
- "model": "",
+ "date": "2026-12-01",
+ "generated": "2026-12-01T22:30+00:00",
+ "model": "gemini-flash-latest",
  "items": [
+  {
+   "full": "maam00/fujikit",
+   "url": "https://github.com/maam00/fujikit",
+   "desc": "Unofficial, open-source Swift SDK, macOS CLI, and wire protocol spec for Fujifilm X-series cameras (USB C1-C7 slots, BLE backup, Wi-Fi import, in-camera RAW conversion). Not affiliated with FUJIFILM.",
+   "lang": "Swift",
+   "stars": 207,
+   "forks": 4,
+   "growth": 207.0,
+   "hn_points": 116,
+   "hn_comments": 26,
+   "hn_url": "https://news.ycombinator.com/item?id=50703504",
+   "topics": [
+    "bluetooth-le",
+    "cli",
+    "fujifilm",
+    "photography",
+    "ptp",
+    "reverse-engineering"
+   ],
+   "created": "2026-11-30",
+   "pushed": "2026-12-01",
+   "license": "MIT",
+   "homepage": "",
+   "src": [
+    "új",
+    "hn"
+   ],
+   "buzz": 13.438,
+   "first_seen": "2026-12-01",
+   "downloads": 18,
+   "score": 100.0
+  },
+  {
+   "full": "0xSufi/fieldforge",
+   "url": "https://github.com/0xSufi/fieldforge",
+   "desc": "Open-source, GPU-first EM simulation + automated meshing for KiCad ",
+   "lang": "Python",
+   "stars": 105,
+   "forks": 1,
+   "growth": 82.0,
+   "hn_points": 103,
+   "hn_comments": 19,
+   "hn_url": "https://news.ycombinator.com/item?id=50698780",
+   "topics": [
+    "automated-meshing",
+    "em-simulation",
+    "gpu-accelerated",
+    "kicad",
+    "openems",
+    "palace"
+   ],
+   "created": "2026-07-27",
+   "pushed": "2026-11-30",
+   "license": "Apache-2.0",
+   "homepage": "",
+   "src": [
+    "hn"
+   ],
+   "buzz": 12.123,
+   "first_seen": "2026-12-01",
+   "downloads": 0,
+   "score": 90.2
+  },
+  {
+   "full": "garrytan/gstack",
+   "url": "https://github.com/garrytan/gstack",
+   "desc": "Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and other coding agents.",
+   "lang": "TypeScript",
+   "stars": 143189,
+   "forks": 21114,
+   "growth": 152.0,
+   "hn_points": 0,
+   "hn_comments": 0,
+   "hn_url": "",
+   "topics": [
+    "agent-skills",
+    "ai-agents",
+    "claude-code",
+    "code-review",
+    "codex"
+   ],
+   "created": "2026-03-11",
+   "pushed": "2026-12-01",
+   "license": "MIT",
+   "homepage": "",
+   "src": [],
+   "buzz": 7.405,
+   "first_seen": "2026-12-01",
+   "downloads": 0,
+   "ai": {
+    "cim": "Biztonsági és minőségellenőrző AI-ügynök keretrendszer",
+    "mit_csinal": "Egy csapatként működő AI-ügynök bővítmény Claude Code és más kódoló asszisztensek mellé. Megvizsgálja a módosításokat, kiszűri a kritikus hibákat, és megakadályozza a veszélyes parancsok végrehajtását. Automatikusan teszteli a webes felületeket és ellenőrzött pull requesteket generál.",
+    "mire_jo": "AI-kódoló munkafolyamataidba építve megvéd a destruktív parancsoktól és automatizálja a PR-ek minőségbiztosítását fejlesztés közben.",
+    "kategoria": "AI",
+    "telefonrol": "nem",
+    "egyezes": 85,
+    "miert": "Kifejezetten AI-ügynökökkel támogatott szoftverfejlesztéshez készült hatékony eszköz, ami vág az érdeklődésedbe."
+   },
+   "score": 73.0
+  },
+  {
+   "full": "expo/expo",
+   "url": "https://github.com/expo/expo",
+   "desc": "An open-source framework for making universal native apps with React. Expo runs on Android, iOS, and the web.",
+   "lang": "TypeScript",
+   "stars": 53918,
+   "forks": 15391,
+   "growth": 33.0,
+   "hn_points": 0,
+   "hn_comments": 0,
+   "hn_url": "",
+   "topics": [
+    "android",
+    "app-framework",
+    "expo",
+    "framework",
+    "frontend",
+    "ios"
+   ],
+   "created": "2016-08-15",
+   "pushed": "2026-12-01",
+   "license": "MIT",
+   "homepage": "https://docs.expo.dev",
+   "src": [],
+   "buzz": 5.705,
+   "first_seen": "2026-12-01",
+   "downloads": 0,
+   "ai": {
+    "cim": "Univerzális natív appfejlesztő keretrendszer",
+    "mit_csinal": "Egy népszerű platform, amellyel JavaScript és React alapon építhetsz natív Android, iOS és webes alkalmazásokat. Hozzáférést nyújt a telefon kamerájához, szenzoraihoz és egyéb hardveres funkcióihoz anélkül, hogy külön natív kódot kellene írnod. A beépített eszközeivel a készülő app azonnal tesztelhető a saját mobilodon egy QR-kód beolvasásával.",
+    "mire_jo": "Kiváló alap saját Androidos appok gyors felépítéséhez, kamerás funkciók integrálásához és Actions-alapú buildeléshez.",
+    "kategoria": "Android",
+    "telefonrol": "igen",
+    "egyezes": 92,
+    "miert": "Tökéletesen illik az Android-appfejlesztési tapasztalatodhoz, és az Expo Go appal telefonon is azonnal kipróbálható."
+   },
+   "score": 72.2
+  },
+  {
+   "full": "baidu/Unlimited-SVG",
+   "url": "https://github.com/baidu/Unlimited-SVG",
+   "desc": "Unlimited SVG Works: Trace On — Projection of Visual Worlds into SVG-Anything",
+   "lang": "Python",
+   "stars": 1217,
+   "forks": 82,
+   "growth": 202.8,
+   "hn_points": 0,
+   "hn_comments": 0,
+   "hn_url": "",
+   "topics": [],
+   "created": "2026-11-25",
+   "pushed": "2026-12-01",
+   "license": "MIT",
+   "homepage": "",
+   "src": [
+    "új"
+   ],
+   "buzz": 6.738,
+   "first_seen": "2026-12-01",
+   "downloads": 0,
+   "ai": {
+    "cim": "Képekből szerkeszthető SVG készítő AI",
+    "mit_csinal": "Ez a mesterséges intelligencia modell bármilyen képet vagy ábrát átalakít szerkeszthető, rétegezett SVG vektoros formátumba. Nagyon kevés aktív paraméterrel dolgozik, így gyors és akár helyi gépen is hatékonyan futtatható. Elérhető hozzá böngészős demófelület is.",
+    "mire_jo": "Android appok vagy webes projektek UI-elemeinek, ikonjainak és illusztrációinak gyors vektorizálására használhatod.",
+    "kategoria": "AI",
+    "telefonrol": "igen",
+    "egyezes": 85,
+    "miert": "Kiváló képi AI-eszköz, ami a Hugging Face Space demó miatt telefonról is azonnal kipróbálható, és jól használható appfejlesztéshez."
+   },
+   "score": 71.1
+  },
+  {
+   "full": "antfu/img-auto-parallax",
+   "url": "https://github.com/antfu/img-auto-parallax",
+   "desc": "An <img> drop-in WebComponent that brings any photo to life with depth and parallax effects, right on the device.",
+   "lang": "TypeScript",
+   "stars": 550,
+   "forks": 16,
+   "growth": 550.0,
+   "hn_points": 0,
+   "hn_comments": 0,
+   "hn_url": "",
+   "topics": [
+    "depth-estimation",
+    "photo-gallery",
+    "vgpu",
+    "webcomponents",
+    "webgl",
+    "webgpu"
+   ],
+   "created": "2026-11-30",
+   "pushed": "2026-12-01",
+   "license": "MIT",
+   "homepage": "https://img-auto-parallax.vercel.app",
+   "src": [
+    "új"
+   ],
+   "buzz": 7.574,
+   "first_seen": "2026-12-01",
+   "downloads": 0,
+   "ai": {
+    "cim": "3D parallaxis hatás fotókhoz WebGPU-val",
+    "mit_csinal": "Egy beágyazható webes komponenst nyújt, amely mesterséges intelligenciás mélységbecsléssel térhatásúvá varázsolja a képeket. A feldolgozás közvetlenül a felhasználó eszközén történik WebGPU és WebGL segítségével. Mobiltelefonon a készülék mozgatására és giroszkópjára reagálva dinamikusan mozgatja a kép rétegeit.",
+    "mire_jo": "Beépítheted saját webes vagy WebView-alapú Android projektjeidbe, hogy látványos, telefonmozgásra reagáló 3D képmegjelenítést készíts.",
+    "kategoria": "web",
+    "telefonrol": "igen",
+    "egyezes": 78,
+    "miert": "Böngészőből és mobilról is kiválóan működik giroszkóppal, eszközoldali neurális mélységbecslést használva."
+   },
+   "score": 69.3
+  },
+  {
+   "full": "sherwinvishesh/clara",
+   "url": "https://github.com/sherwinvishesh/clara",
+   "desc": "Project management for software teams that work with coding agents. The board is Markdown in your repo; people use a CLI and a web board, agents use MCP.",
+   "lang": "TypeScript",
+   "stars": 546,
+   "forks": 146,
+   "growth": 109.2,
+   "hn_points": 0,
+   "hn_comments": 0,
+   "hn_url": "",
+   "topics": [
+    "agile",
+    "ai-agents",
+    "claude-code",
+    "cli",
+    "codex",
+    "coding-agents"
+   ],
+   "created": "2026-11-26",
+   "pushed": "2026-12-01",
+   "license": "Apache-2.0",
+   "homepage": "https://sherwinvishesh.github.io/clara/",
+   "src": [
+    "új"
+   ],
+   "buzz": 5.963,
+   "first_seen": "2026-12-01",
+   "downloads": 0,
+   "ai": {
+    "cim": "AI-ügynök projektkezelő közvetlenül a kódtárban",
+    "mit_csinal": "Egy feladatkezelő rendszer szoftveres projektekhez, ahol a táblázat egyszerű szöveges fájlokként él magában a kódtárban. Lehetővé teszi, hogy emberi fejlesztők és önálló AI-ügynökök ugyanazt a feladatlistát kezeljék külső adatbázis vagy szerver nélkül. Automatikus memóriát épít a korábbi beszélgetésekből és elvégzett munkákból a következő feladatokhoz.",
+    "mire_jo": "Saját projektjeidben összehangolhatod vele a kódoló AI-ügynökök és a saját feladataidat külső előfizetések nélkül.",
+    "kategoria": "AI",
+    "telefonrol": "nem",
+    "egyezes": 85,
+    "miert": "Közvetlenül kapcsolódik az AI-ügynökök iránti érdeklődésedhez és a fejlesztői munkafolyamataid automatizálásához."
+   },
+   "score": 68.7
+  },
+  {
+   "full": "forguse/ref-to-pptx-skill",
+   "url": "https://github.com/forguse/ref-to-pptx-skill",
+   "desc": "Ref-to-PPTX · 从视觉参考拆解到可编辑 PowerPoint 的制作 Skill",
+   "lang": "Python",
+   "stars": 513,
+   "forks": 66,
+   "growth": 171.0,
+   "hn_points": 0,
+   "hn_comments": 0,
+   "hn_url": "",
+   "topics": [],
+   "created": "2026-11-28",
+   "pushed": "2026-12-01",
+   "license": "MIT",
+   "homepage": "",
+   "src": [
+    "új"
+   ],
+   "buzz": 6.396,
+   "first_seen": "2026-12-01",
+   "downloads": 0,
+   "ai": {
+    "cim": "AI prezentációkészítő vizuális minták alapján",
+    "mit_csinal": "Ez egy AI-ügynökökhöz szánt modul, amely a feltöltött vázlatból és mintaképekből szerkeszthető PowerPoint bemutatókat készít. Először HTML előnézetet és képernyőképeket generál ellenőrzésre, majd létrehozza a végleges pptx fájlt. Segít a prezentációk elrendezésének és stílusának pontos megtartásában.",
+    "mire_jo": "Saját fejlesztésű AI-ügynökeidbe építheted be automatikus prezentációgeneráló képességként.",
+    "kategoria": "AI",
+    "telefonrol": "nem",
+    "egyezes": 75,
+    "miert": "Kifejezetten AI-ügynökökhöz készült praktikus képesség, de a helyi Node.js és böngészős függőségek miatt telefonról nehézkes futtatni."
+   },
+   "score": 64.0
+  },
+  {
+   "full": "Wangdev0/ebti",
+   "url": "https://github.com/Wangdev0/ebti",
+   "desc": "Open-source market event engine. Solana, Robinhood Chain, and file imports become one record: who, action, asset, time, and a proof you can recompute.",
+   "lang": "TypeScript",
+   "stars": 1160,
+   "forks": 131,
+   "growth": 1160.0,
+   "hn_points": 0,
+   "hn_comments": 0,
+   "hn_url": "",
+   "topics": [
+    "blockchain",
+    "cli",
+    "cryptocurrency",
+    "defi",
+    "ethereum",
+    "market-data"
+   ],
+   "created": "2026-11-30",
+   "pushed": "2026-12-01",
+   "license": "MIT",
+   "homepage": "",
+   "src": [
+    "új"
+   ],
+   "buzz": 8.468,
+   "first_seen": "2026-12-01",
+   "downloads": 0,
+   "score": 63.0
+  },
+  {
+   "full": "satviksinha/dictate",
+   "url": "https://github.com/satviksinha/dictate",
+   "desc": "On-device dictation for iPhone: speak, get a tidy message typed into any app. Apple speech model + Qwen3.5 2B via MLX, nothing leaves the phone.",
+   "lang": "Swift",
+   "stars": 27,
+   "forks": 0,
+   "growth": 9.0,
+   "hn_points": 32,
+   "hn_comments": 16,
+   "hn_url": "https://news.ycombinator.com/item?id=50701582",
+   "topics": [],
+   "created": "2026-11-28",
+   "pushed": "2026-12-01",
+   "license": "MIT",
+   "homepage": "",
+   "src": [
+    "új",
+    "hn"
+   ],
+   "buzz": 8.298,
+   "first_seen": "2026-12-01",
+   "downloads": 0,
+   "score": 61.8
+  },
+  {
+   "full": "Root0ne/gguf-radar",
+   "url": "https://github.com/Root0ne/gguf-radar",
+   "desc": "Checks LLM model files for hidden malware and poisoned chat templates without running them, and builds clean copies of GGUF files.",
+   "lang": "Python",
+   "stars": 581,
+   "forks": 61,
+   "growth": 145.2,
+   "hn_points": 0,
+   "hn_comments": 0,
+   "hn_url": "",
+   "topics": [
+    "ai-security",
+    "gguf",
+    "llm-security",
+    "malware-analysis",
+    "safetensors",
+    "supply-chain-security"
+   ],
+   "created": "2026-11-27",
+   "pushed": "2026-12-01",
+   "license": "MIT",
+   "homepage": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
+   "src": [
+    "új"
+   ],
+   "buzz": 6.259,
+   "first_seen": "2026-12-01",
+   "downloads": 249,
+   "ai": {
+    "cim": "LLM modellfájlok kártevő-ellenőrző eszköze",
+    "mit_csinal": "Ez az eszköz megvizsgálja a GGUF formátumú nyelvi modelleket rejtett kártevők és manipulált csevegősablonok után kutatva anélkül, hogy futtatná őket. Képes a Hugging Face-en tárolt fájlokat is másodpercek alatt átvizsgálni a hálózaton keresztül. Ha fertőzött modellt talál, képes kitisztítani a fájlt.",
+    "mire_jo": "Beépíthető GitHub Actions CI-folyamatokba, hogy automatikusan ellenőrizze a projektekben letöltött LLM modellek biztonságát.",
+    "kategoria": "biztonság",
+    "telefonrol": "részben",
+    "egyezes": 70,
+    "miert": "Hasznos biztonsági kiegészítő a helyi AI modellekkel való munkához, ráadásul GitHub Actionsből könnyen futtatható."
+   },
+   "score": 60.6
+  },
+  {
+   "full": "EchoStretch/kstuff-ng",
+   "url": "https://github.com/EchoStretch/kstuff-ng",
+   "desc": "",
+   "lang": "C",
+   "stars": 850,
+   "forks": 32,
+   "growth": 850.0,
+   "hn_points": 0,
+   "hn_comments": 0,
+   "hn_url": "",
+   "topics": [],
+   "created": "2026-11-30",
+   "pushed": "2026-12-01",
+   "license": "GPL-3.0",
+   "homepage": "",
+   "src": [
+    "új"
+   ],
+   "buzz": 8.096,
+   "first_seen": "2026-12-01",
+   "downloads": 42954,
+   "score": 60.2
+  },
+  {
+   "full": "brmmm3/zar-rs",
+   "url": "https://github.com/brmmm3/zar-rs",
+   "desc": "High-performance archive(r) written in Rust with lanuage bindings for C, C++, C#, Go, Java, Python, Lua and node.js",
+   "lang": "Rust",
+   "stars": 60,
+   "forks": 7,
+   "growth": 0.0,
+   "hn_points": 43,
+   "hn_comments": 27,
+   "hn_url": "https://news.ycombinator.com/item?id=50701857",
+   "topics": [
+    "archive",
+    "c",
+    "go",
+    "java",
+    "pyo3",
+    "python"
+   ],
+   "created": "2026-10-26",
+   "pushed": "2026-12-01",
+   "license": "Apache-2.0",
+   "homepage": "https://brmmm3.github.io/zar-rs/",
+   "src": [
+    "hn"
+   ],
+   "buzz": 6.696,
+   "first_seen": "2026-12-01",
+   "downloads": 1668,
+   "ai": {
+    "cim": "Modern, gyors archívumkezelő és könyvtár",
+    "mit_csinal": "A zip és tar formátumok modern alternatívája, amely villámgyors tömörítést és azonnali fájlelérést kínál kibontás nélkül. Tartalmaz grafikus felületet, parancssori eszközt és rengeteg programozási nyelvhez illesztőt. Különlegessége az AI-ügynököket kiszolgáló beépített MCP szerver.",
+    "mire_jo": "Nagy adathalmazok hatékony csomagolására vagy AI-ügynökök fájlelérésének biztosítására építheted be projektjeidbe.",
+    "kategoria": "eszköz",
+    "telefonrol": "nem",
+    "egyezes": 65,
+    "miert": "Bár alapvetően rendszerszintű Rust eszköz, az MCP-támogatás és a nyelvi kötések miatt hasznos lehet AI-ügynökös projektekben."
+   },
+   "score": 58.9
+  },
+  {
+   "full": "wespreadjam/openaeo",
+   "url": "https://github.com/wespreadjam/openaeo",
+   "desc": "",
+   "lang": "Python",
+   "stars": 617,
+   "forks": 59,
+   "growth": 308.5,
+   "hn_points": 0,
+   "hn_comments": 0,
+   "hn_url": "",
+   "topics": [],
+   "created": "2026-11-29",
+   "pushed": "2026-12-01",
+   "license": "MIT",
+   "homepage": "",
+   "src": [
+    "új"
+   ],
+   "buzz": 7.02,
+   "first_seen": "2026-12-01",
+   "downloads": 0,
+   "ai": {
+    "cim": "AI-ajánlásokat elemző és optimalizáló eszköz",
+    "mit_csinal": "Segít kielemezni, hogy a nagy nyelvi modellek, mint a ChatGPT vagy a Claude, ajánlják-e az adott terméket a felhasználók kérdéseire. Feltérképezi az elhangzott állítások pontosságát és összeveti azokat a versenytársak adataival. Gyakorlati útmutatót és lépésről lépésre követhető ellenőrző listát ad a láthatóság növeléséhez.",
+    "mire_jo": "Saját appjaid és szolgáltatásaid piackutatására használhatod, hogy kiderítsd, hogyan említi őket a ChatGPT vagy a Gemini.",
+    "kategoria": "AI",
+    "telefonrol": "részben",
+    "egyezes": 60,
+    "miert": "Hasznos módszertan az AI ökoszisztémához, de inkább marketing és termékpozicionálás, mint technikai fejlesztés."
+   },
+   "score": 56.9
+  },
+  {
+   "full": "erkamyaman/rea-games",
+   "url": "https://github.com/erkamyaman/rea-games",
+   "desc": "Reverse-engineer any game, rebuild it in any engine (web, Rust, Godot) and prove the rebuild plays the same, frame by frame. Behavior specs in the open GAME.md format.",
+   "lang": "JavaScript",
+   "stars": 625,
+   "forks": 130,
+   "growth": 104.2,
+   "hn_points": 0,
+   "hn_comments": 0,
+   "hn_url": "",
+   "topics": [
+    "2048",
+    "agent-skills",
+    "bevy",
+    "canvas",
+    "claude-code",
+    "clean-room"
+   ],
+   "created": "2026-11-25",
+   "pushed": "2026-12-01",
+   "license": "MIT",
+   "homepage": "https://erkamyaman.github.io/rea-games",
+   "src": [
+    "új"
+   ],
+   "buzz": 5.943,
+   "first_seen": "2026-12-01",
+   "downloads": 0,
+   "ai": {
+    "cim": "Játékok újraépítése és pontos tesztelése",
+    "mit_csinal": "Klasszikus webes játékokat elemez ki, és egységes szabályleírások alapján újraépíti őket különböző motorokhoz. Kockáról kockára ellenőrzi, hogy az új verziók pontosan úgy viselkednek-e, mint az eredeti programok. Az elkészült változatok azonnal futtathatók és kipróbálhatók közvetlenül a böngészőből.",
+    "mire_jo": "Ötleteket meríthetsz belőle játéklogikák specifikálására, vagy azonnal játszhatsz az újraalkotott minijátékokkal a telefonodon.",
+    "kategoria": "játék",
+    "telefonrol": "igen",
+    "egyezes": 58,
+    "miert": "Mobilon is azonnal kipróbálható a böngészőben, de kevésbé kötődik az Android és AI fókuszaidhoz."
+   },
+   "score": 52.5
+  },
+  {
+   "full": "Robbyant/lingbot-map",
+   "url": "https://github.com/Robbyant/lingbot-map",
+   "desc": "[ECCV 2026 Best Paper Award Candidate] LingBot-Map: Geometric Context Transformer for Streaming 3D Reconstruction",
+   "lang": "Python",
+   "stars": 19411,
+   "forks": 2058,
+   "growth": 69.0,
+   "hn_points": 0,
+   "hn_comments": 0,
+   "hn_url": "",
+   "topics": [
+    "3d-reconstruction",
+    "3d-vision",
+    "computer-vision",
+    "multi-view-stereo",
+    "reconstruction",
+    "slam"
+   ],
+   "created": "2026-04-15",
+   "pushed": "2026-11-30",
+   "license": "Apache-2.0",
+   "homepage": "",
+   "src": [],
+   "buzz": 6.223,
+   "first_seen": "2026-12-01",
+   "downloads": 0,
+   "score": 46.3
+  },
+  {
+   "full": "HSgod/ps5-fpsunlocker-gta6",
+   "url": "https://github.com/HSgod/ps5-fpsunlocker-gta6",
+   "desc": "Unlock FPS and enable FrameGen on Vice City for jailbroken PS5, better than ever before [.elf]",
+   "lang": "C",
+   "stars": 649,
+   "forks": 34,
+   "growth": 129.8,
+   "hn_points": 0,
+   "hn_comments": 0,
+   "hn_url": "",
+   "topics": [
+    "fpsunlocker",
+    "gta6",
+    "gtavi",
+    "ps5",
+    "ps5-payload"
+   ],
+   "created": "2026-11-26",
+   "pushed": "2026-12-01",
+   "license": "GPL-3.0",
+   "homepage": "",
+   "src": [
+    "új"
+   ],
+   "buzz": 6.169,
+   "first_seen": "2026-12-01",
+   "downloads": 30855,
+   "score": 45.9
+  },
+  {
+   "full": "Robbyant/lingbot-map-v2",
+   "url": "https://github.com/Robbyant/lingbot-map-v2",
+   "desc": "LingBot-Map 2.0: Reconsolidatable Streaming 3D Reconstruction",
+   "lang": "Python",
+   "stars": 603,
+   "forks": 24,
+   "growth": 120.6,
+   "hn_points": 0,
+   "hn_comments": 0,
+   "hn_url": "",
+   "topics": [
+    "3d-vision",
+    "reconstruction",
+    "slam"
+   ],
+   "created": "2026-11-26",
+   "pushed": "2026-12-01",
+   "license": "",
+   "homepage": "",
+   "src": [
+    "új"
+   ],
+   "buzz": 6.081,
+   "first_seen": "2026-12-01",
+   "downloads": 0,
+   "score": 45.3
+  },
+  {
+   "full": "Fanch-hui/agy-lab",
+   "url": "https://github.com/Fanch-hui/agy-lab",
+   "desc": "将你的GPT订阅、第三方模型接入agy    Isolated local experiment harness for Antigravity on macOS (Apple Silicon and Intel), Windows x64, and Linux x64 with native third-party OpenAI-compatible models, ChatGPT subscription sign-in, multi-account switching, and optional Chinese UI integration.",
+   "lang": "JavaScript",
+   "stars": 567,
+   "forks": 39,
+   "growth": 113.4,
+   "hn_points": 0,
+   "hn_comments": 0,
+   "hn_url": "",
+   "topics": [
+    "antigravity",
+    "antigravity-cli",
+    "antigravity-plugin",
+    "antigravity-plugins",
+    "chatgpt"
+   ],
+   "created": "2026-11-26",
+   "pushed": "2026-12-01",
+   "license": "MIT",
+   "homepage": "",
+   "src": [
+    "új"
+   ],
+   "buzz": 6.008,
+   "first_seen": "2026-12-01",
+   "downloads": 195,
+   "score": 44.7
+  },
+  {
+   "full": "eelbaz/Recursive-Self-Improving-Loopers",
+   "url": "https://github.com/eelbaz/Recursive-Self-Improving-Loopers",
+   "desc": "Recursive Self Improving Loopers: Autonomous Multi-Generation Recursive Self-Improvement (SelfWrite) & Banach Fixed-Point Alignment for Looped MoE Transformers",
+   "lang": "Python",
+   "stars": 640,
+   "forks": 88,
+   "growth": 106.7,
+   "hn_points": 0,
+   "hn_comments": 0,
+   "hn_url": "",
+   "topics": [],
+   "created": "2026-11-25",
+   "pushed": "2026-11-27",
+   "license": "",
+   "homepage": "",
+   "src": [
+    "új"
+   ],
+   "buzz": 5.972,
+   "first_seen": "2026-12-01",
+   "downloads": 0,
+   "score": 44.4
+  },
+  {
+   "full": "DimitriFourny/fast-decomp",
+   "url": "https://github.com/DimitriFourny/fast-decomp",
+   "desc": "Ultrafast x86-64 decompiler",
+   "lang": "Rust",
+   "stars": 524,
+   "forks": 45,
+   "growth": 104.8,
+   "hn_points": 0,
+   "hn_comments": 0,
+   "hn_url": "",
+   "topics": [],
+   "created": "2026-11-26",
+   "pushed": "2026-11-29",
+   "license": "MIT",
+   "homepage": "",
+   "src": [
+    "új"
+   ],
+   "buzz": 5.914,
+   "first_seen": "2026-12-01",
+   "downloads": 0,
+   "ai": {
+    "cim": "Villámgyors x86-64 kódvisszafejtő eszköz",
+    "mit_csinal": "Lefordított számítógépes programfájlokat elemez és alakít vissza könnyebben olvasható, C nyelvű kóddá. Mindezt kiemelkedően nagy sebességgel teszi, így hatalmas fájlokat is másodpercek alatt átláthatóvá alakít. Kifejezetten úgy tervezték, hogy az előállított kódot emberek és AI-kódértelmezők is könnyen kereshessék.",
+    "mire_jo": "Asztali alkalmazások belső működését derítheted fel vele gyorsan forráskód hiányában.",
+    "kategoria": "eszköz",
+    "telefonrol": "nem",
+    "egyezes": 30,
+    "miert": "Alacsony szintű asztali binárisok vizsgálatára való, ami távol esik az Androidos és mindennapi appfejlesztéstől."
+   },
+   "score": 35.6
+  },
+  {
+   "full": "lobomfz/VIctory-xmem",
+   "url": "https://github.com/lobomfz/VIctory-xmem",
+   "desc": "",
+   "lang": "Rust",
+   "stars": 846,
+   "forks": 183,
+   "growth": 282.0,
+   "hn_points": 0,
+   "hn_comments": 0,
+   "hn_url": "",
+   "topics": [],
+   "created": "2026-11-28",
+   "pushed": "2026-12-01",
+   "license": "GPL-3.0",
+   "homepage": "",
+   "src": [
+    "új"
+   ],
+   "buzz": 6.994,
+   "first_seen": "2026-12-01",
+   "downloads": 0,
+   "ai": {
+    "cim": "Optimalizált Linuxos játékkonzol-futtató AMD kártyákra",
+    "mit_csinal": "Egy speciális memóriakezelési megoldás Linux alá, amely AMD videokártyákon javítja a konzolos játékok futtatását. A memóriát közvetlenül a GPU-hoz köti, elkerülve a felesleges képkockánkénti másolgatást. Csak saját forrásból származó játékmentésekkel és lemezképekkel működik.",
+    "mire_jo": "Nagyteljesítményű asztali Linux gépen futtatható konzolos emulációhoz, mindennapi app- vagy AI-fejlesztéshez nem alkalmazható.",
+    "kategoria": "játék",
+    "telefonrol": "nem",
+    "egyezes": 15,
+    "miert": "Nagyon specifikus asztali Linuxos és hardveres réteg, távol áll a mobil- és AI-projektektől."
+   },
+   "score": 29.8
+  },
+  {
+   "full": "Dgkncn/g1-acq-plus",
+   "url": "https://github.com/Dgkncn/g1-acq-plus",
+   "desc": "🚨【今日更新：目前貌似只有土区 Ultra 5x 还可以开，20x 等口子都已经封堵，还在发掘中，等待新的方案出来】Google One 隐藏优惠模块 — @zixunclub",
+   "lang": "Python",
+   "stars": 596,
+   "forks": 244,
+   "growth": 99.3,
+   "hn_points": 0,
+   "hn_comments": 0,
+   "hn_url": "",
+   "topics": [],
+   "created": "2026-11-25",
+   "pushed": "2026-12-01",
+   "license": "",
+   "homepage": "",
+   "src": [
+    "új"
+   ],
+   "buzz": 5.887,
+   "first_seen": "2026-12-01",
+   "downloads": 0,
+   "ai": {
+    "cim": "Rejtett Google One előfizetési segéd",
+    "mit_csinal": "Olyan kódokat és beállításokat tartalmaz, amelyekkel rejtett vagy kedvezményes Google One és Gemini csomagokhoz próbálnak hozzáférni. Hálózati kérések átírásával és emulátoros módosításokkal kommunikál az alkalmazásboltok fizetési felületeivel. Elsősorban bizonyos régiókban működő speciális ajánlatok kihasználására készült.",
+    "mire_jo": "Példaként szolgálhat arra, hogyan működik a Google Play számlázási rendszere a kulisszák mögött.",
+    "kategoria": "egyéb",
+    "telefonrol": "nem",
+    "egyezes": 20,
+    "miert": "Kétes megbízhatóságú, kiskapukra épülő kínai nyelvű szkriptcsomag, ami nem alkalmas tartós beépítésre."
+   },
+   "score": 29.5
+  },
+  {
+   "full": "stonemillkeystone33/nsp-box-emulator-x64",
+   "url": "https://github.com/stonemillkeystone33/nsp-box-emulator-x64",
+   "desc": "NSP Box, NSP Box Download Free Windows x64, NSP Box Pro Portable Studio Setup, Nsp Box Emulator",
+   "lang": "Python",
+   "stars": 677,
+   "forks": 13,
+   "growth": 677.0,
+   "hn_points": 0,
+   "hn_comments": 0,
+   "hn_url": "",
+   "topics": [
+    "box",
+    "download",
+    "emulator",
+    "free",
+    "nsp",
+    "nsp-box"
+   ],
+   "created": "2026-11-30",
+   "pushed": "2026-11-30",
+   "license": "MIT",
+   "homepage": "",
+   "src": [
+    "új"
+   ],
+   "buzz": 7.823,
+   "first_seen": "2026-12-01",
+   "downloads": 0,
+   "ai": {
+    "cim": "Hordozható Windows futtatókörnyezet és emulátor",
+    "mit_csinal": "Ez egy előre beállított, hordozható munkakörnyezet 64 bites Windows rendszerekre. Segítségével különféle alkalmazásokat és emulált környezeteket lehet futtatni telepítés és háttérfolyamatok nélkül. Minden beállítást és gyorsítótárat közvetlenül egy helyi mappában kezel.",
+    "mire_jo": "Kizárólag asztali Windows alatt használható tesztelésre vagy emulációs eszközök hordozható futtatására, a profilodhoz kevéssé illeszkedik.",
+    "kategoria": "eszköz",
+    "telefonrol": "nem",
+    "egyezes": 10,
+    "miert": "Kifejezetten asztali Windowsra készült emulátorcsomag, nincs kapcsolata AI-val, mobillal vagy látásszenzorokkal."
+   },
+   "score": 29.3
+  },
+  {
+   "full": "eikkapine/jaxe",
+   "url": "https://github.com/eikkapine/jaxe",
+   "desc": "jaxe: Xbox Series compatibility layer, tuned for stable frame pacing. GPL-3.0.",
+   "lang": "Rust",
+   "stars": 888,
+   "forks": 139,
+   "growth": 222.0,
+   "hn_points": 0,
+   "hn_comments": 0,
+   "hn_url": "",
+   "topics": [],
+   "created": "2026-11-27",
+   "pushed": "2026-12-01",
+   "license": "GPL-3.0",
+   "homepage": "",
+   "src": [
+    "új"
+   ],
+   "buzz": 6.765,
+   "first_seen": "2026-12-01",
+   "downloads": 645,
+   "ai": {
+    "cim": "Xbox Series kompatibilitási réteg",
+    "mit_csinal": "Ez egy Rust nyelven írt kompatibilitási réteg, amely az Xbox Series játékok futtatását célozza más rendszereken. Különös figyelmet fordít a stabil képkockasebesség és a képi folyamatosság biztosítására. Még korai fázisban lévő kísérleti projekt.",
+    "mire_jo": "Konzol-emuláció vagy alacsony szintű grafikai rendszerek tanulmányozására alkalmas.",
+    "kategoria": "egyéb",
+    "telefonrol": "nem",
+    "egyezes": 10,
+    "miert": "Nagyon távol áll a mindennapi appoktól, AI-tól és az Android-fejlesztéstől."
+   },
+   "score": 26.1
+  },
   {
    "full": "QuixiAI/nvdriver",
    "url": "https://github.com/QuixiAI/nvdriver",
@@ -26,7 +856,8 @@
    "buzz": 15.047,
    "first_seen": "2026-11-30",
    "downloads": 0,
-   "score": 100.0
+   "score": 100.0,
+   "old": true
   },
   {
    "full": "abedegno/borland-reborn",
@@ -58,7 +889,8 @@
    "buzz": 12.768,
    "first_seen": "2026-11-30",
    "downloads": 290,
-   "score": 84.9
+   "score": 84.9,
+   "old": true
   },
   {
    "full": "zkpstandard/latticefrontier",
@@ -83,7 +915,8 @@
    "buzz": 10.763,
    "first_seen": "2026-11-30",
    "downloads": 0,
-   "score": 71.5
+   "score": 71.5,
+   "old": true
   },
   {
    "full": "yetone/magpie",
@@ -112,7 +945,8 @@
    "buzz": 8.363,
    "first_seen": "2026-11-30",
    "downloads": 274,
-   "score": 55.6
+   "score": 55.6,
+   "old": true
   },
   {
    "full": "oatraven/pro-tools-audio-x64",
@@ -143,7 +977,8 @@
    "buzz": 8.003,
    "first_seen": "2026-11-30",
    "downloads": 0,
-   "score": 53.2
+   "score": 53.2,
+   "old": true
   },
   {
    "full": "AttilaHuff/roblox-executor-x64",
@@ -174,7 +1009,8 @@
    "buzz": 7.98,
    "first_seen": "2026-11-30",
    "downloads": 0,
-   "score": 53.0
+   "score": 53.0,
+   "old": true
   },
   {
    "full": "syscall879/nsp-box-emulator-x64",
@@ -205,7 +1041,8 @@
    "buzz": 7.966,
    "first_seen": "2026-11-30",
    "downloads": 0,
-   "score": 52.9
+   "score": 52.9,
+   "old": true
   },
   {
    "full": "chunkbuffer/gemma-3-local-ai-win64",
@@ -236,7 +1073,8 @@
    "buzz": 7.936,
    "first_seen": "2026-11-30",
    "downloads": 0,
-   "score": 52.7
+   "score": 52.7,
+   "old": true
   },
   {
    "full": "egretprairie62787/solana-bot-cli",
@@ -267,7 +1105,8 @@
    "buzz": 7.875,
    "first_seen": "2026-11-30",
    "downloads": 0,
-   "score": 52.3
+   "score": 52.3,
+   "old": true
   },
   {
    "full": "douglas3554/uniswap-v4-mev-bot",
@@ -298,7 +1137,8 @@
    "buzz": 7.856,
    "first_seen": "2026-11-30",
    "downloads": 0,
-   "score": 52.2
+   "score": 52.2,
+   "old": true
   },
   {
    "full": "sparktart87/localsend-pro",
@@ -329,7 +1169,8 @@
    "buzz": 7.83,
    "first_seen": "2026-11-30",
    "downloads": 0,
-   "score": 52.0
+   "score": 52.0,
+   "old": true
   },
   {
    "full": "tantivyassembly/american-truck-simulator-companion-x64",
@@ -360,7 +1201,8 @@
    "buzz": 7.819,
    "first_seen": "2026-11-30",
    "downloads": 0,
-   "score": 52.0
+   "score": 52.0,
+   "old": true
   },
   {
    "full": "statorwander4815/reaper-daw",
@@ -391,7 +1233,8 @@
    "buzz": 7.803,
    "first_seen": "2026-11-30",
    "downloads": 0,
-   "score": 51.9
+   "score": 51.9,
+   "old": true
   },
   {
    "full": "Nwflower/Reims-Go",
@@ -422,7 +1265,8 @@
    "buzz": 7.484,
    "first_seen": "2026-11-30",
    "downloads": 3739,
-   "score": 49.7
+   "score": 49.7,
+   "old": true
   },
   {
    "full": "oxydizer/rediwm",
@@ -452,7 +1296,8 @@
    "buzz": 7.473,
    "first_seen": "2026-11-30",
    "downloads": 768,
-   "score": 49.7
+   "score": 49.7,
+   "old": true
   },
   {
    "full": "sctplab/usrsctp",
@@ -476,7 +1321,8 @@
    "buzz": 7.295,
    "first_seen": "2026-11-30",
    "downloads": 0,
-   "score": 48.5
+   "score": 48.5,
+   "old": true
   },
   {
    "full": "gokayfem/glsl-studies",
@@ -507,7 +1353,8 @@
    "buzz": 6.982,
    "first_seen": "2026-11-30",
    "downloads": 0,
-   "score": 46.4
+   "score": 46.4,
+   "old": true
   },
   {
    "full": "readmet3xt-lab/foxhound",
@@ -531,7 +1378,8 @@
    "buzz": 6.66,
    "first_seen": "2026-11-30",
    "downloads": 34021,
-   "score": 44.3
+   "score": 44.3,
+   "old": true
   },
   {
    "full": "webbrain-one/webbrain",
@@ -562,7 +1410,8 @@
    "buzz": 6.636,
    "first_seen": "2026-11-30",
    "downloads": 476,
-   "score": 44.1
+   "score": 44.1,
+   "old": true
   },
   {
    "full": "linjiejim/ohmwork",
@@ -593,7 +1442,8 @@
    "buzz": 6.545,
    "first_seen": "2026-11-30",
    "downloads": 0,
-   "score": 43.5
+   "score": 43.5,
+   "old": true
   },
   {
    "full": "LUC4N3X/Levyra-deepsound",
@@ -624,7 +1474,8 @@
    "buzz": 6.496,
    "first_seen": "2026-11-30",
    "downloads": 5534,
-   "score": 43.2
+   "score": 43.2,
+   "old": true
   },
   {
    "full": "rasbt/LLMs-from-scratch",
@@ -653,7 +1504,8 @@
    "buzz": 6.407,
    "first_seen": "2026-11-30",
    "downloads": 0,
-   "score": 42.6
+   "score": 42.6,
+   "old": true
   },
   {
    "full": "stellarr-studio/kelvaroq",
@@ -677,7 +1529,8 @@
    "buzz": 6.035,
    "first_seen": "2026-11-30",
    "downloads": 15622,
-   "score": 40.1
+   "score": 40.1,
+   "old": true
   },
   {
    "full": "xiaojieonly/Ehviewer_CN_SXJ",
@@ -706,7 +1559,8 @@
    "buzz": 5.835,
    "first_seen": "2026-11-30",
    "downloads": 3374371,
-   "score": 38.8
+   "score": 38.8,
+   "old": true
   },
   {
    "full": "crewAIInc/crewAI",
@@ -734,7 +1588,8 @@
    "buzz": 5.788,
    "first_seen": "2026-11-30",
    "downloads": 0,
-   "score": 38.5
+   "score": 38.5,
+   "old": true
   },
   {
    "full": "Zabaca/peat",
@@ -2373,753 +3228,6 @@
    "first_seen": "2026-11-28",
    "downloads": 0,
    "score": 62.3,
-   "old": true
-  },
-  {
-   "full": "gary23w/f-ck_data_brokers",
-   "url": "https://github.com/gary23w/f-ck_data_brokers",
-   "desc": "fck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
-   "lang": "Python",
-   "stars": 506,
-   "forks": 23,
-   "growth": 506.0,
-   "hn_points": 240,
-   "hn_comments": 52,
-   "hn_url": "https://news.ycombinator.com/item?id=50658191",
-   "topics": [
-    "ccpa",
-    "cli",
-    "data-brokers",
-    "data-deletion",
-    "gdpr",
-    "lgpd"
-   ],
-   "created": "2026-11-26",
-   "pushed": "2026-11-27",
-   "license": "MIT",
-   "homepage": "https://agent.garrettstimpson.ca/remove",
-   "src": [
-    "új",
-    "hn"
-   ],
-   "buzz": 15.644,
-   "first_seen": "2026-11-27",
-   "downloads": 0,
-   "score": 100.0,
-   "old": true
-  },
-  {
-   "full": "antonpictures/youtube-punisher",
-   "url": "https://github.com/antonpictures/youtube-punisher",
-   "desc": "YouTube Ad Blocker - Chrome / Browser Extension",
-   "lang": "JavaScript",
-   "stars": 223,
-   "forks": 3,
-   "growth": 55.8,
-   "hn_points": 447,
-   "hn_comments": 528,
-   "hn_url": "https://news.ycombinator.com/item?id=50657530",
-   "topics": [
-    "ad-blocker",
-    "ad-blocker-extension",
-    "ad-skipper",
-    "anti-ad",
-    "chrome-extension",
-    "manifest-v3"
-   ],
-   "created": "2026-11-23",
-   "pushed": "2026-11-26",
-   "license": "MIT",
-   "homepage": "https://georgeanton.com/youtube-ad-punisher.html",
-   "src": [
-    "új",
-    "hn"
-   ],
-   "buzz": 14.955,
-   "first_seen": "2026-11-27",
-   "downloads": 0,
-   "score": 95.6,
-   "old": true
-  },
-  {
-   "full": "openai/math",
-   "url": "https://github.com/openai/math",
-   "desc": "",
-   "lang": "Lean",
-   "stars": 18537,
-   "forks": 2044,
-   "growth": 81.2,
-   "hn_points": 180,
-   "hn_comments": 49,
-   "hn_url": "https://news.ycombinator.com/item?id=50644980",
-   "topics": [],
-   "created": "2026-10-06",
-   "pushed": "2026-11-25",
-   "license": "Apache-2.0",
-   "homepage": "",
-   "src": [
-    "hn"
-   ],
-   "buzz": 14.177,
-   "first_seen": "2026-11-27",
-   "downloads": 0,
-   "score": 90.6,
-   "old": true
-  },
-  {
-   "full": "samueleverett01/bss-permanent-separations",
-   "url": "https://github.com/samueleverett01/bss-permanent-separations",
-   "desc": "NP_R ≠ PAR_R, Σ2^R ≠ PAR_R, BIP_R ≠ PAR_R via the permanent (BSS model). Mostly AI-written; Lean formalized",
-   "lang": "Lean",
-   "stars": 18,
-   "forks": 0,
-   "growth": 18.0,
-   "hn_points": 131,
-   "hn_comments": 159,
-   "hn_url": "https://news.ycombinator.com/item?id=50657059",
-   "topics": [],
-   "created": "2026-11-26",
-   "pushed": "2026-11-26",
-   "license": "",
-   "homepage": "",
-   "src": [
-    "új",
-    "hn"
-   ],
-   "buzz": 11.423,
-   "first_seen": "2026-11-27",
-   "downloads": 0,
-   "score": 73.0,
-   "old": true
-  },
-  {
-   "full": "obra/superpowers",
-   "url": "https://github.com/obra/superpowers",
-   "desc": "An agentic skills framework & software development methodology that works.",
-   "lang": "Shell",
-   "stars": 327976,
-   "forks": 29130,
-   "growth": 916.0,
-   "hn_points": 0,
-   "hn_comments": 0,
-   "hn_url": "",
-   "topics": [
-    "ai",
-    "brainstorming",
-    "coding",
-    "obra",
-    "sdlc",
-    "skills"
-   ],
-   "created": "2025-10-09",
-   "pushed": "2026-11-26",
-   "license": "MIT",
-   "homepage": "",
-   "src": [
-    "trending"
-   ],
-   "buzz": 9.361,
-   "first_seen": "2026-11-27",
-   "downloads": 0,
-   "score": 59.8,
-   "old": true
-  },
-  {
-   "full": "eisenzopf/rvoip",
-   "url": "https://github.com/eisenzopf/rvoip",
-   "desc": "Open-source Rust SIP/VoIP stack: SIP, WebRTC, SRTP and AI voice agents behind one API. RFC 7502-benchmarked.",
-   "lang": "Rust",
-   "stars": 469,
-   "forks": 39,
-   "growth": 0.0,
-   "hn_points": 143,
-   "hn_comments": 34,
-   "hn_url": "https://news.ycombinator.com/item?id=50658632",
-   "topics": [
-    "ai-agents",
-    "real-time-communication",
-    "rfc7502",
-    "rtp",
-    "rust",
-    "sbc"
-   ],
-   "created": "2025-04-01",
-   "pushed": "2026-11-27",
-   "license": "MIT",
-   "homepage": "https://crates.io/crates/rvoip",
-   "src": [
-    "hn"
-   ],
-   "buzz": 8.616,
-   "first_seen": "2026-11-27",
-   "downloads": 155,
-   "score": 55.1,
-   "old": true
-  },
-  {
-   "full": "Pixel679-cmyk/windows-titlebar-blur-customizer",
-   "url": "https://github.com/Pixel679-cmyk/windows-titlebar-blur-customizer",
-   "desc": "Customize Windows 10 and 11 title bar effects with Aero, Acrylic, Mica and advanced DWM blur effects.",
-   "lang": "C++",
-   "stars": 1065,
-   "forks": 0,
-   "growth": 1065.0,
-   "hn_points": 0,
-   "hn_comments": 0,
-   "hn_url": "",
-   "topics": [
-    "acrylic",
-    "aero",
-    "aeroglass",
-    "blur",
-    "cplusplus",
-    "cpp"
-   ],
-   "created": "2026-11-26",
-   "pushed": "2026-11-26",
-   "license": "MIT",
-   "homepage": "",
-   "src": [
-    "új"
-   ],
-   "buzz": 8.366,
-   "first_seen": "2026-11-27",
-   "downloads": 19,
-   "score": 53.5,
-   "old": true
-  },
-  {
-   "full": "nexu-io/opengame",
-   "url": "https://github.com/nexu-io/opengame",
-   "desc": "The Super Game Agent — the Unity & Unreal for AI agents, with 100+ viral games to remix. Turn 20+ coding agents (Claude Code, Codex, DeepSeek, etc.) into a full-stack AI game studio. Build and publish 3D & mini-games to WeChat, Douyin, TikTok, Telegram, itch.io, and more.",
-   "lang": "TypeScript",
-   "stars": 1840,
-   "forks": 300,
-   "growth": 920.0,
-   "hn_points": 0,
-   "hn_comments": 0,
-   "hn_url": "",
-   "topics": [
-    "agent-skills",
-    "ai-agents",
-    "ai-game-generator",
-    "claude-code",
-    "codex",
-    "deepseek"
-   ],
-   "created": "2026-11-25",
-   "pushed": "2026-11-27",
-   "license": "Apache-2.0",
-   "homepage": "",
-   "src": [
-    "új"
-   ],
-   "buzz": 8.329,
-   "first_seen": "2026-11-27",
-   "downloads": 0,
-   "score": 53.2,
-   "old": true
-  },
-  {
-   "full": "rxliuli/sim-drop",
-   "url": "https://github.com/rxliuli/sim-drop",
-   "desc": "Drag files into iOS simulators from the Finder sidebar",
-   "lang": "Swift",
-   "stars": 47,
-   "forks": 1,
-   "growth": 4.3,
-   "hn_points": 48,
-   "hn_comments": 10,
-   "hn_url": "https://news.ycombinator.com/item?id=50657070",
-   "topics": [],
-   "created": "2026-11-16",
-   "pushed": "2026-11-26",
-   "license": "GPL-3.0",
-   "homepage": "https://rxliuli.com/project/sim-drop/",
-   "src": [
-    "új",
-    "hn"
-   ],
-   "buzz": 8.066,
-   "first_seen": "2026-11-27",
-   "downloads": 39,
-   "score": 51.6,
-   "old": true
-  },
-  {
-   "full": "superdesigndev/treg",
-   "url": "https://github.com/superdesigndev/treg",
-   "desc": "OpenRouter for agent tools. Join community here: https://discord.gg/6mQYYfFMAn",
-   "lang": "Python",
-   "stars": 9691,
-   "forks": 1001,
-   "growth": 501.0,
-   "hn_points": 0,
-   "hn_comments": 0,
-   "hn_url": "",
-   "topics": [
-    "agents",
-    "api-keys",
-    "cli",
-    "credentials",
-    "developer-tools",
-    "dsh-plugin"
-   ],
-   "created": "2026-07-15",
-   "pushed": "2026-11-27",
-   "license": "",
-   "homepage": "https://treg.to",
-   "src": [
-    "trending"
-   ],
-   "buzz": 8.054,
-   "first_seen": "2026-11-27",
-   "downloads": 17621,
-   "score": 51.5,
-   "old": true
-  },
-  {
-   "full": "DoubleGhosty/cool_fox",
-   "url": "https://github.com/DoubleGhosty/cool_fox",
-   "desc": "cool_fox: Leading CGBJ runtime continuation for GTA VI PC - Pareto residency, Wine/Vulkan fixes, FPS unlock, Port 5 CBV",
-   "lang": "Rust",
-   "stars": 809,
-   "forks": 453,
-   "growth": 809.0,
-   "hn_points": 0,
-   "hn_comments": 0,
-   "hn_url": "",
-   "topics": [],
-   "created": "2026-11-26",
-   "pushed": "2026-11-27",
-   "license": "GPL-3.0",
-   "homepage": "",
-   "src": [
-    "új"
-   ],
-   "buzz": 8.036,
-   "first_seen": "2026-11-27",
-   "downloads": 0,
-   "score": 51.4,
-   "old": true
-  },
-  {
-   "full": "Reukix/Reloc",
-   "url": "https://github.com/Reukix/Reloc",
-   "desc": "iOS accessory-level location simulator over local loopback (iAP2 / MFi-v3 / NMEA)",
-   "lang": "Swift",
-   "stars": 1266,
-   "forks": 239,
-   "growth": 633.0,
-   "hn_points": 0,
-   "hn_comments": 0,
-   "hn_url": "",
-   "topics": [],
-   "created": "2026-11-25",
-   "pushed": "2026-11-27",
-   "license": "AGPL-3.0",
-   "homepage": "",
-   "src": [
-    "új"
-   ],
-   "buzz": 7.881,
-   "first_seen": "2026-11-27",
-   "downloads": 5017,
-   "score": 50.4,
-   "old": true
-  },
-  {
-   "full": "0x1A6C1A9Y/focus-clock",
-   "url": "https://github.com/0x1A6C1A9Y/focus-clock",
-   "desc": "Un minuteur web minimal pour se concentrer, faire une pause et avancer une chose à la fois.",
-   "lang": "HTML",
-   "stars": 549,
-   "forks": 3,
-   "growth": 549.0,
-   "hn_points": 0,
-   "hn_comments": 0,
-   "hn_url": "",
-   "topics": [],
-   "created": "2026-11-26",
-   "pushed": "2026-11-26",
-   "license": "",
-   "homepage": "",
-   "src": [
-    "új"
-   ],
-   "buzz": 7.572,
-   "first_seen": "2026-11-27",
-   "downloads": 0,
-   "score": 48.4,
-   "old": true
-  },
-  {
-   "full": "cursor/plugins",
-   "url": "https://github.com/cursor/plugins",
-   "desc": "Cursor plugin specification and official plugins",
-   "lang": "TypeScript",
-   "stars": 19915,
-   "forks": 2200,
-   "growth": 242.0,
-   "hn_points": 0,
-   "hn_comments": 0,
-   "hn_url": "",
-   "topics": [],
-   "created": "2026-01-23",
-   "pushed": "2026-11-26",
-   "license": "",
-   "homepage": "",
-   "src": [
-    "trending"
-   ],
-   "buzz": 7.473,
-   "first_seen": "2026-11-27",
-   "downloads": 0,
-   "score": 47.8,
-   "old": true
-  },
-  {
-   "full": "ZigZagBoi1/ScarlettPort",
-   "url": "https://github.com/ZigZagBoi1/ScarlettPort",
-   "desc": "Native PC port layer for an Xbox Series X|S title: the game's x64 code runs on your CPU and its RDNA2 GPU code is recompiled for your graphics card. Bring your own files.",
-   "lang": "Rust",
-   "stars": 989,
-   "forks": 126,
-   "growth": 329.7,
-   "hn_points": 0,
-   "hn_comments": 0,
-   "hn_url": "",
-   "topics": [
-    "amd",
-    "compatibility-layer",
-    "d3d12",
-    "directx12",
-    "dxil",
-    "game-port"
-   ],
-   "created": "2026-11-24",
-   "pushed": "2026-11-27",
-   "license": "",
-   "homepage": "",
-   "src": [
-    "új"
-   ],
-   "buzz": 7.181,
-   "first_seen": "2026-11-27",
-   "downloads": 13573,
-   "score": 45.9,
-   "old": true
-  },
-  {
-   "full": "Moh4696/inkworks-skill",
-   "url": "https://github.com/Moh4696/inkworks-skill",
-   "desc": "Inkworks: an agent skill for interactive 3D how-it-works pages drawn like an engineering sheet.",
-   "lang": "JavaScript",
-   "stars": 513,
-   "forks": 52,
-   "growth": 256.5,
-   "hn_points": 0,
-   "hn_comments": 0,
-   "hn_url": "",
-   "topics": [
-    "3d",
-    "agent-skills",
-    "claude-code",
-    "education",
-    "explainer",
-    "threejs"
-   ],
-   "created": "2026-11-25",
-   "pushed": "2026-11-25",
-   "license": "MIT",
-   "homepage": "https://x.com/exploraX_",
-   "src": [
-    "új"
-   ],
-   "buzz": 6.799,
-   "first_seen": "2026-11-27",
-   "downloads": 0,
-   "score": 43.5,
-   "old": true
-  },
-  {
-   "full": "zortos293/XSEmu",
-   "url": "https://github.com/zortos293/XSEmu",
-   "desc": "Experimental Xbox Series X|S (GDK) title runner for Windows, built on the XCL translation layer: D3D12.X to D3D12, RDNA2 shaders to DXIL.",
-   "lang": "Rust",
-   "stars": 826,
-   "forks": 58,
-   "growth": 206.5,
-   "hn_points": 0,
-   "hn_comments": 0,
-   "hn_url": "",
-   "topics": [
-    "compatibility-layer",
-    "d3d12",
-    "dxil",
-    "emulator",
-    "gdk",
-    "hlsl"
-   ],
-   "created": "2026-11-23",
-   "pushed": "2026-11-27",
-   "license": "GPL-2.0",
-   "homepage": "",
-   "src": [
-    "új"
-   ],
-   "buzz": 6.679,
-   "first_seen": "2026-11-27",
-   "downloads": 2048,
-   "score": 42.7,
-   "old": true
-  },
-  {
-   "full": "ProjectLeonidaL/leonida",
-   "url": "https://github.com/ProjectLeonidaL/leonida",
-   "desc": "Continuation of Project Leonida, aiming to bring GTA VI from Xbox to PC through static recompilation.",
-   "lang": "Rust",
-   "stars": 531,
-   "forks": 81,
-   "growth": 177.0,
-   "hn_points": 0,
-   "hn_comments": 0,
-   "hn_url": "",
-   "topics": [
-    "community-driven",
-    "gta6",
-    "gta6-pc",
-    "gtavi",
-    "leonida",
-    "open-source"
-   ],
-   "created": "2026-11-24",
-   "pushed": "2026-11-27",
-   "license": "GPL-3.0",
-   "homepage": "",
-   "src": [
-    "új"
-   ],
-   "buzz": 6.437,
-   "first_seen": "2026-11-27",
-   "downloads": 0,
-   "score": 41.1,
-   "old": true
-  },
-  {
-   "full": "peak85-sketch/stardew-valley-mod-manager",
-   "url": "https://github.com/peak85-sketch/stardew-valley-mod-manager",
-   "desc": "Free open-source Stardew Valley mod manager for Windows with SMAPI support, mod updates and custom profiles.",
-   "lang": "C#",
-   "stars": 509,
-   "forks": 0,
-   "growth": 127.2,
-   "hn_points": 0,
-   "hn_comments": 0,
-   "hn_url": "",
-   "topics": [
-    "avaloniaui",
-    "cross-platform",
-    "csharp",
-    "desktop",
-    "desktop-application",
-    "dotnet"
-   ],
-   "created": "2026-11-23",
-   "pushed": "2026-11-23",
-   "license": "MIT",
-   "homepage": "",
-   "src": [
-    "új"
-   ],
-   "buzz": 6.101,
-   "first_seen": "2026-11-27",
-   "downloads": 22,
-   "score": 39.0,
-   "old": true
-  },
-  {
-   "full": "flutter/flutter",
-   "url": "https://github.com/flutter/flutter",
-   "desc": "Flutter makes it easy and fast to build beautiful apps for mobile and beyond",
-   "lang": "Dart",
-   "stars": 181567,
-   "forks": 32027,
-   "growth": 35.3,
-   "hn_points": 0,
-   "hn_comments": 0,
-   "hn_url": "",
-   "topics": [
-    "android",
-    "app-framework",
-    "cross-platform",
-    "dart",
-    "dart-platform",
-    "desktop"
-   ],
-   "created": "2015-03-06",
-   "pushed": "2026-11-27",
-   "license": "BSD-3-Clause",
-   "homepage": "https://flutter.dev",
-   "src": [],
-   "buzz": 6.014,
-   "first_seen": "2026-11-27",
-   "downloads": 0,
-   "score": 38.4,
-   "old": true
-  },
-  {
-   "full": "Developer-Y/cs-video-courses",
-   "url": "https://github.com/Developer-Y/cs-video-courses",
-   "desc": "List of Computer Science courses with video lectures.",
-   "lang": "",
-   "stars": 85002,
-   "forks": 11672,
-   "growth": 36.4,
-   "hn_points": 0,
-   "hn_comments": 0,
-   "hn_url": "",
-   "topics": [
-    "algorithms",
-    "bioinformatics",
-    "computational-biology",
-    "computational-physics",
-    "computer-architecture",
-    "computer-science"
-   ],
-   "created": "2016-10-21",
-   "pushed": "2026-11-24",
-   "license": "",
-   "homepage": "",
-   "src": [],
-   "buzz": 5.893,
-   "first_seen": "2026-11-27",
-   "downloads": 0,
-   "score": 37.7,
-   "old": true
-  },
-  {
-   "full": "samuelgursky/davinci-resolve-mcp",
-   "url": "https://github.com/samuelgursky/davinci-resolve-mcp",
-   "desc": "MCP server integration for DaVinci Resolve Studio",
-   "lang": "Python",
-   "stars": 4450,
-   "forks": 506,
-   "growth": 66.0,
-   "hn_points": 0,
-   "hn_comments": 0,
-   "hn_url": "",
-   "topics": [
-    "blackmagic",
-    "blackmagic-design",
-    "blackmagicdesign",
-    "davinci-resolve",
-    "davinciresolve",
-    "mcp"
-   ],
-   "created": "2025-03-18",
-   "pushed": "2026-11-27",
-   "license": "MIT",
-   "homepage": "",
-   "src": [
-    "trending"
-   ],
-   "buzz": 5.885,
-   "first_seen": "2026-11-27",
-   "downloads": 0,
-   "score": 37.6,
-   "old": true
-  },
-  {
-   "full": "tianma-if/edgeever",
-   "url": "https://github.com/tianma-if/edgeever",
-   "desc": "AI-native note-taking app & Evernote/Obsidian alternative. Instant all-platform sync, rich notes (tables, mind maps, diagrams, posters), web clipper & MCP. 100% free on Cloudflare or Docker.",
-   "lang": "TypeScript",
-   "stars": 3639,
-   "forks": 1882,
-   "growth": 58.0,
-   "hn_points": 0,
-   "hn_comments": 0,
-   "hn_url": "",
-   "topics": [
-    "ai-agent",
-    "cloudflare",
-    "cloudflare-workers",
-    "diagrams",
-    "docker",
-    "evernote"
-   ],
-   "created": "2026-06-26",
-   "pushed": "2026-11-27",
-   "license": "AGPL-3.0",
-   "homepage": "https://edgeever.org",
-   "src": [
-    "trending"
-   ],
-   "buzz": 5.717,
-   "first_seen": "2026-11-27",
-   "downloads": 55584,
-   "score": 36.5,
-   "old": true
-  },
-  {
-   "full": "sxyazi/yazi",
-   "url": "https://github.com/sxyazi/yazi",
-   "desc": "💥 Blazing fast terminal file manager written in Rust, based on async I/O.",
-   "lang": "Rust",
-   "stars": 43697,
-   "forks": 1081,
-   "growth": 28.0,
-   "hn_points": 0,
-   "hn_comments": 0,
-   "hn_url": "",
-   "topics": [
-    "android",
-    "asyncio",
-    "cli",
-    "command-line",
-    "concurrency",
-    "cross-platform"
-   ],
-   "created": "2023-07-08",
-   "pushed": "2026-11-22",
-   "license": "MIT",
-   "homepage": "https://yazi-rs.github.io",
-   "src": [],
-   "buzz": 5.504,
-   "first_seen": "2026-11-27",
-   "downloads": 692683,
-   "score": 35.2,
-   "old": true
-  },
-  {
-   "full": "DioxusLabs/dioxus",
-   "url": "https://github.com/DioxusLabs/dioxus",
-   "desc": "Fullstack app framework for web, desktop, and mobile.",
-   "lang": "Rust",
-   "stars": 39948,
-   "forks": 1996,
-   "growth": 18.0,
-   "hn_points": 0,
-   "hn_comments": 0,
-   "hn_url": "",
-   "topics": [
-    "android",
-    "css",
-    "desktop",
-    "html",
-    "ios",
-    "native"
-   ],
-   "created": "2021-01-15",
-   "pushed": "2026-11-27",
-   "license": "Apache-2.0",
-   "homepage": "https://dioxuslabs.com",
-   "src": [],
-   "buzz": 5.064,
-   "first_seen": "2026-11-27",
-   "downloads": 309540,
-   "score": 32.4,
    "old": true
   }
  ]
