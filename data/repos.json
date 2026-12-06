@@ -1,8 +1,883 @@
 {
- "date": "2026-12-05",
- "generated": "2026-12-05T13:13+00:00",
+ "date": "2026-12-06",
+ "generated": "2026-12-06T13:14+00:00",
  "model": "gemini-flash-latest",
  "items": [
+  {
+   "full": "openai/mcpfs",
+   "url": "https://github.com/openai/mcpfs",
+   "desc": "MCP Filesystem Tools",
+   "lang": "Rust",
+   "stars": 2219,
+   "forks": 117,
+   "growth": 1534.0,
+   "hn_points": 129,
+   "hn_comments": 59,
+   "hn_url": "https://news.ycombinator.com/item?id=50773105",
+   "topics": [],
+   "created": "2026-12-01",
+   "pushed": "2026-12-01",
+   "license": "Apache-2.0",
+   "homepage": "",
+   "src": [
+    "új",
+    "hn"
+   ],
+   "buzz": 16.356,
+   "first_seen": "2026-12-06",
+   "downloads": 0,
+   "ai": {
+    "cim": "MCP szerverek Linux fájlrendszerként",
+    "mit_csinal": "Ez az eszköz lehetővé teszi, hogy a Model Context Protocol szervereket hagyományos Linux fájlrendszerként csatold fel. Így a különféle AI eszközök és erőforrások egyszerű fájlként vagy terminálparancsként érhetők el. Segítségével közvetlenül a parancssorból hívhatsz meg AI funkciókat anélkül, hogy külön klienst kellene fejlesztened.",
+    "mire_jo": "AI-ügynökök építésekor közvetlenül terminálból vagy saját automatizáló szkriptekből tesztelheted és futtathatod az MCP-kompatibilis eszközöket.",
+    "kategoria": "AI",
+    "telefonrol": "nem",
+    "egyezes": 80,
+    "miert": "Kifejezetten az AI-ügynökök és az MCP eszközkészlet területére épül, ami jól illeszkedik az AI-eszközök iránti érdeklődésedhez."
+   },
+   "score": 88.0
+  },
+  {
+   "full": "RinDig/icm-architect",
+   "url": "https://github.com/RinDig/icm-architect",
+   "desc": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
+   "lang": "Python",
+   "stars": 6673,
+   "forks": 574,
+   "growth": 2810.0,
+   "hn_points": 0,
+   "hn_comments": 0,
+   "hn_url": "",
+   "topics": [],
+   "created": "2026-07-18",
+   "pushed": "2026-10-24",
+   "license": "MIT",
+   "homepage": "",
+   "src": [
+    "trending"
+   ],
+   "buzz": 9.702,
+   "first_seen": "2026-12-06",
+   "downloads": 0,
+   "ai": {
+    "cim": "AI-ügynök architektúra mappákból és markdownból",
+    "mit_csinal": "Ez az eszköz egy szabványos képességet ad az AI-ügynököknek (pl. Claude Code, Copilot), amivel a bonyolult folyamatokat strukturált mapparendszerré és egyszerű markdown fájlokká alakítják. Képes meglévő repókat és jegyzeteket is átlátható lépésekre és állapotokra bontani. Ezzel bonyolult vezérlőkód nélkül, pusztán a fájlok struktúrájával hoz létre működő ügynöki munkafolyamatokat.",
+    "mire_jo": "Beépítheted saját AI-ügynökeidbe, hogy strukturáltan, lépésről lépésre oldjanak meg feladatokat a projektjeidben.",
+    "kategoria": "AI",
+    "telefonrol": "részben",
+    "egyezes": 85,
+    "miert": "Kifejezetten az AI-ügynökök felépítését segíti elő egyszerű és átlátható struktúrával, ami remekül illeszkedik az AI-érdeklődésedhez."
+   },
+   "score": 74.7
+  },
+  {
+   "full": "coytx/gora",
+   "url": "https://github.com/coytx/gora",
+   "desc": "A whole AI team. In one app, on your server. Made in Armenia and Russia.",
+   "lang": "TypeScript",
+   "stars": 413,
+   "forks": 3,
+   "growth": 413.0,
+   "hn_points": 0,
+   "hn_comments": 0,
+   "hn_url": "",
+   "topics": [],
+   "created": "2026-12-05",
+   "pushed": "2026-12-05",
+   "license": "AGPL-3.0",
+   "homepage": "",
+   "src": [
+    "új"
+   ],
+   "buzz": 7.231,
+   "first_seen": "2026-12-06",
+   "downloads": 14,
+   "ai": {
+    "cim": "Saját szerveren futó AI-ügynökcsapat",
+    "mit_csinal": "Egy olyan felület, ahol több különböző AI-ügynököt bízhatsz meg feladatokkal, mintha egy fejlesztőcsapatot koordinálnál. Az ügynökök elszeparált környezetben dolgoznak a kódon, szükség esetén kérdeznek tőled, és áttekinthető eredményt adnak át. A szerver mellett webes kliens és Android app is tartozik hozzá.",
+    "mire_jo": "Párhuzamosan dolgozó AI-ügynökökkel automatizálhatod a fejlesztést, és a folyamatokat közvetlenül az Android appból is felügyelheted.",
+    "kategoria": "AI",
+    "telefonrol": "részben",
+    "egyezes": 92,
+    "miert": "Pontosan az AI-ügynökök gyakorlati alkalmazására épül, és már kész Androidos felületet is biztosít a vezérléshez."
+   },
+   "score": 72.9
+  },
+  {
+   "full": "sudiptacmd/homedroid",
+   "url": "https://github.com/sudiptacmd/homedroid",
+   "desc": "Turn an old Android phone into a home server: SSH, web hosting, Jellyfin with hardware transcoding, Immich, qBittorrent, Home Assistant and a web dashboard. No root.",
+   "lang": "Kotlin",
+   "stars": 1275,
+   "forks": 110,
+   "growth": 259.0,
+   "hn_points": 0,
+   "hn_comments": 0,
+   "hn_url": "",
+   "topics": [
+    "android",
+    "android-server",
+    "cloudflare-tunnel",
+    "home-server",
+    "homelab",
+    "immich"
+   ],
+   "created": "2026-09-29",
+   "pushed": "2026-12-06",
+   "license": "GPL-3.0",
+   "homepage": "https://sudiptacmd.github.io/homedroid/",
+   "src": [
+    "trending"
+   ],
+   "buzz": 6.991,
+   "first_seen": "2026-12-06",
+   "downloads": 19682,
+   "ai": {
+    "cim": "Otthoni szerver régi Android telefonból",
+    "mit_csinal": "Ez az alkalmazás hasznos otthoni kiszolgálóvá alakítja az unused Android telefonokat anélkül, hogy fel kellene törni a rendszert. Képes fájlmegosztást, privát felhőt, letöltéskezelőt és okosotthon-központot futtatni a mobilon. A működését egy egyszerű, böngészőből megnyitható vezérlőpultról lehet irányítani.",
+    "mire_jo": "Egy fiókban heverő Android mobilból készíthetsz saját fájlszervert, vagy Android fejlesztőként tanulmányozhatod a Kotlin nyelvű háttérfolyamatok megvalósítását.",
+    "kategoria": "Android",
+    "telefonrol": "igen",
+    "egyezes": 92,
+    "miert": "Kifejezetten hasznos hétköznapi Android app modern Kotlin kódbázissal, amit közvetlenül a telefonodon próbálhatsz ki."
+   },
+   "score": 72.3
+  },
+  {
+   "full": "openclaw/openclaw",
+   "url": "https://github.com/openclaw/openclaw",
+   "desc": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 ",
+   "lang": "TypeScript",
+   "stars": 395727,
+   "forks": 83103,
+   "growth": 106.0,
+   "hn_points": 0,
+   "hn_comments": 0,
+   "hn_url": "",
+   "topics": [
+    "ai",
+    "assistant",
+    "crustacean",
+    "molty",
+    "openclaw",
+    "own-your-data"
+   ],
+   "created": "2025-11-24",
+   "pushed": "2026-12-06",
+   "license": "MIT",
+   "homepage": "https://openclaw.ai",
+   "src": [
+    "trending"
+   ],
+   "buzz": 7.251,
+   "first_seen": "2026-12-06",
+   "downloads": 65943,
+   "ai": {
+    "cim": "Többplatformos nyílt forrású AI-asszisztens",
+    "mit_csinal": "Egy saját gépen futtatható AI-asszisztens, amely különböző csevegőalkalmazásokon és natív appokon keresztül érhető el. Különböző nyelvi modelleket és ügynököket tud kezelni helyben, miközben minden adatod a saját hardvereden marad. Androidos és asztali klienssel is rendelkezik a feladatok kényelmes intézéséhez.",
+    "mire_jo": "Saját személyes AI-ügynököt üzemeltethetsz, amelyet akár a telefonodról vagy megszokott chat appokból is irányíthatsz a mindennapokban.",
+    "kategoria": "AI",
+    "telefonrol": "részben",
+    "egyezes": 90,
+    "miert": "Teljes mértékben illeszkedik az AI-ügynökök iránti érdeklődésedhez, ráadásul natív Android kliense is van."
+   },
+   "score": 71.7
+  },
+  {
+   "full": "figma/mcp-server-guide",
+   "url": "https://github.com/figma/mcp-server-guide",
+   "desc": "A guide on how to use the Figma MCP server",
+   "lang": "Python",
+   "stars": 2474,
+   "forks": 309,
+   "growth": 203.0,
+   "hn_points": 0,
+   "hn_comments": 0,
+   "hn_url": "",
+   "topics": [],
+   "created": "2025-08-05",
+   "pushed": "2026-12-03",
+   "license": "",
+   "homepage": "https://help.figma.com/hc/en-us/articles/32132100833559-Guide-to-the-Dev-Mode-MCP-Server",
+   "src": [
+    "trending"
+   ],
+   "buzz": 6.881,
+   "first_seen": "2026-12-06",
+   "downloads": 0,
+   "ai": {
+    "cim": "Figma MCP útmutató AI-ügynökökhöz",
+    "mit_csinal": "Ez a hivatalos útmutató bemutatja, hogyan lehet a Figma grafikai terveit közvetlenül összekötni kódoló AI-ügynökökkel. Az MCP szabvány segítségével a mesterséges intelligencia képes kiolvasni a dizájnelemeket és képernyőket, majd azokból közvetlenül programkódot készíteni. Emellett arra is lehetőséget ad, hogy az AI maga szerkesszen vagy hozzon létre új grafikai felületeket.",
+    "mire_jo": "Az Android és egyéb appjaid felhasználói felületének megtervezése után az AI-ügynököd segítségével közvetlenül kész kóddá alakíthatod a Figma terveket.",
+    "kategoria": "AI",
+    "telefonrol": "nem",
+    "egyezes": 85,
+    "miert": "Kiválóan illeszkedik az AI-ügynökök és az appfejlesztés metszetébe, jelentősen meggyorsítva a felületek lekódolását."
+   },
+   "score": 67.8
+  },
+  {
+   "full": "Hao0321/Editkin",
+   "url": "https://github.com/Hao0321/Editkin",
+   "desc": "Community source for Editkin, a local-first video editor with an editable timeline and structured AI commands",
+   "lang": "TypeScript",
+   "stars": 1143,
+   "forks": 149,
+   "growth": 292.0,
+   "hn_points": 0,
+   "hn_comments": 0,
+   "hn_url": "",
+   "topics": [
+    "ai-video-editing",
+    "local-first",
+    "open-source",
+    "tauri",
+    "typescript",
+    "video-editor"
+   ],
+   "created": "2026-09-23",
+   "pushed": "2026-12-05",
+   "license": "GPL-3.0",
+   "homepage": "",
+   "src": [
+    "trending"
+   ],
+   "buzz": 7.089,
+   "first_seen": "2026-12-06",
+   "downloads": 15588,
+   "ai": {
+    "cim": "AI-vezérelt helyi videószerkesztő",
+    "mit_csinal": "Egy helyben futó videószerkesztő program, amely idővonallal és strukturált AI-parancsokkal működik. Képes együttműködni külső AI-ügynökökkel protokollokon keresztül, így az intelligens modellek automatikusan végezhetnek vágási feladatokat. Az asztali alkalmazás mellett böngészőben futó felülettel is rendelkezik.",
+    "mire_jo": "AI-ügynökökkel támogatott automatizált videovágást próbálhatsz ki vagy integrálhatsz saját tartalomgyártási folyamataidba.",
+    "kategoria": "AI",
+    "telefonrol": "részben",
+    "egyezes": 78,
+    "miert": "Izgalmas AI-ügynök integrációval bíró mindennapi eszköz, amelynek a webes felülete telefonos böngészőből is elérhető."
+   },
+   "score": 64.1
+  },
+  {
+   "full": "eslint/eslint",
+   "url": "https://github.com/eslint/eslint",
+   "desc": "Find and fix problems in your JavaScript code.",
+   "lang": "JavaScript",
+   "stars": 27692,
+   "forks": 5226,
+   "growth": 0.0,
+   "hn_points": 258,
+   "hn_comments": 239,
+   "hn_url": "https://news.ycombinator.com/item?id=50773224",
+   "topics": [
+    "ecmascript",
+    "eslint",
+    "javascript",
+    "linter",
+    "static-code-analysis"
+   ],
+   "created": "2013-06-29",
+   "pushed": "2026-12-05",
+   "license": "MIT",
+   "homepage": "https://eslint.org",
+   "src": [
+    "hn"
+   ],
+   "buzz": 10.906,
+   "first_seen": "2026-12-06",
+   "downloads": 0,
+   "ai": {
+    "cim": "JavaScript és TypeScript kódellenőrző eszköz",
+    "mit_csinal": "Ez az eszköz automatikusan átvizsgálja a JavaScript és TypeScript forráskódokat szintaktikai és logikai hibák után kutatva. Segít betartani a közös kódolási stílust, és számos apróbb elgépelést vagy hibát képes magától kijavítani. Moduláris felépítésű, így szabályai szabadon bővíthetők saját bővítményekkel.",
+    "mire_jo": "Könnyen beépítheted GitHub Actions munkafolyamatokba webes vagy Node.js projektjeid automatikus kódellenőrzésére.",
+    "kategoria": "eszköz",
+    "telefonrol": "részben",
+    "egyezes": 60,
+    "miert": "Bár nem AI vagy közvetlen Android-fejlesztési téma, a GitHub Actions CI folyamatokban kiválóan hasznosítható alapvető fejlesztői eszköz."
+   },
+   "score": 62.7
+  },
+  {
+   "full": "ArnasDon/wacrm",
+   "url": "https://github.com/ArnasDon/wacrm",
+   "desc": "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.",
+   "lang": "TypeScript",
+   "stars": 3416,
+   "forks": 7391,
+   "growth": 357.0,
+   "hn_points": 0,
+   "hn_comments": 0,
+   "hn_url": "",
+   "topics": [
+    "crm",
+    "crm-template",
+    "mcp-server",
+    "nextjs",
+    "no-code",
+    "open-source-crm"
+   ],
+   "created": "2026-04-16",
+   "pushed": "2026-12-04",
+   "license": "MIT",
+   "homepage": "https://wacrm.tech",
+   "src": [
+    "trending"
+   ],
+   "buzz": 7.508,
+   "first_seen": "2026-12-06",
+   "downloads": 0,
+   "ai": {
+    "cim": "Nyílt forrású WhatsApp ügyfélkezelő rendszer",
+    "mit_csinal": "Egy önállóan üzemeltethető ügyfélkezelő webalkalmazás, amely a hivatalos WhatsApp Business API-ra épül. Közös bejövő fiókot, értékesítési folyamatokat, tömeges üzenetküldést és kódolás nélküli automatizációkat biztosít. Tartalmaz egy beépített mesterséges intelligencia asszisztenst is, ami képes a megadott dokumentumok alapján önállóan válaszolni a vevőknek.",
+    "mire_jo": "Hasznos hétköznapi üzleti felületként üzemeltetheted, vagy beépítheted az automatizált AI-üzenetküldő funkcióit más projektjeidbe.",
+    "kategoria": "web",
+    "telefonrol": "igen",
+    "egyezes": 70,
+    "miert": "Gyakorlati, hétköznapi haszonnal bíró alkalmazás beépített AI-ügynök képességekkel, böngészőből is elérhető és könnyen hosztolható."
+   },
+   "score": 60.4
+  },
+  {
+   "full": "every-app/open-seo",
+   "url": "https://github.com/every-app/open-seo",
+   "desc": "Open source alternative to Semrush and Ahrefs",
+   "lang": "TypeScript",
+   "stars": 29841,
+   "forks": 4288,
+   "growth": 146.0,
+   "hn_points": 0,
+   "hn_comments": 0,
+   "hn_url": "",
+   "topics": [
+    "backlink-analysis",
+    "google-search-console-mcp",
+    "keyword-research",
+    "mcp",
+    "seo",
+    "seo-agent"
+   ],
+   "created": "2026-02-27",
+   "pushed": "2026-12-05",
+   "license": "MIT",
+   "homepage": "https://openseo.so",
+   "src": [
+    "trending"
+   ],
+   "buzz": 7.051,
+   "first_seen": "2026-12-06",
+   "downloads": 724,
+   "ai": {
+    "cim": "Nyílt forráskódú keresőoptimalizáló AI-ügynökökkel",
+    "mit_csinal": "Ez a program segít elemezni a weboldalak látogatottságát, kulcsszavait és a rájuk mutató hivatkozásokat. Különlegessége, hogy képes közvetlenül együttműködni különböző AI-ügynökökkel a feladatok automatizálásához. Használható a hivatalos weboldalon keresztül, vagy saját szerverre is könnyen feltelepíthető.",
+    "mire_jo": "Saját webes projektjeid keresőoptimalizálását és kulcsszókutatását bízhatod rá mesterséges intelligenciára.",
+    "kategoria": "AI",
+    "telefonrol": "igen",
+    "egyezes": 68,
+    "miert": "Az AI-ügynökökkel és az MCP protokollal való integrációja miatt érdekes lehet a saját munkafolyamataidban."
+   },
+   "score": 58.0
+  },
+  {
+   "full": "vercel-labs/tui",
+   "url": "https://github.com/vercel-labs/tui",
+   "desc": "Fast terminal apps in TypeScript, compiled to native",
+   "lang": "TypeScript",
+   "stars": 430,
+   "forks": 20,
+   "growth": 430.0,
+   "hn_points": 0,
+   "hn_comments": 0,
+   "hn_url": "",
+   "topics": [],
+   "created": "2026-12-05",
+   "pushed": "2026-12-05",
+   "license": "Apache-2.0",
+   "homepage": "https://tui-sdk.dev",
+   "src": [
+    "új"
+   ],
+   "buzz": 7.279,
+   "first_seen": "2026-12-06",
+   "downloads": 0,
+   "ai": {
+    "cim": "Terminálos felületek készítése TypeScriptben",
+    "mit_csinal": "Egy olyan TypeScript könyvtár, amellyel gyors és modern terminálos felhasználói felületeket lehet készíteni. A kód natív futtatható állománnyá fordítható, és kezeli a billentyűzetet, egeret, valamint a képernyőfrissítést. Kifejezetten AI-ügynökök szöveges felületeihez is kínál beépített komponenseket.",
+    "mire_jo": "Saját parancssori eszközeidhez vagy AI-ügynökök terminálos vezérlőfelületéhez építhetsz vele gyors UI-t.",
+    "kategoria": "eszköz",
+    "telefonrol": "nem",
+    "egyezes": 65,
+    "miert": "Hasznos lehet AI-ügynökök kezeléséhez és TypeScript alapú, de tisztán parancssori és asztali környezetre készült."
+   },
+   "score": 56.8
+  },
+  {
+   "full": "jundot/omlx",
+   "url": "https://github.com/jundot/omlx",
+   "desc": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
+   "lang": "Python",
+   "stars": 24612,
+   "forks": 2370,
+   "growth": 307.0,
+   "hn_points": 0,
+   "hn_comments": 0,
+   "hn_url": "",
+   "topics": [
+    "apple-silicon",
+    "inference-server",
+    "llm",
+    "macos",
+    "mlx",
+    "openai-api"
+   ],
+   "created": "2026-02-13",
+   "pushed": "2026-12-06",
+   "license": "Apache-2.0",
+   "homepage": "https://omlx.ai",
+   "src": [
+    "trending"
+   ],
+   "buzz": 7.752,
+   "first_seen": "2026-12-06",
+   "downloads": 228597,
+   "ai": {
+    "cim": "Helyi LLM-kiszolgáló Apple Siliconra",
+    "mit_csinal": "Ez az alkalmazás helyi nyelvi modellek gyors futtatását teszi lehetővé Mac számítógépeken, és kényelmesen a menüsávból kezelhető. Különleges gyorsítótárazási megoldással a memóriában és az SSD-n is megőrzi a beszélgetések előzményeit, így a válaszadás lényegesen gyorsabb marad. Kompatibilis a standard OpenAI API-val és az elterjedt kódolóeszközökkel.",
+    "mire_jo": "Saját fejlesztésű AI-ügynökökhöz vagy appokhoz nyújthat helyi, gyors LLM háttérkiszolgálót, ha Macet használsz.",
+    "kategoria": "AI",
+    "telefonrol": "nem",
+    "egyezes": 60,
+    "miert": "AI-eszközként hasznos LLM-futtató, de kifejezetten macOS és Apple Silicon hardverhez kötött."
+   },
+   "score": 55.0
+  },
+  {
+   "full": "openssh/openssh-portable",
+   "url": "https://github.com/openssh/openssh-portable",
+   "desc": "Portable OpenSSH",
+   "lang": "C",
+   "stars": 4182,
+   "forks": 2247,
+   "growth": 0.0,
+   "hn_points": 609,
+   "hn_comments": 313,
+   "hn_url": "https://news.ycombinator.com/item?id=50772977",
+   "topics": [
+    "c",
+    "cryptography",
+    "file-sharing",
+    "keychain",
+    "login",
+    "security"
+   ],
+   "created": "2014-01-17",
+   "pushed": "2026-12-06",
+   "license": "",
+   "homepage": "",
+   "src": [
+    "hn"
+   ],
+   "buzz": 11.664,
+   "first_seen": "2026-12-06",
+   "downloads": 0,
+   "ai": {
+    "cim": "Hordozható OpenSSH biztonsági eszközkészlet",
+    "mit_csinal": "Ez a világ legelterjedtebb biztonságos távoli hozzáférési programcsomagja. Segítségével távoli számítógépekre lehet bejelentkezni, fájlokat átvinni és titkosított kapcsolatokat kezelni a hálózaton keresztül. Szinte minden operációs rendszeren fut, és a szerverüzemeltetés alapvető kelléke.",
+    "mire_jo": "Saját szervereid, fejlesztői gépeid vagy VPS-eid biztonságos távoli elérésére és kezelésére használhatod.",
+    "kategoria": "biztonság",
+    "telefonrol": "nem",
+    "egyezes": 35,
+    "miert": "Alapvető fejlesztői infrastruktúra, de forráskódból fordítandó alacsony szintű eszköz, nem egy új beépíthető projekt vagy app."
+   },
+   "score": 49.5
+  },
+  {
+   "full": "seeARMS/keystone",
+   "url": "https://github.com/seeARMS/keystone",
+   "desc": "A free, open-source virtual AI Key and AI Port for UniFi Protect: plain-English search, event descriptions and third-party camera detections with local models.",
+   "lang": "Python",
+   "stars": 1138,
+   "forks": 129,
+   "growth": 221.0,
+   "hn_points": 0,
+   "hn_comments": 0,
+   "hn_url": "",
+   "topics": [
+    "ai-key",
+    "computer-vision",
+    "home-assistant",
+    "homelab",
+    "local-ai",
+    "nvr"
+   ],
+   "created": "2026-12-01",
+   "pushed": "2026-12-06",
+   "license": "Apache-2.0",
+   "homepage": "https://keystone.armstr.ng",
+   "src": [
+    "új"
+   ],
+   "buzz": 6.81,
+   "first_seen": "2026-12-06",
+   "downloads": 0,
+   "score": 41.6
+  },
+  {
+   "full": "haschka/qe",
+   "url": "https://github.com/haschka/qe",
+   "desc": "A CPU Only Inference Engine for Qwen3.8-flash-next",
+   "lang": "C",
+   "stars": 19,
+   "forks": 1,
+   "growth": 1.3,
+   "hn_points": 35,
+   "hn_comments": 11,
+   "hn_url": "https://news.ycombinator.com/item?id=50774037",
+   "topics": [
+    "artificial-intelligence",
+    "llm",
+    "llm-inference",
+    "llm-inference-engine",
+    "llm-inference-optimization"
+   ],
+   "created": "2026-11-21",
+   "pushed": "2026-12-02",
+   "license": "MIT",
+   "homepage": "",
+   "src": [
+    "új",
+    "hn"
+   ],
+   "buzz": 6.712,
+   "first_seen": "2026-12-06",
+   "downloads": 0,
+   "score": 41.0
+  },
+  {
+   "full": "vxcontrol/pentagi",
+   "url": "https://github.com/vxcontrol/pentagi",
+   "desc": "Fully autonomous AI Agents system capable of performing complex penetration testing tasks",
+   "lang": "Go",
+   "stars": 35770,
+   "forks": 5849,
+   "growth": 89.7,
+   "hn_points": 0,
+   "hn_comments": 0,
+   "hn_url": "",
+   "topics": [
+    "ai-agents",
+    "ai-security-tool",
+    "anthropic",
+    "autonomous-agents",
+    "golang",
+    "gpt"
+   ],
+   "created": "2025-01-06",
+   "pushed": "2026-12-05",
+   "license": "MIT",
+   "homepage": "https://pentagi.com",
+   "src": [],
+   "buzz": 6.604,
+   "first_seen": "2026-12-06",
+   "downloads": 0,
+   "score": 40.4
+  },
+  {
+   "full": "jiaminres/drop-the-ffn",
+   "url": "https://github.com/jiaminres/drop-the-ffn",
+   "desc": "A 107M TinyStories Transformer with per-token column attention in place of FFNs. Checkpoint, validation loss and perplexity vs. the official TinyStories-2Layers-33M.",
+   "lang": "Python",
+   "stars": 13,
+   "forks": 1,
+   "growth": 2.6,
+   "hn_points": 32,
+   "hn_comments": 3,
+   "hn_url": "https://news.ycombinator.com/item?id=50772813",
+   "topics": [
+    "channel-attention",
+    "channel-mixing",
+    "deep-learning",
+    "dynamic-weights",
+    "feed-forward-network",
+    "language-model"
+   ],
+   "created": "2026-12-01",
+   "pushed": "2026-12-05",
+   "license": "Apache-2.0",
+   "homepage": "",
+   "src": [
+    "új",
+    "hn"
+   ],
+   "buzz": 6.559,
+   "first_seen": "2026-12-06",
+   "downloads": 52,
+   "score": 40.1
+  },
+  {
+   "full": "ibelick/skills",
+   "url": "https://github.com/ibelick/skills",
+   "desc": "Making things with agents.",
+   "lang": "Markdown",
+   "stars": 1020,
+   "forks": 40,
+   "growth": 170.0,
+   "hn_points": 0,
+   "hn_comments": 0,
+   "hn_url": "",
+   "topics": [
+    "skills"
+   ],
+   "created": "2026-11-30",
+   "pushed": "2026-12-04",
+   "license": "MIT",
+   "homepage": "https://ibelick.com/skills",
+   "src": [
+    "új"
+   ],
+   "buzz": 6.527,
+   "first_seen": "2026-12-06",
+   "downloads": 0,
+   "score": 39.9
+  },
+  {
+   "full": "EspressoSystems/PQSB",
+   "url": "https://github.com/EspressoSystems/PQSB",
+   "desc": "",
+   "lang": "Python",
+   "stars": 97,
+   "forks": 21,
+   "growth": 48.5,
+   "hn_points": 45,
+   "hn_comments": 42,
+   "hn_url": "https://news.ycombinator.com/item?id=50780464",
+   "topics": [],
+   "created": "2026-12-04",
+   "pushed": "2026-12-06",
+   "license": "",
+   "homepage": "",
+   "src": [
+    "új",
+    "hn"
+   ],
+   "buzz": 10.918,
+   "first_seen": "2026-12-06",
+   "downloads": 0,
+   "ai": {
+    "cim": "Kvantumbiztos Bitcoin tranzakciók rendszere",
+    "mit_csinal": "A projekt olyan Bitcoin tranzakciókat valósít meg, amelyek a jövőbeli kvantumszámítógépek támadásai ellen is védettek maradnak. Különböző biztonsági szinteket és tranzakció-aláírási sebességeket kínál matematikai bizonyításokkal kiegészítve. Egy böngészős felületet és parancssori eszközt is tartalmaz a teszteléshez.",
+    "mire_jo": "Kvantumbiztos kriptográfiával és blokklánc-biztonsággal kapcsolatos kísérletekhez vagy kutatásokhoz használható.",
+    "kategoria": "biztonság",
+    "telefonrol": "részben",
+    "egyezes": 20,
+    "miert": "Nagyon elméleti, mély kriptográfiai és blokkláncos kutatás, ami nem fedi a gyakorlati app- vagy AI-fejlesztési igényeidet."
+   },
+   "score": 38.7
+  },
+  {
+   "full": "microtun/microtun-boot",
+   "url": "https://github.com/microtun/microtun-boot",
+   "desc": "A secure boot bootloader written in Rust, compatible with MCUboot.",
+   "lang": "Rust",
+   "stars": 60,
+   "forks": 2,
+   "growth": 4.6,
+   "hn_points": 88,
+   "hn_comments": 30,
+   "hn_url": "https://news.ycombinator.com/item?id=50772972",
+   "topics": [],
+   "created": "2026-11-23",
+   "pushed": "2026-12-06",
+   "license": "",
+   "homepage": "",
+   "src": [
+    "új",
+    "hn"
+   ],
+   "buzz": 9.308,
+   "first_seen": "2026-12-06",
+   "downloads": 92,
+   "ai": {
+    "cim": "Rust biztonságos mikrokontroller bootloader",
+    "mit_csinal": "Egy beágyazott eszközökre készült biztonságos indítóprogram, amit Rust nyelven írtak modern kriptográfiai védelemmel. Minden induláskor ellenőrzi a mikrokontrolleren futó szoftver hitelességét, és kezeli a biztonságos frissítéseket miközben megakadályozza a régebbi verziók visszatöltését. Különböző ESP32 és Raspberry Pi Pico chipeket támogat hardveres szinten.",
+    "mire_jo": "Hardveres projektek vagy IoT eszközök biztonságos és hitelesített firmware-frissítéséhez használhatod.",
+    "kategoria": "biztonság",
+    "telefonrol": "nem",
+    "egyezes": 25,
+    "miert": "Alacsony szintű mikrokontrolleres bootloader, ami távol áll az Android- és AI-alkalmazások fejlesztésétől."
+   },
+   "score": 37.8
+  },
+  {
+   "full": "gamingwithhomie/larp",
+   "url": "https://github.com/gamingwithhomie/larp",
+   "desc": "larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets.",
+   "lang": "HLSL",
+   "stars": 3948,
+   "forks": 715,
+   "growth": 3948.0,
+   "hn_points": 0,
+   "hn_comments": 0,
+   "hn_url": "",
+   "topics": [],
+   "created": "2026-12-05",
+   "pushed": "2026-12-06",
+   "license": "GPL-3.0",
+   "homepage": "",
+   "src": [
+    "új"
+   ],
+   "buzz": 9.937,
+   "first_seen": "2026-12-06",
+   "downloads": 247643,
+   "ai": {
+    "cim": "Xbox Series kompatibilitási réteg Windowsra",
+    "mit_csinal": "Ez a program lehetővé teszi, hogy bizonyos Xbox Series játékok közvetlenül Windows alatt fussanak DirectX 12 segítségével. Nem tartalmazza magukat a játékfájlokat, a felhasználónak kell biztosítania a saját másolatát. Főként optimalizált shaderekkel és javításokkal segíti a gördülékeny futtatást.",
+    "mire_jo": "Kipróbálhatod, hogyan futtathatók konzolos játékok PC-n emulátorok nélkül.",
+    "kategoria": "játék",
+    "telefonrol": "nem",
+    "egyezes": 20,
+    "miert": "PC-s játékkonzol-kompatibilitási réteg, ami nem kapcsolódik az AI, Android vagy kamerás érdeklődésedhez."
+   },
+   "score": 36.3
+  },
+  {
+   "full": "ActionRetro/nugget-linux",
+   "url": "https://github.com/ActionRetro/nugget-linux",
+   "desc": "Mainline Linux on a stock 4 MB Macintosh Plus, from floppies: a shell, networking and a desktop",
+   "lang": "C",
+   "stars": 171,
+   "forks": 13,
+   "growth": 24.4,
+   "hn_points": 152,
+   "hn_comments": 41,
+   "hn_url": "https://news.ycombinator.com/item?id=50779630",
+   "topics": [],
+   "created": "2026-11-29",
+   "pushed": "2026-11-30",
+   "license": "GPL-2.0",
+   "homepage": "",
+   "src": [
+    "új",
+    "hn"
+   ],
+   "buzz": 11.797,
+   "first_seen": "2026-12-06",
+   "downloads": 365,
+   "ai": {
+    "cim": "Linux rendszer régi Macintosh gépekre",
+    "mit_csinal": "Ez a szoftver lehetővé teszi, hogy egy modern Linux rendszer fusson az évtizedekkel ezelőtti, 4 megabájtos Macintosh Plus gépeken. Két floppylemezről indul, és saját grafikus kezelőfelületet biztosít ablakokkal, szövegszerkesztővel és hálózati támogatással. Kifejezetten a régi hardverek korlátaihoz lett optimalizálva.",
+    "mire_jo": "Érdekes kísérleti projekt retró gépek újraélesztésére, de modern feladatokra nem használható.",
+    "kategoria": "egyéb",
+    "telefonrol": "nem",
+    "egyezes": 10,
+    "miert": "Egyedi retró számítógépes hobbi projekt, ami nem kapcsolódik az AI-hoz, az Androidhoz vagy a mindennapi appokhoz."
+   },
+   "score": 34.9
+  },
+  {
+   "full": "google-deepmind/formal-papers",
+   "url": "https://github.com/google-deepmind/formal-papers",
+   "desc": "Open collection of machine-checked mathematical and computer science formalizations in Lean 4",
+   "lang": "Lean",
+   "stars": 616,
+   "forks": 54,
+   "growth": 308.0,
+   "hn_points": 0,
+   "hn_comments": 0,
+   "hn_url": "",
+   "topics": [],
+   "created": "2026-12-04",
+   "pushed": "2026-12-05",
+   "license": "Apache-2.0",
+   "homepage": "",
+   "src": [
+    "új"
+   ],
+   "buzz": 7.018,
+   "first_seen": "2026-12-06",
+   "downloads": 0,
+   "ai": {
+    "cim": "AI által formalizált tudományos cikkek",
+    "mit_csinal": "A Google kutatói tudományos matematikai és informatikai cikkeket írtak át számítógéppel ellenőrizhető formátumba mesterséges intelligencia segítségével. A projekt célja egy olyan megosztott könyvtár létrehozása, amely megkönnyíti a bonyolult elméleti tételek gépi bizonyítását. A benne található kódok a Lean 4 nyelvre épülnek.",
+    "mire_jo": "Példaként szolgálhat, ha érdekel a mesterséges intelligencia használata a magas szintű matematikai és elméleti kutatásokban.",
+    "kategoria": "oktatás",
+    "telefonrol": "részben",
+    "egyezes": 25,
+    "miert": "Nagyon elméleti és matematikai fókuszú projekt, ami nehezen ültethető át a mindennapi gyakorlati fejlesztésekbe."
+   },
+   "score": 32.2
+  },
+  {
+   "full": "BilibiliSponsorBlock/plugin",
+   "url": "https://github.com/BilibiliSponsorBlock/plugin",
+   "desc": "小电视空降助手（Re 复活版？）",
+   "lang": "TypeScript",
+   "stars": 341,
+   "forks": 26,
+   "growth": 341.0,
+   "hn_points": 0,
+   "hn_comments": 0,
+   "hn_url": "",
+   "topics": [],
+   "created": "2026-12-05",
+   "pushed": "2026-12-06",
+   "license": "GPL-3.0",
+   "homepage": "https://bsb.prts.cc",
+   "src": [
+    "új"
+   ],
+   "buzz": 7.002,
+   "first_seen": "2026-12-06",
+   "downloads": 1304,
+   "ai": {
+    "cim": "Szponzorblokkoló bővítmény Bilibili videókhoz",
+    "mit_csinal": "Ez egy böngészőkhöz készült kiegészítő, amely automatikusan átugorja a beépített reklámokat és szponzori blokkokat a kínai Bilibili videómegosztón. A felhasználók maguk jelölhetik be a videókban a zavaró részeket, így a közösség egymást segíti a reklámmentes tartalomfogyasztásban. A népszerű YouTube SponsorBlock eszköz mintájára készült.",
+    "mire_jo": "Hasznos lehet, ha Bilibili videókat szoktál nézni és nem szeretnél időt veszíteni a promóciókkal.",
+    "kategoria": "eszköz",
+    "telefonrol": "nem",
+    "egyezes": 20,
+    "miert": "Egy specifikus ázsiai videómegosztóhoz készült asztali böngészőbővítmény, ami nem illeszkedik a fő érdeklődési köreidhez."
+   },
+   "score": 29.1
+  },
+  {
+   "full": "GTA-Vl-Port-PC/.github",
+   "url": "https://github.com/GTA-Vl-Port-PC/.github",
+   "desc": "Grand Theft Auto VI takes players into the fictional state of Leonida, featuring the iconic Vice City alongside diverse environments, detailed streets, and an expansive criminal underworld.",
+   "lang": "",
+   "stars": 713,
+   "forks": 0,
+   "growth": 356.5,
+   "hn_points": 0,
+   "hn_comments": 0,
+   "hn_url": "",
+   "topics": [
+    "cyberleak-launcher",
+    "game-software",
+    "grand-theft-auto",
+    "grand-theft-auto-v",
+    "gta",
+    "gta-six-pc"
+   ],
+   "created": "2026-12-04",
+   "pushed": "2026-12-04",
+   "license": "",
+   "homepage": "",
+   "src": [
+    "új"
+   ],
+   "buzz": 7.193,
+   "first_seen": "2026-12-06",
+   "downloads": 0,
+   "ai": {
+    "cim": "Gyanús GTA VI átverés",
+    "mit_csinal": "Ez a projekt egy nyilvánvaló átverés, amely a még meg nem jelent GTA VI számítógépes változatát ígéri egy jelszavas archívumban. A leírás valótlan gépigényeket sorol fel, miközben gyanús letöltésre buzdítja a felhasználót. Az ilyen repók szinte mindig vírusokat vagy adatlopó kártevőket terjesztenek.",
+    "mire_jo": "Semmire sem használható, biztonsági okokból érdemes teljesen elkerülni.",
+    "kategoria": "biztonság",
+    "telefonrol": "nem",
+    "egyezes": 0,
+    "miert": "Egy rosszindulatú átverés, amely sem fejlesztési, sem hasznos hétköznapi célt nem szolgál."
+   },
+   "score": 17.6
+  },
   {
    "full": "mattpocock/skills",
    "url": "https://github.com/mattpocock/skills",
@@ -34,7 +909,8 @@
     "egyezes": 92,
     "miert": "Pontosan vág az AI-ügynökök iránti érdeklődésedbe és közvetlenül segíti a mindennapi PC-s fejlesztést."
    },
-   "score": 84.2
+   "score": 84.2,
+   "old": true
   },
   {
    "full": "VoltAgent/awesome-design-md",
@@ -74,7 +950,8 @@
     "egyezes": 88,
     "miert": "Kiválóan támogatja az AI-alapú appépítést, és telefonról is könnyedén böngészhető, másolható a tartalma."
    },
-   "score": 79.8
+   "score": 79.8,
+   "old": true
   },
   {
    "full": "weavon/weavon",
@@ -115,7 +992,8 @@
     "egyezes": 65,
     "miert": "Hasznos fejlesztői és AI-adatfeldolgozó eszköz, de nem illeszkedik közvetlenül a fő érdeklődési területekhez."
    },
-   "score": 79.0
+   "score": 79.0,
+   "old": true
   },
   {
    "full": "karpathy/autoresearch",
@@ -148,7 +1026,8 @@
     "egyezes": 92,
     "miert": "Kiválóan passzol az AI-ügynökök iránti érdeklődésedhez egy újszerű, autonóm kutatási megközelítésen keresztül."
    },
-   "score": 78.9
+   "score": 78.9,
+   "old": true
   },
   {
    "full": "debpalash/VoiceStudio",
@@ -188,7 +1067,8 @@
     "egyezes": 85,
     "miert": "Erős helyi AI eszköz hasznos funkciókkal, amit egyszerűen beköthetsz a saját projektjeidbe."
    },
-   "score": 78.6
+   "score": 78.6,
+   "old": true
   },
   {
    "full": "Alishahryar1/free-claude-code",
@@ -221,7 +1101,8 @@
     "egyezes": 88,
     "miert": "Tökéletesen egybevág a telefonos és gépi fejlesztéssel, az AI-ügynökökkel és az azonnal kipróbálható eszközökkel."
    },
-   "score": 77.7
+   "score": 77.7,
+   "old": true
   },
   {
    "full": "andrewyng/openworker",
@@ -254,7 +1135,8 @@
     "egyezes": 88,
     "miert": "Kifejezetten AI-ügynökökről és fejlesztői SDK-ról van szó, ami pontosan egybevág az érdeklődéseddel."
    },
-   "score": 77.4
+   "score": 77.4,
+   "old": true
   },
   {
    "full": "rinbayconra1977/mit-institute-free-ai-api",
@@ -294,7 +1176,8 @@
     "egyezes": 88,
     "miert": "Nagyon hasznos saját AI-projektekhez és kísérletezéshez, ráadásul telefonos appokból és egyszerű API-hívásokkal is könnyen használható."
    },
-   "score": 76.3
+   "score": 76.3,
+   "old": true
   },
   {
    "full": "Niko1221/Strata",
@@ -327,7 +1210,8 @@
     "egyezes": 80,
     "miert": "Kifejezetten hasznos a helyi AI-os kísérletezéshez PC-n, de telefonos környezetben nem futtatható."
    },
-   "score": 74.8
+   "score": 74.8,
+   "old": true
   },
   {
    "full": "thesysdev/openui",
@@ -367,7 +1251,8 @@
     "egyezes": 80,
     "miert": "Kiválóan illeszkedik az AI-ügynökös és modern webes fejlesztési érdeklődéshez, és rendelkezik böngészős demóval/playgrounddal."
    },
-   "score": 74.8
+   "score": 74.8,
+   "old": true
   },
   {
    "full": "viante-ai/free-face-recognition",
@@ -400,7 +1285,8 @@
     "egyezes": 88,
     "miert": "Pontosan lefedi a kamerás arcfelismerési érdeklődést, és API-n keresztül könnyen integrálható más projektekbe."
    },
-   "score": 74.5
+   "score": 74.5,
+   "old": true
   },
   {
    "full": "realidkroo/Mochy-Music",
@@ -439,7 +1325,8 @@
     "egyezes": 85,
     "miert": "Kifejezetten hasznos hétköznapi Android app Kotlinban, amit azonnal telepíthetsz telefonra vagy beépíthetsz ötletként a projektjeidbe."
    },
-   "score": 72.4
+   "score": 72.4,
+   "old": true
   },
   {
    "full": "ravindu644/Droidspaces-OSS",
@@ -479,7 +1366,8 @@
     "egyezes": 82,
     "miert": "Kifejezetten Androidra készült, és hasznos lehet a telefonos fejlesztési munkafolyamatok kibővítésére, de root jogot igényel."
    },
-   "score": 72.2
+   "score": 72.2,
+   "old": true
   },
   {
    "full": "Infisical/infisical",
@@ -519,7 +1407,8 @@
     "egyezes": 75,
     "miert": "Hasznos a GitHub Actions automatizációkhoz és az AI-kulcsok védelméhez, emellett a felhős változata telefonról is elérhető."
    },
-   "score": 70.2
+   "score": 70.2,
+   "old": true
   },
   {
    "full": "ayghri/i-have-adhd",
@@ -559,7 +1448,8 @@
     "egyezes": 76,
     "miert": "Hasznos hétköznapi fejlesztői kiegészítő az AI-asszisztensek hatékonyabb használatához."
    },
-   "score": 70.0
+   "score": 70.0,
+   "old": true
   },
   {
    "full": "sarvarbekabdupattoyev/dictator-win",
@@ -598,7 +1488,8 @@
     "egyezes": 80,
     "miert": "AI-ügynököket és Whisper beszédfelismerést kombinál hasznos PC-s eszközként, de telefonról nem futtatható."
    },
-   "score": 70.0
+   "score": 70.0,
+   "old": true
   },
   {
    "full": "nextlevelbuilder/ui-ux-pro-max-skill",
@@ -638,7 +1529,8 @@
     "egyezes": 72,
     "miert": "Hasznos az app- és webfejlesztéshez az AI-alapú tervezés révén, de önmagában egy AI-skill, ami telepítést vagy megfelelő környezetet igényel."
    },
-   "score": 69.9
+   "score": 69.9,
+   "old": true
   },
   {
    "full": "Vincentwei1021/video-shotcraft",
@@ -678,7 +1570,8 @@
     "egyezes": 74,
     "miert": "Hasznos AI-ügynök képesség alkalmazáspromók készítéséhez, de futtatása lokális parancssori környezetet és renderelést igényel."
    },
-   "score": 67.6
+   "score": 67.6,
+   "old": true
   },
   {
    "full": "xikhar/pixelcore",
@@ -711,7 +1604,8 @@
     "egyezes": 68,
     "miert": "Kreatív AI-ügynök eszköz és érdekes webes technológia, de specifikusabb a játékfejlesztési/grafikai réspiacra."
    },
-   "score": 62.1
+   "score": 62.1,
+   "old": true
   },
   {
    "full": "okimesem1983/blender-ai-mcp-addon",
@@ -751,7 +1645,8 @@
     "egyezes": 62,
     "miert": "Bár izgalmas AI-ügynökös megoldás, futtatása komoly asztali Blender-környezetet igényel, telefonról nem használható és távol áll a mobilfejlesztéstől."
    },
-   "score": 60.6
+   "score": 60.6,
+   "old": true
   },
   {
    "full": "Jakeschincariol/instagram-agent-skill",
@@ -784,7 +1679,8 @@
     "egyezes": 65,
     "miert": "Érdekes AI-ügynök bővítmény, ami akár telefonos böngészőből is használható, de kifejezetten a közösségi médiára fókuszál."
    },
-   "score": 60.6
+   "score": 60.6,
+   "old": true
   },
   {
    "full": "DimitriFourny/vibeOS",
@@ -817,7 +1713,8 @@
     "egyezes": 55,
     "miert": "Lenyűgöző AI-kísérlet, de operációs rendszerként nem építhető be közvetlenül hétköznapi vagy mobil projektekbe."
    },
-   "score": 55.5
+   "score": 55.5,
+   "old": true
   },
   {
    "full": "needlestack/lest-c64",
@@ -850,7 +1747,8 @@
     "egyezes": 25,
     "miert": "Bár böngészőből azonnal játszható, nem kapcsolódik az AI, Android vagy kamerás projektekhez."
    },
-   "score": 39.4
+   "score": 39.4,
+   "old": true
   },
   {
    "full": "memtest86plus/memtest86plus",
@@ -883,7 +1781,8 @@
     "egyezes": 20,
     "miert": "Alacsony szintű hardvertesztelő eszköz, nincs köze sem az appfejlesztéshez, sem az AI-hoz vagy a képernyős felismeréshez."
    },
-   "score": 37.7
+   "score": 37.7,
+   "old": true
   },
   {
    "full": "bitcoin/bitcoin",
@@ -922,7 +1821,8 @@
     "egyezes": 15,
     "miert": "Nagyméretű C++ kriptovaluta infrastruktúra, ami kívül esik a megadott alkalmazásfejlesztési és AI érdeklődési körökön."
    },
-   "score": 33.3
+   "score": 33.3,
+   "old": true
   },
   {
    "full": "MiniMax-AI/MiniMax-M4",
