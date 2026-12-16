@@ -1,8 +1,824 @@
 {
  "date": "2026-12-16",
- "generated": "2026-12-16T00:15+00:00",
+ "generated": "2026-12-16T15:34+00:00",
  "model": "gemini-flash-latest",
  "items": [
+  {
+   "full": "lymvista/DeskDive",
+   "url": "https://github.com/lymvista/DeskDive",
+   "desc": "Open-source 16 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
+   "lang": "Rust",
+   "stars": 442,
+   "forks": 46,
+   "growth": 442.0,
+   "hn_points": 31,
+   "hn_comments": 7,
+   "hn_url": "https://news.ycombinator.com/item?id=50905062",
+   "topics": [
+    "codex",
+    "computer-use",
+    "computer-use-agent",
+    "deepseek",
+    "desktop-agent",
+    "desktop-automation"
+   ],
+   "created": "2026-12-15",
+   "pushed": "2026-12-16",
+   "license": "Apache-2.0",
+   "homepage": "https://lymvista.github.io/DeskDive/",
+   "src": [
+    "új",
+    "hn"
+   ],
+   "buzz": 12.303,
+   "first_seen": "2026-12-16",
+   "downloads": 2791,
+   "score": 100.0
+  },
+  {
+   "full": "kzoacn/math",
+   "url": "https://github.com/kzoacn/math",
+   "desc": "Mathematical preprints, Lean formalizations, and reproducible experiments.",
+   "lang": "Lean",
+   "stars": 80,
+   "forks": 20,
+   "growth": 26.7,
+   "hn_points": 180,
+   "hn_comments": 66,
+   "hn_url": "https://news.ycombinator.com/item?id=50914594",
+   "topics": [],
+   "created": "2026-12-13",
+   "pushed": "2026-12-16",
+   "license": "",
+   "homepage": "",
+   "src": [
+    "új",
+    "hn"
+   ],
+   "buzz": 12.119,
+   "first_seen": "2026-12-16",
+   "downloads": 4493,
+   "score": 98.5
+  },
+  {
+   "full": "jamwithai/production-agentic-rag-course",
+   "url": "https://github.com/jamwithai/production-agentic-rag-course",
+   "desc": "",
+   "lang": "Python",
+   "stars": 10749,
+   "forks": 2340,
+   "growth": 170.0,
+   "hn_points": 0,
+   "hn_comments": 0,
+   "hn_url": "",
+   "topics": [],
+   "created": "2025-08-06",
+   "pushed": "2026-06-05",
+   "license": "MIT",
+   "homepage": "",
+   "src": [
+    "trending"
+   ],
+   "buzz": 6.998,
+   "first_seen": "2026-12-16",
+   "downloads": 0,
+   "ai": {
+    "cim": "Éles ágens-alapú RAG fejlesztési tananyag",
+    "mit_csinal": "Gyakorlati lépéseken keresztül tanítja meg egy teljes értékű, ágensekre épülő információszerző és kutatóasszisztens megépítését. A rendszer nemcsak keres, hanem intelligensen értékeli a találatokat, újraírja a kérdéseket, és önálló döntéseket hoz. A végeredmény egy működő Telegram-bottal mobilról is kényelmesen használható.",
+    "mire_jo": "Saját projektjeidbe építhetsz belőle önálló döntéshozatalra képes, intelligens AI-ügynököket, amelyeket akár telefonról is elérhetsz.",
+    "kategoria": "AI",
+    "telefonrol": "részben",
+    "egyezes": 89,
+    "miert": "Közvetlenül AI-ügynökök fejlesztését tanítja gyakorlati kódokkal, ráadásul mobilról elérhető Telegram-integrációt is tartalmaz."
+   },
+   "score": 76.2
+  },
+  {
+   "full": "yazinsai/localgpt",
+   "url": "https://github.com/yazinsai/localgpt",
+   "desc": "Chat with your own LLM on iOS and Android. Run Ollama, llama.cpp, LM Studio or vLLM on your computer and connect by QR code or server URL.",
+   "lang": "TypeScript",
+   "stars": 27,
+   "forks": 2,
+   "growth": 27.0,
+   "hn_points": 32,
+   "hn_comments": 12,
+   "hn_url": "https://news.ycombinator.com/item?id=50914919",
+   "topics": [
+    "android",
+    "chatgpt",
+    "expo",
+    "ios",
+    "llama-cpp",
+    "lm-studio"
+   ],
+   "created": "2026-12-15",
+   "pushed": "2026-12-16",
+   "license": "MIT",
+   "homepage": "",
+   "src": [
+    "új",
+    "hn"
+   ],
+   "buzz": 9.22,
+   "first_seen": "2026-12-16",
+   "downloads": 88,
+   "score": 74.9
+  },
+  {
+   "full": "icodehq/icode-dive",
+   "url": "https://github.com/icodehq/icode-dive",
+   "desc": "Open-source alternative to OpenAI Skydive: voice-first, local-first computer-use harness with agent voice for Claude Code, Codex, Gemini CLI, Cursor, GitHub Copilot, Windsurf, Cline, Amp, Qwen Code, Goose, OpenCode and Pi.",
+   "lang": "Go",
+   "stars": 492,
+   "forks": 16,
+   "growth": 492.0,
+   "hn_points": 0,
+   "hn_comments": 0,
+   "hn_url": "",
+   "topics": [
+    "chatgpt",
+    "claude-code",
+    "codex",
+    "computer-use",
+    "desktop-agent",
+    "desktop-automation"
+   ],
+   "created": "2026-12-15",
+   "pushed": "2026-12-16",
+   "license": "Apache-2.0",
+   "homepage": "https://icodehq.github.io/icode-dive/",
+   "src": [
+    "új"
+   ],
+   "buzz": 7.441,
+   "first_seen": "2026-12-16",
+   "downloads": 210,
+   "ai": {
+    "cim": "Hangvezérelt AI számítógép-kezelő keretrendszer",
+    "mit_csinal": "Hangutasítások alapján képes irányítani az asztali operációs rendszert és az elterjedt AI kódoló ügynököket. Képernyőképek elemzésével megérti a futó ablakok tartalmát, megtervezi a szükséges kattintásokat vagy szerkesztéseket, majd jóváhagyás után végrehajtja azokat. Lehetővé teszi, hogy egyetlen hangos felületen keresztül vezéreld többek között a Claude Code-ot vagy a Cursort.",
+    "mire_jo": "Kipróbálhatod, hogyan működik egy modern, látás- és hangalapú AI-ügynök az asztali fejlesztési feladataid felgyorsítására.",
+    "kategoria": "AI",
+    "telefonrol": "nem",
+    "egyezes": 84,
+    "miert": "Kifejezetten az AI-ügynökök gyakorlati alkalmazására fókuszál fejlesztői környezetben, de asztali operációs rendszert igényel."
+   },
+   "score": 74.6
+  },
+  {
+   "full": "O2eg/prompt-and-agent-engineering",
+   "url": "https://github.com/O2eg/prompt-and-agent-engineering",
+   "desc": "A practical guide to prompt engineering and agentic software development, from writing and evaluating prompts to guiding coding agents with specs, project instructions, and code review.",
+   "lang": "Python",
+   "stars": 824,
+   "forks": 8,
+   "growth": 81.0,
+   "hn_points": 0,
+   "hn_comments": 0,
+   "hn_url": "",
+   "topics": [
+    "agent-skills",
+    "agentic-coding",
+    "ai-agents",
+    "code-review",
+    "context-engineering",
+    "large-language-models"
+   ],
+   "created": "2026-12-10",
+   "pushed": "2026-12-15",
+   "license": "Apache-2.0",
+   "homepage": "https://o2eg.github.io/prompt-and-agent-engineering/",
+   "src": [
+    "új"
+   ],
+   "buzz": 5.75,
+   "first_seen": "2026-12-16",
+   "downloads": 0,
+   "ai": {
+    "cim": "AI kódoló ágensek fejlesztői útmutatója",
+    "mit_csinal": "Gyakorlati útmutató és készségtár AI kódoló ágensek irányításához. Szabályokat, ellenőrzési folyamatokat és kész promptokat ad, amelyekkel a mesterséges intelligencia pontosabban végez kódolást és kódellenőrzést. Segít elkerülni a hibás implementációkat és a felesleges átírásokat.",
+    "mire_jo": "Saját fejlesztéseid során hatékonyabban tudsz AI segédeket és ágenseket integrálni vagy irányítani a kódírás és tesztelés automatizálására.",
+    "kategoria": "AI",
+    "telefonrol": "igen",
+    "egyezes": 90,
+    "miert": "Kifejezetten AI-ágensekkel és fejlesztői munkafolyamatokkal foglalkozik, ami pontosan egybevág a fő érdeklődési köröddel."
+   },
+   "score": 72.7
+  },
+  {
+   "full": "anthropics/knowledge-work-plugins",
+   "url": "https://github.com/anthropics/knowledge-work-plugins",
+   "desc": "Open source repository of plugins primarily intended for knowledge workers to use in Claude Cowork",
+   "lang": "Python",
+   "stars": 38284,
+   "forks": 4318,
+   "growth": 181.0,
+   "hn_points": 0,
+   "hn_comments": 0,
+   "hn_url": "",
+   "topics": [],
+   "created": "2026-01-23",
+   "pushed": "2026-12-14",
+   "license": "Apache-2.0",
+   "homepage": "",
+   "src": [
+    "trending"
+   ],
+   "buzz": 7.315,
+   "first_seen": "2026-12-16",
+   "downloads": 0,
+   "ai": {
+    "cim": "Hivatalos bővítmények Claude AI-ügynökhöz",
+    "mit_csinal": "Különféle szakmai munkafolyamatok automatizálására szolgáló hivatalos bővítményeket gyűjt össze a Claude rendszerekhez. Segítségével a mesterséges intelligencia külső szolgáltatásokhoz kapcsolódhat, például feladatkezelőkhöz és dokumentumtárakhoz. Kész parancsokat és előre összeállított ágens-viselkedéseket tartalmaz céges feladatokra.",
+    "mire_jo": "Megnézheted és beépítheted az Anthropic bevált mintáit a saját AI-ügynökeid és munkafolyamataid strukturálásához.",
+    "kategoria": "AI",
+    "telefonrol": "részben",
+    "egyezes": 76,
+    "miert": "Remek kiindulási alap AI-ügynökök eszköztárának és integrációinak felépítéséhez, bár inkább tudásmunkára és irodai feladatokra van hangolva."
+   },
+   "score": 69.4
+  },
+  {
+   "full": "commaai/openpilot",
+   "url": "https://github.com/commaai/openpilot",
+   "desc": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
+   "lang": "Python",
+   "stars": 64759,
+   "forks": 11530,
+   "growth": 314.0,
+   "hn_points": 0,
+   "hn_comments": 0,
+   "hn_url": "",
+   "topics": [
+    "advanced-driver-assistance-systems",
+    "driver-assistance-systems",
+    "robotics"
+   ],
+   "created": "2016-11-24",
+   "pushed": "2026-12-16",
+   "license": "MIT",
+   "homepage": "https://comma.ai/openpilot",
+   "src": [
+    "trending"
+   ],
+   "buzz": 7.968,
+   "first_seen": "2026-12-16",
+   "downloads": 0,
+   "score": 64.8
+  },
+  {
+   "full": "aquasecurity/trivy",
+   "url": "https://github.com/aquasecurity/trivy",
+   "desc": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
+   "lang": "Go",
+   "stars": 40349,
+   "forks": 1052,
+   "growth": 77.0,
+   "hn_points": 0,
+   "hn_comments": 0,
+   "hn_url": "",
+   "topics": [
+    "containers",
+    "devsecops",
+    "docker",
+    "go",
+    "golang",
+    "hacktoberfest"
+   ],
+   "created": "2019-04-11",
+   "pushed": "2026-12-16",
+   "license": "Apache-2.0",
+   "homepage": "https://trivy.dev",
+   "src": [
+    "trending"
+   ],
+   "buzz": 6.478,
+   "first_seen": "2026-12-16",
+   "downloads": 40806750,
+   "ai": {
+    "cim": "Biztonsági és sebezhetőség-vizsgáló fejlesztői eszköz",
+    "mit_csinal": "Egy átfogó biztonsági ellenőrző program, amely feltárja a forráskódban, konténerekben és konfigurációkban rejlő ismert hibákat. Képes kiszűrni a véletlenül kódban felejtett API-kulcsokat és jelszavakat is. Gyors működése miatt a legtöbb modern fejlesztői és buildelési folyamatba zökkenőmentesen illeszthető.",
+    "mire_jo": "Könnyen beépítheted a GitHub Actions munkafolyamataidba az Android vagy egyéb projektjeid automatikus biztonsági átvilágítására.",
+    "kategoria": "biztonság",
+    "telefonrol": "igen",
+    "egyezes": 72,
+    "miert": "Nem kifejezetten AI vagy kamera téma, de azonnal hasznosítható a GitHub Actions-alapú munkafolyamataid automatizálásában."
+   },
+   "score": 64.3
+  },
+  {
+   "full": "koush/scrypted",
+   "url": "https://github.com/koush/scrypted",
+   "desc": "Scrypted is a high performance video integration and automation platform",
+   "lang": "TypeScript",
+   "stars": 6299,
+   "forks": 473,
+   "growth": 50.0,
+   "hn_points": 0,
+   "hn_comments": 0,
+   "hn_url": "",
+   "topics": [],
+   "created": "2021-08-21",
+   "pushed": "2026-12-15",
+   "license": "",
+   "homepage": "https://scrypted.app",
+   "src": [
+    "trending"
+   ],
+   "buzz": 5.681,
+   "first_seen": "2026-12-16",
+   "downloads": 18203,
+   "ai": {
+    "cim": "Okosotthon videóintegrációs és kamerakezelő platform",
+    "mit_csinal": "Különböző IP-kamerák képét integrálja okosotthon-rendszerekbe, miközben intelligens képelemzést és mozgásérzékelést biztosít. Minimális késleltetéssel közvetíti a videókat olyan platformokra, mint a HomeKit, Google Home vagy Alexa. Saját bővítmények írását is támogatja egy TypeScript-alapú fejlesztői környezetben.",
+    "mire_jo": "Kamerás és videóelemzős saját projektjeidhez vagy otthoni okoskamerás automatizációidhoz nyújt robusztus alapot.",
+    "kategoria": "eszköz",
+    "telefonrol": "nem",
+    "egyezes": 75,
+    "miert": "A kamerás és videós képességek jól illeszkednek a látómezős érdeklődésedhez, de szerveroldali beállítást és PC-s fejlesztést igényel."
+   },
+   "score": 63.5
+  },
+  {
+   "full": "Zaneris/passenger",
+   "url": "https://github.com/Zaneris/passenger",
+   "desc": "An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own debugger with Hot Reload, a CPU and memory profiler, XAML tooling for Avalonia and WPF, and an MCP server for coding agents.",
+   "lang": "C#",
+   "stars": 1735,
+   "forks": 127,
+   "growth": 521.0,
+   "hn_points": 0,
+   "hn_comments": 0,
+   "hn_url": "",
+   "topics": [
+    "avalonia",
+    "csharp",
+    "debugger",
+    "dotnet",
+    "ide",
+    "mcp"
+   ],
+   "created": "2026-10-11",
+   "pushed": "2026-12-16",
+   "license": "MIT",
+   "homepage": "https://passenger-ide.net",
+   "src": [
+    "trending"
+   ],
+   "buzz": 7.75,
+   "first_seen": "2026-12-16",
+   "downloads": 21161,
+   "score": 63.0
+  },
+  {
+   "full": "openface-ai/openface",
+   "url": "https://github.com/openface-ai/openface",
+   "desc": "",
+   "lang": "Go",
+   "stars": 483,
+   "forks": 58,
+   "growth": 80.5,
+   "hn_points": 0,
+   "hn_comments": 0,
+   "hn_url": "",
+   "topics": [],
+   "created": "2026-12-10",
+   "pushed": "2026-12-16",
+   "license": "MIT",
+   "homepage": "",
+   "src": [
+    "új"
+   ],
+   "buzz": 5.637,
+   "first_seen": "2026-12-16",
+   "downloads": 1228,
+   "ai": {
+    "cim": "Decentralizált AI modell- és adathalmaz-archívum",
+    "mit_csinal": "A neve ellenére nem arcfelismerő, hanem egy decentralizált BitTorrent-alapú protokoll és hálózat. Nyílt forráskódú AI modellek és adathalmazok cenzúramentes, tartós tárolását és letöltését biztosítja. Kiváltja a központi szervereket, így az adatok akkor is elérhetők maradnak, ha a Hugging Face törölné őket.",
+    "mire_jo": "Nagyobb méretű nyílt AI modelleket és adathalmazokat tudsz vele megbízhatóan és gyorsan letölteni vagy megosztani.",
+    "kategoria": "AI",
+    "telefonrol": "részben",
+    "egyezes": 60,
+    "miert": "AI témájú, de infrastrukturális P2P adattárolással foglalkozik, és nem kapcsolódik a kamerás arcfelismeréshez."
+   },
+   "score": 54.3
+  },
+  {
+   "full": "promptfoo/promptfoo",
+   "url": "https://github.com/promptfoo/promptfoo",
+   "desc": "Test your prompts, agents, and RAGs. Red teaming/pentesting/vulnerability scanning for AI. Compare performance of GPT, Claude, Gemini, DeepSeek, and more. Simple declarative configs with command line and CI/CD integration.  Used by OpenAI and Anthropic.",
+   "lang": "TypeScript",
+   "stars": 28498,
+   "forks": 3053,
+   "growth": 52.0,
+   "hn_points": 0,
+   "hn_comments": 0,
+   "hn_url": "",
+   "topics": [
+    "ci",
+    "ci-cd",
+    "cicd",
+    "evaluation",
+    "evaluation-framework",
+    "llm"
+   ],
+   "created": "2023-04-28",
+   "pushed": "2026-12-16",
+   "license": "MIT",
+   "homepage": "https://promptfoo.dev",
+   "src": [
+    "trending"
+   ],
+   "buzz": 6.022,
+   "first_seen": "2026-12-16",
+   "downloads": 0,
+   "score": 48.9
+  },
+  {
+   "full": "flowith-ai/awesome-gpt-6.3-astra",
+   "url": "https://github.com/flowith-ai/awesome-gpt-6.3-astra",
+   "desc": "2,908 things people made with GPT-6.3 Astra on X, with covers, MP4s and how they were made, plus 46 resources. Updated as new works appear. Agents can search it with the included skill.",
+   "lang": "JavaScript",
+   "stars": 471,
+   "forks": 38,
+   "growth": 117.8,
+   "hn_points": 0,
+   "hn_comments": 0,
+   "hn_url": "",
+   "topics": [
+    "agent-skills",
+    "ai-video",
+    "awesome",
+    "awesome-list",
+    "blender",
+    "code-video"
+   ],
+   "created": "2026-12-12",
+   "pushed": "2026-12-14",
+   "license": "CC0-1.0",
+   "homepage": "https://flowith.io/community?utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6-3-astra&utm_content=repo-homepage",
+   "src": [
+    "új"
+   ],
+   "buzz": 6.008,
+   "first_seen": "2026-12-16",
+   "downloads": 0,
+   "score": 48.8
+  },
+  {
+   "full": "sqfcyily/deva",
+   "url": "https://github.com/sqfcyily/deva",
+   "desc": "对话式 AI 助手 · All in Chat - 把 Agent 能力装进对话里，无需复杂配置，像聊天一样使用 Agent。",
+   "lang": "TypeScript",
+   "stars": 2331,
+   "forks": 549,
+   "growth": 84.0,
+   "hn_points": 0,
+   "hn_comments": 0,
+   "hn_url": "",
+   "topics": [
+    "ai-agent",
+    "ai-assistants",
+    "chatbot",
+    "coding-assistant",
+    "desktop-app",
+    "feishu"
+   ],
+   "created": "2026-09-21",
+   "pushed": "2026-12-08",
+   "license": "MIT",
+   "homepage": "https://deva.chat",
+   "src": [
+    "trending"
+   ],
+   "buzz": 5.994,
+   "first_seen": "2026-12-16",
+   "downloads": 17264,
+   "score": 48.7
+  },
+  {
+   "full": "rodeobuild/rodeo",
+   "url": "https://github.com/rodeobuild/rodeo",
+   "desc": "Free, open-source drawing and 3D modelling in the browser. Opens and saves Vectorworks files; reads DWG, Revit, Archicad, SketchUp, IFC and more.",
+   "lang": "TypeScript",
+   "stars": 57,
+   "forks": 10,
+   "growth": 0.5,
+   "hn_points": 31,
+   "hn_comments": 1,
+   "hn_url": "https://news.ycombinator.com/item?id=50891927",
+   "topics": [
+    "3d",
+    "architecture",
+    "bim",
+    "browser",
+    "cad",
+    "dwg"
+   ],
+   "created": "2026-11-03",
+   "pushed": "2026-12-13",
+   "license": "AGPL-3.0",
+   "homepage": "https://rodeo.build",
+   "src": [
+    "hn"
+   ],
+   "buzz": 5.654,
+   "first_seen": "2026-12-16",
+   "downloads": 434,
+   "ai": {
+    "cim": "Böngészős CAD és 3D modellező",
+    "mit_csinal": "Teljes értékű 2D rajzoló és 3D modellező program, amely közvetlenül a webböngészőben fut telepítés nélkül. Számtalan ismert formátumot meg tud nyitni és menteni, beleértve az AutoCAD és Revit fájlokat is. A rajzok és tervek helyben, a gépeden maradnak.",
+    "mire_jo": "Hasznos mindennapi eszközként alkalmas tervrajzok és 3D modellek gyors megnyitására vagy szerkesztésére közvetlenül a böngészőből.",
+    "kategoria": "web",
+    "telefonrol": "részben",
+    "egyezes": 50,
+    "miert": "Bár praktikus böngészős mindennapi eszköz, távol áll az AI, Android és kamerás felismerési fő területeidtől."
+   },
+   "score": 48.4
+  },
+  {
+   "full": "lmdk321321/AI-API-Gateway-Rankings",
+   "url": "https://github.com/lmdk321321/AI-API-Gateway-Rankings",
+   "desc": "AI API gateway ranking · OpenAI API reseller · Claude API relay · cheapest OpenAI API gateway · Claude API discount · AI API proxy ranking · GPT API gateway worldwide · Codex API gateway · Claude Code API relay · AI API gateway comparison · best AI API gateways · AI API provider rankings · third-party AI API providers · LLM API provider comparison ",
+   "lang": "HTML",
+   "stars": 702,
+   "forks": 34,
+   "growth": 98.0,
+   "hn_points": 0,
+   "hn_comments": 0,
+   "hn_url": "",
+   "topics": [],
+   "created": "2026-12-11",
+   "pushed": "2026-12-14",
+   "license": "",
+   "homepage": "",
+   "src": [
+    "új"
+   ],
+   "buzz": 5.906,
+   "first_seen": "2026-12-16",
+   "downloads": 0,
+   "score": 48.0
+  },
+  {
+   "full": "apache/superset",
+   "url": "https://github.com/apache/superset",
+   "desc": "Apache Superset is a Data Visualization and Data Exploration Platform",
+   "lang": "Python",
+   "stars": 75970,
+   "forks": 18708,
+   "growth": 35.0,
+   "hn_points": 0,
+   "hn_comments": 0,
+   "hn_url": "",
+   "topics": [
+    "analytics",
+    "apache",
+    "apache-superset",
+    "asf",
+    "bi",
+    "business-analytics"
+   ],
+   "created": "2015-07-21",
+   "pushed": "2026-12-16",
+   "license": "Apache-2.0",
+   "homepage": "https://superset.apache.org/",
+   "src": [
+    "trending"
+   ],
+   "buzz": 5.831,
+   "first_seen": "2026-12-16",
+   "downloads": 485089,
+   "score": 47.4
+  },
+  {
+   "full": "AmberVendorRuminate/btcrecover-Enhanced",
+   "url": "https://github.com/AmberVendorRuminate/btcrecover-Enhanced",
+   "desc": "Unofficial enhanced fork of btcrecover 0.17.13 (GPL-2.0). Wizard instead of CLI, wallet/KDF auto-detect, checkpointed GPU runs, seed-typo model, reports. Windows x64, offline.",
+   "lang": "",
+   "stars": 474,
+   "forks": 52,
+   "growth": 79.0,
+   "hn_points": 0,
+   "hn_comments": 0,
+   "hn_url": "",
+   "topics": [
+    "bip39",
+    "bitcoin",
+    "electrum",
+    "gpu",
+    "offline",
+    "password-recovery"
+   ],
+   "created": "2026-12-10",
+   "pushed": "2026-12-11",
+   "license": "GPL-2.0",
+   "homepage": "",
+   "src": [
+    "új"
+   ],
+   "buzz": 5.615,
+   "first_seen": "2026-12-16",
+   "downloads": 25,
+   "score": 45.6
+  },
+  {
+   "full": "AdmiralForum50/QuickLook-Enhanced",
+   "url": "https://github.com/AdmiralForum50/QuickLook-Enhanced",
+   "desc": "Unofficial enhanced fork of QuickLook 4.1.0 (GPL-3.0). Space-bar previews for 180+ formats incl. RAW, HEIC, archives, fonts. Low-RAM mode, GPU video, plugin SDK. Windows x64.",
+   "lang": "",
+   "stars": 472,
+   "forks": 48,
+   "growth": 78.7,
+   "hn_points": 0,
+   "hn_comments": 0,
+   "hn_url": "",
+   "topics": [
+    "archive",
+    "file-preview",
+    "fonts",
+    "heic",
+    "pdf",
+    "preview"
+   ],
+   "created": "2026-12-10",
+   "pushed": "2026-12-11",
+   "license": "GPL-3.0",
+   "homepage": "",
+   "src": [
+    "új"
+   ],
+   "buzz": 5.61,
+   "first_seen": "2026-12-16",
+   "downloads": 25,
+   "score": 45.6
+  },
+  {
+   "full": "Archivelyafill/ludusavi-Enhanced",
+   "url": "https://github.com/Archivelyafill/ludusavi-Enhanced",
+   "desc": "Unofficial enhanced fork of ludusavi 0.25.0 (MIT). Automatic encrypted save backups, dedup store, WebDAV/S3/SFTP sync, diff-verified restores. Windows x64.",
+   "lang": "",
+   "stars": 471,
+   "forks": 49,
+   "growth": 78.5,
+   "hn_points": 0,
+   "hn_comments": 0,
+   "hn_url": "",
+   "topics": [
+    "backup",
+    "dedup",
+    "encryption",
+    "game-saves",
+    "save-backup",
+    "sftp"
+   ],
+   "created": "2026-12-10",
+   "pushed": "2026-12-11",
+   "license": "MIT",
+   "homepage": "",
+   "src": [
+    "új"
+   ],
+   "buzz": 5.607,
+   "first_seen": "2026-12-16",
+   "downloads": 10,
+   "score": 45.6
+  },
+  {
+   "full": "agentassistantrouter/r2modman-Enhanced",
+   "url": "https://github.com/agentassistantrouter/r2modman-Enhanced",
+   "desc": "Unofficial enhanced fork of r2modmanPlus 3.1.44 (MIT). Snapshots with diff restore, dependency graph, offline cache, share codes. Thunderstore client for Windows x64.",
+   "lang": "",
+   "stars": 469,
+   "forks": 47,
+   "growth": 78.2,
+   "hn_points": 0,
+   "hn_comments": 0,
+   "hn_url": "",
+   "topics": [
+    "dependency-graph",
+    "mod-manager",
+    "offline",
+    "snapshots",
+    "thunderstore",
+    "unity"
+   ],
+   "created": "2026-12-10",
+   "pushed": "2026-12-11",
+   "license": "MIT",
+   "homepage": "",
+   "src": [
+    "új"
+   ],
+   "buzz": 5.602,
+   "first_seen": "2026-12-16",
+   "downloads": 10,
+   "score": 45.5
+  },
+  {
+   "full": "Zie619/n8n-workflows",
+   "url": "https://github.com/Zie619/n8n-workflows",
+   "desc": "all of the workflows of n8n i could find (also from the site itself)",
+   "lang": "Python",
+   "stars": 57549,
+   "forks": 7742,
+   "growth": 26.0,
+   "hn_points": 0,
+   "hn_comments": 0,
+   "hn_url": "",
+   "topics": [],
+   "created": "2025-05-14",
+   "pushed": "2026-06-24",
+   "license": "MIT",
+   "homepage": "",
+   "src": [
+    "trending"
+   ],
+   "buzz": 5.488,
+   "first_seen": "2026-12-16",
+   "downloads": 0,
+   "score": 44.6
+  },
+  {
+   "full": "Archmorattle/ExplorerPatcher-Enhanced",
+   "url": "https://github.com/Archmorattle/ExplorerPatcher-Enhanced",
+   "desc": "Unofficial enhanced fork of ExplorerPatcher 26100.6 (GPL-2.0). Settings GUI over the INI, presets, crash guard, one-command rollback, update channels. Windows 11 22H2+ x64.",
+   "lang": "",
+   "stars": 475,
+   "forks": 55,
+   "growth": 79.2,
+   "hn_points": 0,
+   "hn_comments": 0,
+   "hn_url": "",
+   "topics": [
+    "customization",
+    "presets",
+    "rollback",
+    "shell",
+    "start-menu",
+    "taskbar"
+   ],
+   "created": "2026-12-10",
+   "pushed": "2026-12-11",
+   "license": "GPL-2.0",
+   "homepage": "",
+   "src": [
+    "új"
+   ],
+   "buzz": 5.617,
+   "first_seen": "2026-12-16",
+   "downloads": 17,
+   "ai": {
+    "cim": "Továbbfejlesztett Windows 11 felület-testreszabó",
+    "mit_csinal": "Visszahozza a megszokott Windows 10 tálcát, Start menüt és ablakváltót a Windows 11 rendszerre. Grafikus beállítófelületet ad a bonyolult konfigurációs fájlok helyett, és előre mentett profilokat kínál. Védelmi mechanizmussal rendelkezik, így hiba esetén automatikusan visszaállítja az alapértelmezett állapotot.",
+    "mire_jo": "A fejlesztői Windows számítógéped kezelőfelületének kényelmes és stabil testreszabására használhatod.",
+    "kategoria": "eszköz",
+    "telefonrol": "nem",
+    "egyezes": 35,
+    "miert": "Kizárólag asztali Windows 11-es segédprogram, nem kapcsolódik az AI-hoz, Androidhoz vagy a kamerás feldolgozáshoz."
+   },
+   "score": 39.3
+  },
+  {
+   "full": "11charts/11charts-app",
+   "url": "https://github.com/11charts/11charts-app",
+   "desc": "Free order flow terminal for crypto. Footprints, delta clusters, CVD, TPO, DOM, tick replay. Windows and macOS.",
+   "lang": "",
+   "stars": 514,
+   "forks": 200,
+   "growth": 128.5,
+   "hn_points": 0,
+   "hn_comments": 0,
+   "hn_url": "",
+   "topics": [
+    "binance",
+    "binance-api",
+    "bybit-api",
+    "cme",
+    "daytrading",
+    "footprint-charts"
+   ],
+   "created": "2026-12-12",
+   "pushed": "2026-12-13",
+   "license": "",
+   "homepage": "https://11charts.xyz",
+   "src": [
+    "új"
+   ],
+   "buzz": 6.113,
+   "first_seen": "2026-12-16",
+   "downloads": 4,
+   "ai": {
+    "cim": "Kriptovaluta piaci és megbízási elemzőszoftver",
+    "mit_csinal": "Egy ingyenes asztali alkalmazás kriptopiaci megbízások és kereskedési forgalom részletes, valós idejű követésére. Grafikus felületen jeleníti meg a vételi és eladási szinteket, valamint a piaci likvidációkat. A korábbi piaci események rögzíthetők és később visszajátszhatók a stratégiák teszteléséhez.",
+    "mire_jo": "Kriptopiaci adatok mélyebb szintű asztali elemzésére és visszajátszására használható.",
+    "kategoria": "eszköz",
+    "telefonrol": "nem",
+    "egyezes": 20,
+    "miert": "Kifejezetten asztali kriptokereskedési szoftver, amely egyáltalán nem kapcsolódik az AI-hoz, a gépi látáshoz vagy az Android-fejlesztéshez."
+   },
+   "score": 31.9
+  },
   {
    "full": "ds-kimi/keytremor",
    "url": "https://github.com/ds-kimi/keytremor",
@@ -33,7 +849,8 @@
    "buzz": 16.143,
    "first_seen": "2026-12-16",
    "downloads": 20,
-   "score": 100.0
+   "score": 100.0,
+   "old": true
   },
   {
    "full": "rfgplk/fibmalloc",
@@ -58,7 +875,8 @@
    "buzz": 12.814,
    "first_seen": "2026-12-16",
    "downloads": 0,
-   "score": 79.4
+   "score": 79.4,
+   "old": true
   },
   {
    "full": "future-agi/omega",
@@ -98,7 +916,8 @@
     "egyezes": 88,
     "miert": "Teljes mértékben lefedi az AI-ügynökök iránti érdeklődésedet egy modern, TypeScript-alapú keretrendszerrel."
    },
-   "score": 68.5
+   "score": 68.5,
+   "old": true
   },
   {
    "full": "anthropics/claude-plugins-official",
@@ -135,7 +954,8 @@
     "egyezes": 84,
     "miert": "Kiváló forráskód- és ötletgyűjtemény a legfrissebb hivatalos AI-ügynök képességek és bővítmények felépítésének elsajátításához."
    },
-   "score": 67.0
+   "score": 67.0,
+   "old": true
   },
   {
    "full": "skillland-io/skill-validator",
@@ -176,7 +996,8 @@
     "egyezes": 82,
     "miert": "Kifejezetten illik a profilodhoz, mivel egyszerre kapcsolódik az AI-ügynökök készítéséhez és a GitHub Actions alapú automatizációhoz."
    },
-   "score": 66.1
+   "score": 66.1,
+   "old": true
   },
   {
    "full": "walidboulanouar/freefall",
@@ -207,7 +1028,8 @@
    "buzz": 10.529,
    "first_seen": "2026-12-16",
    "downloads": 1171,
-   "score": 65.2
+   "score": 65.2,
+   "old": true
   },
   {
    "full": "openai/plugins",
@@ -240,7 +1062,8 @@
     "egyezes": 80,
     "miert": "Kifejezetten hasznos AI-ügynök és fejlesztést támogató eszköz, amely jól illeszkedik az alkalmazásfejlesztői munkádhoz."
    },
-   "score": 64.1
+   "score": 64.1,
+   "old": true
   },
   {
    "full": "IdentityCop/car-negotiation-skill",
@@ -273,7 +1096,8 @@
     "egyezes": 70,
     "miert": "Érdekes példa egy konkrét hétköznapi AI-ügynök képességre, ráadásul Claude mobilon is használható."
    },
-   "score": 60.2
+   "score": 60.2,
+   "old": true
   },
   {
    "full": "beenuar/AiSOC",
@@ -313,7 +1137,8 @@
     "egyezes": 72,
     "miert": "Kiváló minta az összetett AI-ügynök munkafolyamatok megértéséhez, még ha a kiberbiztonsági téma szűkebb terület is."
    },
-   "score": 60.2
+   "score": 60.2,
+   "old": true
   },
   {
    "full": "konvajs/konva",
@@ -353,7 +1178,8 @@
     "egyezes": 72,
     "miert": "Kiválóan használható valós idejű kamerás képelemzés vizuális rétegeként, és mobilbarát érintéskezeléssel bír."
    },
-   "score": 57.4
+   "score": 57.4,
+   "old": true
   },
   {
    "full": "JustDashboard/Just-Dashboard",
@@ -384,7 +1210,8 @@
    "buzz": 9.049,
    "first_seen": "2026-12-16",
    "downloads": 0,
-   "score": 56.1
+   "score": 56.1,
+   "old": true
   },
   {
    "full": "tenderlove/zruby",
@@ -408,7 +1235,8 @@
    "buzz": 8.795,
    "first_seen": "2026-12-16",
    "downloads": 0,
-   "score": 54.5
+   "score": 54.5,
+   "old": true
   },
   {
    "full": "Intelfy-Co/virality-skills",
@@ -447,7 +1275,8 @@
     "egyezes": 65,
     "miert": "Bár konkrétan a Robloxra fókuszál, jó mintát ad a modern AI-ügynökök bővítményeinek működésére."
    },
-   "score": 53.8
+   "score": 53.8,
+   "old": true
   },
   {
    "full": "gnawbit/tabretake",
@@ -478,7 +1307,8 @@
    "buzz": 8.634,
    "first_seen": "2026-12-16",
    "downloads": 0,
-   "score": 53.5
+   "score": 53.5,
+   "old": true
   },
   {
    "full": "bharinosha/portfolio-analysis",
@@ -518,7 +1348,8 @@
     "egyezes": 60,
     "miert": "Hasznos hétköznapi eszköz, ami API-kulcs nélkül működik és Actionsből is automatizálható, de pénzügyi jellegű."
    },
-   "score": 51.7
+   "score": 51.7,
+   "old": true
   },
   {
    "full": "zach0028/oxil",
@@ -550,7 +1381,8 @@
    "buzz": 8.223,
    "first_seen": "2026-12-16",
    "downloads": 153,
-   "score": 50.9
+   "score": 50.9,
+   "old": true
   },
   {
    "full": "danieldaeschle/rusty-teams",
@@ -579,7 +1411,8 @@
    "buzz": 7.938,
    "first_seen": "2026-12-16",
    "downloads": 10153,
-   "score": 49.2
+   "score": 49.2,
+   "old": true
   },
   {
    "full": "cleett/amda",
@@ -609,7 +1442,8 @@
    "buzz": 7.896,
    "first_seen": "2026-12-16",
    "downloads": 0,
-   "score": 48.9
+   "score": 48.9,
+   "old": true
   },
   {
    "full": "motion-canvas/motion-canvas",
@@ -646,7 +1480,8 @@
     "egyezes": 55,
     "miert": "Kiváló eszköz vizualizációra és bemutatók készítésére, de helyi Node.js környezetet és asztali böngészős fejlesztést igényel."
    },
-   "score": 48.7
+   "score": 48.7,
+   "old": true
   },
   {
    "full": "motiondivision/motion",
@@ -686,7 +1521,8 @@
     "egyezes": 50,
     "miert": "Bár van AI-ügynök támogatása, alapvetően webes animációs eszköz, így kevésbé illik az Androidos és gépi látásos fókuszaidhoz."
    },
-   "score": 47.3
+   "score": 47.3,
+   "old": true
   },
   {
    "full": "pmndrs/react-three-fiber",
@@ -726,7 +1562,8 @@
     "egyezes": 55,
     "miert": "Népszerű grafikai könyvtár, ami hasznos lehet arckövetési vagy kézfelismerési adatok látványos térbeli megjelenítéséhez."
    },
-   "score": 47.3
+   "score": 47.3,
+   "old": true
   },
   {
    "full": "saadkamal/opensky",
@@ -757,7 +1594,8 @@
    "buzz": 7.415,
    "first_seen": "2026-12-16",
    "downloads": 5828,
-   "score": 45.9
+   "score": 45.9,
+   "old": true
   },
   {
    "full": "vanwayplus/open_solved_jepa",
@@ -790,7 +1628,8 @@
     "egyezes": 45,
     "miert": "Érdekes a vizuális érzékelés szempontjából, de kifejezetten nehéz hardverigényű robotikai kutatás, nem hétköznapi app vagy mobilra szánt megoldás."
    },
-   "score": 43.6
+   "score": 43.6,
+   "old": true
   },
   {
    "full": "SamG-Coder/ProcThreeTree",
@@ -823,7 +1662,8 @@
     "egyezes": 40,
     "miert": "Látványos és közvetlenül kipróbálható a böngészőben, de távol áll a fő profilodtól."
    },
-   "score": 38.8
+   "score": 38.8,
+   "old": true
   },
   {
    "full": "ocsjs/ocsjs",
@@ -863,7 +1703,8 @@
     "egyezes": 5,
     "miert": "Kifejezetten kínai egyetemi felületekhez kötött eszköz, így nem illeszkedik a fejlesztői érdeklődésedhez."
    },
-   "score": 18.5
+   "score": 18.5,
+   "old": true
   },
   {
    "full": "Gradiated/grad",
