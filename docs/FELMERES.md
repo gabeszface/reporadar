@@ -88,3 +88,30 @@ Cél: a RepoRadar legyen kész, és mások is tudják használni. Ez a felméré
 - Ütemezés 04:00 → 04:17 UTC (egész órakor a GitHub gyakran késleltet).
 - Build-jelvény (README-be, 4. lépés):
   `![Szkennelés](https://github.com/gabeszface/reporadar/actions/workflows/scan.yml/badge.svg)`
+
+## 7. Elkészült: hibajavítás és reszponzív oldal (2026-12-24)
+
+Csak az `index.html` változott. **Nincs kipróbálva** (parancsot, böngészőt nem futtathattam) – kézi próba kell telefonon és gépen.
+
+**Javított hibák**
+- Új **„Nem érdekel” fül** (7. pont): az elutasítottak is láthatók és visszavonhatók.
+- A döntött fülek kártyái saját sablonból (`decidedCard`) készülnek, nem regex-szel faragva (8. pont).
+- Az egyezés-gyűrű szöveges (`"80"`) vagy 0–100-on kívüli értéknél is helyesen jelenik meg (eddig „?” lett).
+- Hiányzó számoknál (csillag, letöltés) nem ír ki `NaN`-t; a linkek csak `https://` címre mutathatnak.
+- Egy még el nem mentett döntés visszavonása nem küld felesleges törlést a GitHubra.
+- Repó nélkül nem próbál menteni (eddig hibás API-címre ment); olvasási 401/403-nál érthető hibaüzenet.
+- A Pages-cím felismerése `…/index.html` útvonalnál is jó; a repó mezőből a `.git` végződést is levágja.
+- A döntés dátuma helyi idő szerint kerül mentésre (eddig UTC, éjfél körül előző nap).
+- Eszközfüggetlen szövegek („ebben a böngészőben” a „ezen a telefonon” helyett) (10. pont); a token-oldal kattintható link.
+- **Figyelmeztető sáv**: ha a mai listában nincs AI-összefoglaló, ha a futás `health` blokkja hibát jelez, vagy ha a lista 2+ napos.
+- Hálózat visszatérésekor (`online`) újrapróbálja a mentést.
+
+**Reszponzív elrendezés**
+- 520 px alatt a 4 döntésgomb 2×2-ben, ikon a felirat mellett (eddig 380–520 px között kilógott a „Fejleszteném”).
+- 1080 px felett kétoszlopos kártyarács, 1120 px széles tartalommal.
+- Minden gomb legalább 44 px magas (érintés), 380 px alatt kisebb margók és gyűrű.
+- Oldalsó safe-area (bevágásos telefon fekve), fekvő, alacsony kijelzőn nem ragadós a fejléc.
+- Hosszú szavak/nevek tördelése, görgetősáv nélküli fülsor, egérrel hover-állapotok.
+- Billentyűzet: fülek között nyilakkal, Home/End; a beállítások ablaka a háttérre kattintva is bezárul, kis kijelzőn görgethető.
+
+**Szándékosan maradt későbbre:** Google Fonts → helyi font, PWA (9. kártya), kereső/szűrők (4. kártya), export/import (5. kártya).
