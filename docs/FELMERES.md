@@ -115,3 +115,13 @@ Csak az `index.html` változott. **Nincs kipróbálva** (parancsot, böngészőt
 - Billentyűzet: fülek között nyilakkal, Home/End; a beállítások ablaka a háttérre kattintva is bezárul, kis kijelzőn görgethető.
 
 **Szándékosan maradt későbbre:** Google Fonts → helyi font, PWA (9. kártya), kereső/szűrők (4. kártya), export/import (5. kártya).
+
+## 8. Elkészült: nyilvános indulás előkészítése (2026-12-24)
+
+- Új `README.md`: build-jelvény, mi ez és mit tud, működési ábra, fájlok szerepe, „saját RepoRadar 5 lépésben”
+  (fork, adatok ürítése, `config.json`, `GEMINI_API_KEY` secret, Pages + Actions), tokenes mentés, `config.json`-táblázat,
+  helyi futtatás, hibakeresés, tervek.
+- Új `docs/BEMUTATO.md`: bemutató szövegek (1 mondat, rövid, hosszabb, angol), link- és leírásblokk a projektoldalra
+  (Markdown + HTML), a repó „About” mezőjének javasolt tartalma, indulás előtti ellenőrzőlista.
+- **Nem készült el (Gábor döntése kell):** `LICENSE` (licencválasztás), `config.example.json` (a fork-alapú vagy csak
+  olvasható indulás eldöntése után), képernyőképek.
