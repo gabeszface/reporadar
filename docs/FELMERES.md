@@ -72,3 +72,19 @@ Cél: a RepoRadar legyen kész, és mások is tudják használni. Ez a felméré
 - **Mit jelent a „mások is használják”?** (a) mindenki forkolja, és saját RepoRadart futtat (template-repó), vagy
   (b) Gábor oldala nyilvános, csak olvasható „napi lista”, döntésgombok nélkül. A felmérés az (a)-t tekinti alapnak,
   mert a döntésmentés repó-írási tokent igényel; a (b)-hez „csak olvasó mód” kell (a 4–5. kártyába illeszthető).
+
+## 6. Elkészült: napi futás megbízhatósága (2026-12-24)
+
+- Minden HTTP-kérés közös `fetch()`-en megy: újrapróbálás hálózati hibára, 429-re, 5xx-re, rate limitre,
+  exponenciális várakozással; figyeli a `Retry-After`, `X-RateLimit-Reset` és a Gemini `retryDelay` értékét.
+- GitHub-limit figyelése (`X-RateLimit-Remaining`): ha fogy, a részletek lekérését kihagyja.
+- 20 perces belső időkeret (`time_budget_min`): inkább hiányosan ment, mint hogy a 25 perces lépéskorlát megölje.
+- Gemini: tartalék modell (`gemini_fallback_models`), 404-nél modellcsere, kulcshibánál leáll, rugalmasabb repónév-párosítás.
+- `repos.json` → új `health` blokk (forrásonkénti darabszám, AI-darab, figyelmeztetések, hibák).
+- Ha egyik forrás sem ad repót: nem írja felül a tegnapi listát, a futás piros.
+- Workflow: pip-gyorsítótár + `requirements.txt`, lépésenkénti időkorlát, push-újrapróbálás rebase-szel,
+  Actions-összesítő, és a mentés után `python scanner.py --check`: hiányos futásnál (pl. nincs AI) **piros** lesz
+  a futás, de az adat már fent van. A `require_ai: true` miatt hiányzó `GEMINI_API_KEY` esetén is piros.
+- Ütemezés 04:00 → 04:17 UTC (egész órakor a GitHub gyakran késleltet).
+- Build-jelvény (README-be, 4. lépés):
+  `![Szkennelés](https://github.com/gabeszface/reporadar/actions/workflows/scan.yml/badge.svg)`

@@ -13,6 +13,7 @@ import json
 import math
 import os
 import re
+import sys
 import time
 from pathlib import Path
 
@@ -29,9 +30,86 @@ GH_API = "https://api.github.com"
 GH_TOKEN = os.getenv("GITHUB_TOKEN", "")
 GEMINI_KEY = os.getenv("GEMINI_API_KEY", "")
 GEMINI_MODEL = os.getenv("GEMINI_MODEL") or CFG.get("gemini_model", "gemini-flash-latest")
+GEMINI_FALLBACKS = CFG.get("gemini_fallback_models", [])
 
 S = requests.Session()
 S.headers["User-Agent"] = "RepoRadar/1.0"
+
+# Időkeret: a workflow 25 perc után leállítja a lépést, ezért előbb befejezzük
+# (inkább hiányos, de mentett eredmény, mint semmi).
+START = time.monotonic()
+BUDGET_S = float(os.getenv("REPORADAR_BUDGET_MIN") or CFG.get("time_budget_min", 20)) * 60
+IN_ACTIONS = os.getenv("GITHUB_ACTIONS") == "true"
+
+RETRY_STATUS = {429, 500, 502, 503, 504}
+GH_LEFT = [None]   # GitHub REST-limitből hátralévő kérések (a keresésnek külön limitje van)
+WARNINGS = []
+
+
+def time_left():
+    return BUDGET_S - (time.monotonic() - START)
+
+
+def warn(msg):
+    """Figyelmeztetés: a naplóba, az Actions-összesítőbe és a repos.json egészség-blokkjába."""
+    if msg in WARNINGS:
+        return
+    WARNINGS.append(msg)
+    print(("::warning::" if IN_ACTIONS else "FIGYELEM: ") + msg)
+
+
+# ---------------------------------------------------------------- hálózat
+def is_rate_limited(r):
+    if r.status_code == 429:
+        return True
+    if r.status_code != 403:
+        return False
+    return (
+        r.headers.get("X-RateLimit-Remaining") == "0"
+        or "Retry-After" in r.headers
+        or "rate limit" in r.text.lower()
+    )
+
+
+def retry_wait(r, attempt, base, cap):
+    """Mennyit várjunk újrapróbálás előtt. None = felesleges várni (túl messze a limit vége)."""
+    if r is not None:
+        ra = (r.headers.get("Retry-After") or "").strip()
+        if ra.isdigit():
+            return int(ra) + 1 if int(ra) + 1 <= cap else None
+        if r.headers.get("X-RateLimit-Remaining") == "0":
+            reset = r.headers.get("X-RateLimit-Reset") or ""
+            if reset.isdigit():
+                w = int(reset) - int(time.time()) + 2
+                return max(1, w) if w <= cap else None
+        m = re.search(r'"retryDelay"\s*:\s*"(\d+)', r.text or "")   # Gemini 429
+        if m:
+            return int(m.group(1)) + 1 if int(m.group(1)) + 1 <= cap else None
+    return min(cap, base * 2 ** attempt)
+
+
+def fetch(method, url, tries=3, base=5, cap=120, timeout=30, **kw):
+    """HTTP-kérés újrapróbálással (hálózati hiba, 429, 5xx, rate limit).
+    Az utolsó választ adja vissza (lehet hibás is), vagy None-t, ha egy sem jött."""
+    r = None
+    for attempt in range(tries):
+        try:
+            r = S.request(method, url, timeout=timeout, **kw)
+        except requests.RequestException as e:
+            print(f"  hálózati hiba ({attempt + 1}/{tries}): {e}")
+            r = None
+        else:
+            if r.status_code not in RETRY_STATUS and not is_rate_limited(r):
+                return r
+            print(f"  HTTP {r.status_code} ({attempt + 1}/{tries}): {url.split('?')[0]}")
+        if attempt == tries - 1:
+            break
+        wait = retry_wait(r, attempt, base, cap)
+        if wait is None or wait > time_left() - 30:
+            print("  nem érdemes tovább várni, feladom")
+            break
+        time.sleep(wait)
+    return r
 
 
 # ---------------------------------------------------------------- segédek
@@ -58,19 +136,23 @@ def gh(path, params=None, raw=False):
     }
     if GH_TOKEN:
         headers["Authorization"] = f"Bearer {GH_TOKEN}"
-    for attempt in range(3):
-        try:
-            r = S.get(GH_API + path, headers=headers, params=params, timeout=30)
-        except requests.RequestException as e:
-            print("  hálózati hiba:", e)
-            time.sleep(5)
-            continue
-        if r.status_code in (403, 429) and "rate limit" in r.text.lower() and attempt < 2:
-            print("  GitHub limit, várok 30 mp-et…")
-            time.sleep(30)
-            continue
-        return r
-    return None
+    r = fetch("GET", GH_API + path, headers=headers, params=params)
+    if r is not None and not path.startswith("/search/"):
+        rem = r.headers.get("X-RateLimit-Remaining") or ""
+        if rem.isdigit():
+            GH_LEFT[0] = int(rem)
+    return r
+
+
+def gh_budget_ok(reserve=20):
+    """Van-e még GitHub-kérés és idő a további részletekhez."""
+    if GH_LEFT[0] is not None and GH_LEFT[0] <= reserve:
+        warn(f"GitHub API-limit majdnem elfogyott ({GH_LEFT[0]} kérés maradt) – a többi részletet kihagyom.")
+        return False
+    if time_left() < 240:
+        warn("Fogy az időkeret – a többi GitHub-részletet kihagyom.")
+        return False
+    return True
 
 
 # ---------------------------------------------------------------- források
@@ -81,14 +163,20 @@ def from_search():
     for topic in CFG.get("topics", []):
         queries.append(f"topic:{topic} pushed:>{since} stars:>{CFG.get('min_stars_topic', 150)}")
     out = {}
+    failed = 0
     for q in queries:
         r = gh("/search/repositories", {"q": q, "sort": "stars", "order": "desc", "per_page": 40})
-        if r is not None and r.ok:
+        try:
+            if r is None or not r.ok:
+                raise ValueError(f"HTTP {r.status_code if r is not None else '-'}")
             for it in r.json().get("items", []):
                 out[it["full_name"]] = it
-        else:
-            print("  keresési hiba:", q, r.status_code if r is not None else "-")
-        time.sleep(2)
+        except ValueError as e:   # a JSON-hiba is ValueError
+            failed += 1
+            print("  keresési hiba:", q, e)
+        time.sleep(2)  # keresés: 30 kérés/perc
+    if failed:
+        warn(f"GitHub-keresés: {failed}/{len(queries)} lekérdezés sikertelen.")
     print(f"Keresés: {len(out)} repó")
     return out
 
@@ -96,14 +184,18 @@ def from_search():
 def from_trending():
     """GitHub Trending oldal (nincs rá hivatalos API, ezért HTML-ből olvassuk)."""
     out = {}
+    empty = []
     for lang in CFG.get("trending_languages", [""]):
         url = "https://github.com/trending" + (f"/{lang}" if lang else "") + "?since=daily"
-        try:
-            html = S.get(url, timeout=30).text
-        except requests.RequestException as e:
-            print("  trending hiba:", e)
+        r = fetch("GET", url, tries=3, base=5, cap=60)
+        if r is None or not r.ok:
+            print("  trending hiba:", lang or "(mind)", r.status_code if r is not None else "-")
+            empty.append(lang or "(mind)")
             continue
-        for block in html.split('<article class="Box-row">')[1:]:
+        blocks = r.text.split('<article class="Box-row">')[1:]
+        if not blocks:
+            empty.append(lang or "(mind)")
+        for block in blocks:
             m = re.search(r'<h2[^>]*>\s*<a[^>]*href="/([^/"\s]+/[^/"\s]+)"', block)
             if not m:
                 continue
@@ -111,6 +203,9 @@ def from_trending():
             today = int(n.group(1).replace(",", "")) if n else 0
             out[m.group(1)] = max(out.get(m.group(1), 0), today)
         time.sleep(1)
+    if empty:
+        warn("Trending: nincs találat ezeknél: " + ", ".join(empty)
+             + " (hiba, vagy megváltozott a GitHub Trending oldal szerkezete).")
     print(f"Trending: {len(out)} repó")
     return out
 
@@ -119,20 +214,22 @@ def from_hn():
     """Hacker News sztorik az elmúlt 2 napból, amik GitHub-repóra mutatnak."""
     since = int(time.time()) - 2 * 86400
     out = {}
+    r = fetch(
+        "GET",
+        "https://hn.algolia.com/api/v1/search",
+        params={
+            "query": "github.com",
+            "tags": "story",
+            "numericFilters": f"created_at_i>{since},points>{CFG.get('hn_min_points', 25)}",
+            "hitsPerPage": 100,
+        },
+    )
     try:
-        r = S.get(
-            "https://hn.algolia.com/api/v1/search",
-            params={
-                "query": "github.com",
-                "tags": "story",
-                "numericFilters": f"created_at_i>{since},points>{CFG.get('hn_min_points', 25)}",
-                "hitsPerPage": 100,
-            },
-            timeout=30,
-        )
+        if r is None or not r.ok:
+            raise ValueError(f"HTTP {r.status_code if r is not None else '-'}")
         hits = r.json().get("hits", [])
-    except Exception as e:
-        print("  HN hiba:", e)
+    except ValueError as e:
+        warn(f"Hacker News nem elérhető: {e}")
         return out
     for h in hits:
         m = re.match(r"https?://(?:www\.)?github\.com/([\w.-]+/[\w.-]+)", h.get("url") or "")
@@ -226,41 +323,91 @@ def build_prompt(batch, liked, disliked):
     return "\n".join(lines)
 
 
+def match_repo(raw, names):
+    """A Gemini által visszaadott repónév párosítása a csomag repóival (kis-nagybetű, URL, csak repónév)."""
+    k = re.sub(r"^https?://(www\.)?github\.com/", "", str(raw).strip().lower()).strip("/ ")
+    if k in names:
+        return k
+    tail = k.rsplit("/", 1)[-1]
+    hits = [n for n in names if n.rsplit("/", 1)[-1] == tail]
+    return hits[0] if len(hits) == 1 else None
+
+
+class GeminiHTTPError(Exception):
+    def __init__(self, status, text):
+        super().__init__(f"HTTP {status}: {text[:200]}")
+        self.status = status
+
+
+def gemini_call(model, body, names):
+    url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
+    r = fetch("POST", url, tries=3, base=15, cap=90, timeout=120,
+              headers={"x-goog-api-key": GEMINI_KEY}, json=body)
+    if r is None:
+        raise GeminiHTTPError("-", "nincs válasz")
+    if not r.ok:
+        raise GeminiHTTPError(r.status_code, r.text)
+    parts = r.json()["candidates"][0]["content"]["parts"]
+    text = "".join(p.get("text", "") for p in parts if not p.get("thought"))
+    text = re.sub(r"^\s*```(?:json)?\s*|\s*```\s*$", "", text)   # ha mégis kódblokkba tenné
+    arr = json.loads(text)
+    if isinstance(arr, dict):  # néha egy kulcs alá csomagolja
+        arr = next((v for v in arr.values() if isinstance(v, list)), [arr])
+    got = {}
+    for o in arr:
+        if isinstance(o, dict) and o.get("repo"):
+            k = match_repo(o["repo"], names)
+            if k:
+                got[k] = o
+    return got
+
+
 def gemini_summaries(items, liked, disliked):
+    """Összefoglalók ötös csomagokban. Ha a fő modell nem elérhető (404) vagy nem ad
+    értelmes választ, a config `gemini_fallback_models` listájával próbálkozik."""
     if not GEMINI_KEY:
         print("Nincs GEMINI_API_KEY – összefoglaló nélkül megyünk tovább.")
-        return {}
-    url = f"https://generativelanguage.googleapis.com/v1beta/models/{GEMINI_MODEL}:generateContent"
-    out = {}
+        return {}, []
+    models = list(dict.fromkeys([GEMINI_MODEL] + list(GEMINI_FALLBACKS)))
+    out, used = {}, []
     for i in range(0, len(items), 5):
+        if not models:
+            break
+        if time_left() < 150:
+            warn("Fogy az időkeret – a maradék repók AI-összefoglaló nélkül maradnak.")
+            break
         batch = items[i : i + 5]
+        names = {it["full"].lower() for it in batch}
         body = {
             "contents": [{"parts": [{"text": build_prompt(batch, liked, disliked)}]}],
             "generationConfig": {"responseMimeType": "application/json", "temperature": 0.3},
         }
-        for attempt in range(3):
+        for model in list(models):
             try:
-                r = S.post(url, headers={"x-goog-api-key": GEMINI_KEY}, json=body, timeout=180)
-                if r.status_code in (429, 500, 503):
-                    print(f"  Gemini {r.status_code}, várok…")
-                    time.sleep(40)
-                    continue
-                r.raise_for_status()
-                parts = r.json()["candidates"][0]["content"]["parts"]
-                text = "".join(p.get("text", "") for p in parts if not p.get("thought"))
-                arr = json.loads(text)
-                if isinstance(arr, dict):  # néha egy kulcs alá csomagolja
-                    arr = next((v for v in arr.values() if isinstance(v, list)), [arr])
-                for o in arr:
-                    if isinstance(o, dict) and o.get("repo"):
-                        out[o["repo"].lower()] = o
+                got = gemini_call(model, body, names)
+            except GeminiHTTPError as e:
+                print(f"  Gemini hiba ({model}): {e}")
+                if e.status == 404:          # nincs ilyen modell → többet nem próbáljuk
+                    models.remove(model)
+                    warn(f"A(z) {model} Gemini-modell nem elérhető (404).")
+                elif e.status in (400, 401, 403):  # kulcs-/jogosultsághiba: más modell sem segít
+                    warn(f"Gemini-kulcs vagy -jogosultság hiba: {e}")
+                    models = []
+                    break
+                continue
+            except (ValueError, KeyError, IndexError, TypeError) as e:   # hibás/üres válasz
+                print(f"  Gemini válasz nem értelmezhető ({model}): {e}")
+                continue
+            if got:
+                out.update(got)
+                if model not in used:
+                    used.append(model)
                 break
-            except Exception as e:
-                print("  Gemini hiba:", e)
-                time.sleep(10)
         time.sleep(7)  # ingyenes keret: kíméljük a percenkénti limitet
-    print(f"Gemini: {len(out)} összefoglaló ({GEMINI_MODEL})")
-    return out
+    print(f"Gemini: {len(out)}/{len(items)} összefoglaló ({', '.join(used) or '-'})")
+    if items and len(out) < len(items):
+        warn(f"Gemini: csak {len(out)}/{len(items)} repóhoz készült összefoglaló.")
+    return out, used
 
 
 # ---------------------------------------------------------------- fő folyamat
@@ -276,12 +423,20 @@ def main():
         c = cands.setdefault(full.lower(), {"full": full, "repo": None, "trend": 0, "hn": None})
         c.update(kw)
 
-    for full, it in from_search().items():
+    sources = {"search": from_search(), "trending": from_trending(), "hn": from_hn()}
+    for full, it in sources["search"].items():
         add(full, repo=it)
-    for full, n in from_trending().items():
+    for full, n in sources["trending"].items():
         add(full, trend=n)
-    for full, h in from_hn().items():
+    for full, h in sources["hn"].items():
         add(full, hn=h)
+    counts = {k: len(v) for k, v in sources.items()}
+
+    if not cands:
+        # Minden forrás üres: inkább nem írjuk felül a tegnapi listát, és pirosra fut a workflow.
+        print("::error::" if IN_ACTIONS else "HIBA: ", end="")
+        print("Egyik forrás sem adott repót – a mentést kihagyom.", counts)
+        sys.exit(1)
 
     shown_cutoff = days_ago(CFG.get("reshow_after_days", 30))
     pool = [
@@ -291,6 +446,8 @@ def main():
 
     for c in pool:
         if c["repo"] is None:
+            if not gh_budget_ok():
+                break
             c["repo"] = repo_details(c["full"])
 
     items = []
@@ -342,9 +499,11 @@ def main():
     items.sort(key=lambda x: x["buzz"], reverse=True)
     items = items[: CFG.get("max_items", 25)]
 
+    details_ok = True
     for it in items:
-        it["_readme"] = readme(it["full"])
-        it["downloads"] = downloads(it["full"])
+        details_ok = details_ok and gh_budget_ok()
+        it["_readme"] = readme(it["full"]) if details_ok else ""
+        it["downloads"] = downloads(it["full"]) if details_ok else 0
 
     def fb_lines(kinds):
         rows = sorted(
@@ -353,7 +512,7 @@ def main():
         )[:25]
         return [f"- {k}: {v.get('c') or ''} {v.get('s') or ''}".strip() for k, v in rows]
 
-    ai = gemini_summaries(items, fb_lines({"use", "dev"}), fb_lines({"no"}))
+    ai, models_used = gemini_summaries(items, fb_lines({"use", "dev"}), fb_lines({"no"}))
 
     top_buzz = max((it["buzz"] for it in items), default=1) or 1
     for it in items:
@@ -388,15 +547,86 @@ def main():
             continue
         e["stars"] = dict(sorted(e.get("stars", {}).items())[-8:])
 
+    ai_count = sum(1 for it in items if "ai" in it)
+    health = build_health(counts, len(cands), len(items), ai_count)
+
     save("repos.json", {
         "date": TODAY,
         "generated": dt.datetime.now(dt.timezone.utc).isoformat(timespec="minutes"),
-        "model": GEMINI_MODEL if ai else "",
+        "model": ", ".join(models_used) if ai_count else "",
+        "health": health,
         "items": items + carried,
     })
     save("history.json", history)
-    print(f"Kész: {len(items)} új + {len(carried)} korábbi, értékeletlen tétel.")
+    print(f"Kész: {len(items)} új + {len(carried)} korábbi, értékeletlen tétel. Állapot: {health['status']}")
+    write_step_summary(health)
+
+
+# ---------------------------------------------------------------- egészség
+def build_health(counts, n_cands, n_items, ai_count):
+    """Gépi és emberi olvasásra is alkalmas állapotjelentés a futásról."""
+    errors = []
+    empty = [k for k, v in counts.items() if v == 0]
+    if len(empty) >= 2:
+        errors.append("Több forrás is üres: " + ", ".join(empty))
+    require_ai = bool(CFG.get("require_ai", False))
+    if n_items and (GEMINI_KEY or require_ai):
+        if not GEMINI_KEY:
+            errors.append("Hiányzik a GEMINI_API_KEY secret (a config require_ai=true).")
+        elif ai_count < n_items * float(CFG.get("min_ai_ratio", 0.5)):
+            errors.append(f"Kevés AI-összefoglaló: {ai_count}/{n_items}.")
+    return {
+        "status": "hiba" if errors else ("figyelmeztetes" if WARNINGS else "ok"),
+        "sources": counts,
+        "candidates": n_cands,
+        "items": n_items,
+        "ai": ai_count,
+        "gemini_key": bool(GEMINI_KEY),
+        "gh_rate_left": GH_LEFT[0],
+        "duration_s": round(time.monotonic() - START),
+        "errors": errors,
+        "warnings": WARNINGS[:20],
+    }
+
+
+def write_step_summary(h):
+    path = os.getenv("GITHUB_STEP_SUMMARY")
+    if not path:
+        return
+    icon = {"ok": "✅", "figyelmeztetes": "⚠️", "hiba": "❌"}.get(h["status"], "")
+    lines = [
+        f"## RepoRadar {TODAY} {icon} {h['status']}",
+        "",
+        "| Forrás | Repók |", "|---|---|",
+        *[f"| {k} | {v} |" for k, v in h["sources"].items()],
+        "",
+        f"Jelöltek: {h['candidates']}, megjelenített: {h['items']}, AI-összefoglaló: {h['ai']}, "
+        f"GitHub-limit maradék: {h['gh_rate_left']}, időtartam: {h['duration_s']} mp",
+        "",
+        *[f"- ❌ {e}" for e in h["errors"]],
+        *[f"- ⚠️ {w}" for w in h["warnings"]],
+    ]
+    with open(path, "a", encoding="utf-8") as f:
+        f.write("\n".join(lines) + "\n")
+
+
+def check():
+    """`python scanner.py --check`: a mentés UTÁN fut a workflow-ban; hibás egészségnél
+    1-es kóddal kilép, így a futás (és a build-jelvény) piros lesz, de az adat már mentve van."""
+    data = load("repos.json", {})
+    h = data.get("health") or {}
+    if data.get("date") != TODAY:
+        print(f"::error::A repos.json dátuma {data.get('date')}, nem a mai ({TODAY}).")
+        return 1
+    if h.get("status") == "hiba":
+        for e in h.get("errors", []):
+            print(f"::error::{e}")
+        return 1
+    print("Állapot:", h.get("status", "ismeretlen"))
+    return 0
 
 
 if __name__ == "__main__":
+    if "--check" in sys.argv:
+        sys.exit(check())
     main()

@@ -20,5 +20,11 @@
   "hn_min_points": 25,
   "reshow_after_days": 30,
   "keep_unrated_days": 3,
-  "gemini_model": "gemini-flash-latest"
+  "gemini_model": "gemini-flash-latest",
+  "gemini_fallback_models": [
+    "gemini-flash-lite-latest"
+  ],
+  "require_ai": true,
+  "min_ai_ratio": 0.5,
+  "time_budget_min": 20
 }

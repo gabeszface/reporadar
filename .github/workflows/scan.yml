@@ -2,7 +2,7 @@ name: RepoRadar szkennelés
 
 on:
   schedule:
-    - cron: "0 4 * * *"   # minden nap 04:00 UTC (nyáron 06:00, télen 05:00 német idő)
+    - cron: "17 4 * * *"  # minden nap 04:17 UTC (télen 05:17, nyáron 06:17 német idő); nem egész órára, mert akkor a GitHub sokszor késlelteti
   workflow_dispatch:       # kézi indítás az Actions fülről
 
 permissions:
@@ -22,22 +22,44 @@ jobs:
       - uses: actions/setup-python@v6
         with:
           python-version: "3.12"
+          cache: pip
+          cache-dependency-path: requirements.txt
 
       - name: Csomagok
-        run: pip install requests
+        timeout-minutes: 5
+        run: |
+          for i in 1 2 3; do
+            pip install -r requirements.txt && exit 0
+            echo "pip hiba ($i/3), újrapróbálom…"; sleep $((i * 10))
+          done
+          exit 1
 
       - name: Szkennelés
+        id: scan
+        timeout-minutes: 25   # a szkenner 20 perces belső időkerettel dolgozik, utána ment
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: python scanner.py
 
       - name: Eredmény mentése
+        timeout-minutes: 3
         run: |
           git config user.name "reporadar-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add data/repos.json data/history.json
           if git diff --cached --quiet; then echo "Nincs változás"; exit 0; fi
           git commit -m "Szkennelés $(date -u +%F)"
-          git pull --rebase
-          git push
+          # A weboldal közben írhatta a feedback.json-t → rebase és újrapróbálás.
+          for i in 1 2 3 4; do
+            if git pull --rebase && git push; then exit 0; fi
+            git rebase --abort 2>/dev/null || true
+            echo "Push sikertelen ($i/4), újrapróbálom…"; sleep $((i * 15))
+          done
+          echo "::error::Nem sikerült feltölteni az eredményt."
+          exit 1
+
+      - name: Állapot-ellenőrzés
+        # A mentés után fut: ha a futás hiányos volt (pl. nincs AI-összefoglaló),
+        # piros lesz a futás és a build-jelvény, de az adat addigra már fent van.
+        run: python scanner.py --check
