@@ -34,12 +34,17 @@ jobs:
           done
           exit 1
 
+      - name: Tesztek
+        timeout-minutes: 2
+        run: python -m unittest -q test_izles
+
       - name: Szkennelés
         id: scan
         timeout-minutes: 25   # a szkenner 20 perces belső időkerettel dolgozik, utána ment
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          KANBAN_KEY: ${{ secrets.KANBAN_KEY }}   # elhagyható: ötletkártya a „Fejleszteném” repókból
         run: python scanner.py
 
       - name: Eredmény mentése
@@ -47,7 +52,8 @@ jobs:
         run: |
           git config user.name "reporadar-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/repos.json data/history.json
+          git add data/repos.json data/history.json data/archive.json data/weekly.json
+          if [ -f data/cards.json ]; then git add data/cards.json; fi
           if git diff --cached --quiet; then echo "Nincs változás"; exit 0; fi
           git commit -m "Szkennelés $(date -u +%F)"
           # A weboldal közben írhatta a feedback.json-t → rebase és újrapróbálás.

@@ -8,9 +8,6 @@
 <meta name="description" content="RepoRadar – napi válogatás friss és felkapott GitHub-repókból, magyar összefoglalóval.">
 <title>RepoRadar</title>
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📡</text></svg>">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&display=swap" rel="stylesheet">
 <style>
 :root{
   --bg:#E7ECEF; --surface:#F7F9FA; --ink:#1B2B34; --muted:#5B6B74; --line:#CBD5DA;
@@ -45,7 +42,7 @@ body{margin:0;background:var(--bg);color:var(--ink);
   -webkit-tap-highlight-color:transparent}
 body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);
   z-index:10;background:var(--bg)}
-h1,h2,.ring b{font-family:"Bricolage Grotesque",system-ui,sans-serif}
+h1,h2,.ring b{font-family:"Bricolage Grotesque","Segoe UI",system-ui,sans-serif}
 a{color:var(--accent)}
 button{font:inherit;color:inherit;cursor:pointer;touch-action:manipulation}
 :focus-visible{outline:3px solid var(--accent);outline-offset:2px}
@@ -139,6 +136,8 @@ h2{font-size:1.25rem;line-height:1.2;margin:2px 0 4px;font-weight:700;letter-spa
 .sep{color:var(--muted);font-size:.9rem;margin:22px 0 10px}
 #list > .sep{margin:22px 0 10px}
 @media (min-width:1080px){ #list > .sep{margin:8px 0 -4px} }
+.more{width:100%}
+@media (min-width:1080px){ #list > .more{grid-column:1/-1} }
 .empty{text-align:center;color:var(--muted);padding:40px 10px}
 .empty b{display:block;color:var(--ink);font-size:1.1rem;margin-bottom:6px}
 
@@ -201,7 +200,7 @@ input{width:100%;font:inherit;font-size:16px;padding:10px 12px;border-radius:10p
 <script>
 "use strict";
 const LABELS = {use:["👍","Használnám"], dev:["🛠","Fejleszteném"], later:["⏳","Később"], no:["✕","Nem érdekel"]};
-const TABS = [["today","Mai"],["use","Használnám"],["dev","Fejleszteném"],["later","Később"],["no","Nem érdekel"]];
+const TABS = [["today","Mai"],["week","Heti"],["use","Használnám"],["dev","Fejleszteném"],["later","Később"],["no","Nem érdekel"]];
 const $ = id => document.getElementById(id);
 const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const num = n => { const v = Number(n); return Number.isFinite(v) ? v : 0; };
@@ -251,7 +250,7 @@ async function readJson(file){
   return r.json();
 }
 
-let data = {items:[]}, remote = {}, tab = "today", syncing = false, timer = null;
+let data = {items:[]}, week = {items:[]}, moreOpen = false, remote = {}, tab = "today", syncing = false, timer = null;
 const pending = () => store.get("rr_pending", {});
 function merged(){
   const m = {...remote};
@@ -268,7 +267,7 @@ function decide(item, d){
   } else {
     const a = item.ai || {};
     p[k] = {d, t:localDay(), c:a.cim || "", s:a.mit_csinal || item.desc || "",
-            u:item.url || "", n:item.full, l:item.lang || "", k:a.kategoria || ""};
+            u:item.url || "", n:item.full, l:item.lang || "", k:a.kategoria || "", tp:item.topics || []};
   }
   store.set("rr_pending", p);
   render();
@@ -351,6 +350,7 @@ function card(it, d){
     <p class="what">${esc(a.mit_csinal || it.desc || "Nincs leírás.")}</p>
     ${a.mire_jo ? `<p class="fit"><b>Neked:</b> ${esc(a.mire_jo)}</p>` : ""}
     ${a.miert ? `<p class="why">${esc(a.miert)}</p>` : ""}
+    ${it.taste ? `<p class="why"><b>${esc(it.taste)}.</b></p>` : ""}
     ${it.old ? `<p class="why">Korábbi szkennelésből, még nem döntöttél róla.</p>` : ""}
     ${chips(it)}
     ${acts(d)}
@@ -385,6 +385,8 @@ function renderNotice(){
     msgs.push("Ebben a szkennelésben nincs AI-összefoglaló (hiányzik vagy hibázott a Gemini-kulcs), ezért nincs magyar leírás és egyezés.");
   else if (h.status === "hiba" && Array.isArray(h.errors) && h.errors.length)
     msgs.push("A legutóbbi futás hibát jelzett: " + h.errors.join(" "));
+  const waiting = Object.keys(pending()).length;
+  if (waiting && !token()) msgs.push(`${waiting} döntésed csak ebben a böngészőben van meg, ezért a RepoRadar még nem tanul belőle. Add meg egyszer a GitHub-tokent a ⚙︎ alatt.`);
   const n = $("notice");
   n.hidden = !msgs.length;
   n.innerHTML = msgs.map(m => `<p>${esc(m)}</p>`).join("");
@@ -397,7 +399,7 @@ function render(){
   for (const v of Object.values(fb)) if (v && v.d in counts) counts[v.d]++;
 
   $("tabs").innerHTML = TABS.map(([k, lb]) => {
-    const n = k === "today" ? items.length - rated.length : counts[k];
+    const n = k === "today" ? items.length - rated.length : k === "week" ? (week.items || []).length : counts[k];
     const sel = tab === k;
     return `<button role="tab" data-tab="${k}" aria-controls="list" aria-selected="${sel}" tabindex="${sel ? 0 : -1}">${lb} <small>${n}</small></button>`;
   }).join("");
@@ -412,13 +414,24 @@ function render(){
     const open = items.filter(it => !fb[keyOf(it.full)]);
     if (!items.length) html = `<div class="empty"><b>Még nincs adat</b>Indítsd el a szkennelést: a repóban Actions → RepoRadar szkennelés → Run workflow.</div>`;
     else if (!open.length) html = `<div class="empty"><b>Mára mindet eldöntötted</b>A következő szkennelés holnap reggel jön.</div>`;
-    html += open.map(it => card(it, null)).join("");
+    const top = open.filter(it => it.top), rest = open.filter(it => !it.top);
+    html += (top.length ? top : rest).map(it => card(it, null)).join("");
+    if (top.length && rest.length)
+      html += `<button class="btn ghost more" data-more aria-expanded="${moreOpen}">${moreOpen ? "Kevesebb" : `További ${rest.length} találat`}</button>` + (moreOpen ? rest.map(it => card(it, null)).join("") : "");
     if (rated.length){
       html += `<p class="sep">Ma már eldöntötted</p><div class="done-list">` + rated.map(it => {
         const d = fb[keyOf(it.full)].d, lb = LABELS[d] || ["•", d];
         return `<div class="done" data-k="${esc(keyOf(it.full))}"><span class="tag" style="color:var(--${esc(d)})">${lb[0]} <em>${esc(lb[1])}</em></span>
           <span class="nm">${esc((it.ai && it.ai.cim) || it.full)}</span><button data-undo>Visszavonás</button></div>`;
       }).join("") + `</div>`;
+    }
+  } else if (tab === "week"){
+    const list = week.items || [], d = week.decisions || {};
+    if (!list.length) html = `<div class="empty"><b>Még nincs heti összefoglaló</b>Az első teljes hét után itt lesznek a hét legjobbjai.</div>`;
+    else {
+      const sum = Object.entries(LABELS).filter(([k]) => d[k]).map(([k, [, lb]]) => `${lb}: ${d[k]}`).join(", ");
+      html = `<p class="sep">A hét legjobbjai, ${esc(week.from)} és ${esc(week.to)} között${sum ? `. Döntéseid: ${esc(sum)}` : ""}</p>`
+        + list.map(it => card(it, (fb[keyOf(it.full)] || {}).d || null)).join("");
     }
   } else {
     const list = Object.entries(fb).filter(([, v]) => v && v.d === tab)
@@ -449,10 +462,12 @@ $("tabs").addEventListener("keydown", e => {
   e.preventDefault(); selectTab(TABS[j][0], true);
 });
 $("list").addEventListener("click", e => {
+  if (e.target.closest("[data-more]")){ moreOpen = !moreOpen; render(); return; }
   const host = e.target.closest("[data-k]"); if (!host) return;
   const k = host.dataset.k;
   const item = (data.items || []).find(it => keyOf(it.full) === k)
-    || (() => { const v = merged()[k] || {}; return {full:v.n || k, url:v.u, desc:v.s, lang:v.l, ai:{cim:v.c, mit_csinal:v.s, kategoria:v.k}}; })();
+    || (week.items || []).find(it => keyOf(it.full) === k)
+    || (() => { const v = merged()[k] || {}; return {full:v.n || k, url:v.u, desc:v.s, lang:v.l, topics:v.tp, ai:{cim:v.c, mit_csinal:v.s, kategoria:v.k}}; })();
   if (e.target.closest("[data-undo]")){ const cur = merged()[k]; if (cur) decide(item, cur.d); return; }
   const b = e.target.closest("button[data-d]"); if (b) decide(item, b.dataset.d);
 });
@@ -480,7 +495,8 @@ $("saveSet").onclick = () => {
 async function load(){
   setStatus("Betöltés…");
   try {
-    const [d, f] = await Promise.all([readJson("data/repos.json"), readJson("data/feedback.json").catch(() => null)]);
+    const [d, f, w] = await Promise.all([readJson("data/repos.json"), readJson("data/feedback.json").catch(() => null), readJson("data/weekly.json").catch(() => null)]);
+    week = w && Array.isArray(w.items) ? w : {items:[]};
     data = d && Array.isArray(d.items) ? d : {items:[]}; remote = f && typeof f === "object" ? f : {};
     setStatus(token() ? "" : "Tipp: add meg a GitHub-tokent a ⚙︎ alatt, hogy a döntéseid elmentődjenek.");
   } catch (e){ setStatus("Nem sikerült betölteni az adatokat: " + e.message, true); }

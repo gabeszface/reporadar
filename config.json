@@ -1,6 +1,9 @@
 {
   "about": "Többnyire számítógépen fejlesztek, néha telefonról; Android appokat is építek, GitHub Actionsszel. Érdekelnek az AI-ügynökök és AI-eszközök, a kamerás kéz- és arcfelismerés, a hasznos hétköznapi appok és minden, amit ki tudok próbálni vagy be tudok építeni a saját projektjeimbe.",
-  "max_items": 25,
+  "max_items": 15,
+  "top_n": 5,
+  "min_match": 60,
+  "weekly_n": 7,
   "new_repo_days": 7,
   "min_stars_new": 40,
   "topics": [
@@ -19,7 +22,7 @@
   ],
   "hn_min_points": 25,
   "reshow_after_days": 30,
-  "keep_unrated_days": 3,
+  "keep_unrated_days": 2,
   "gemini_model": "gemini-flash-latest",
   "gemini_fallback_models": [
     "gemini-flash-lite-latest"

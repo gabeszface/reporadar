@@ -19,6 +19,8 @@ from pathlib import Path
 
 import requests
 
+import izles
+
 ROOT = Path(__file__).resolve().parent
 DATA = ROOT / "data"
 CFG = json.loads((ROOT / "config.json").read_text("utf-8"))
@@ -526,6 +528,13 @@ def main():
         else:
             it["score"] = round(100 * it["buzz"] / top_buzz, 1)
         history[it["full"].lower()]["shown"] = TODAY
+    # a saját döntéseid is módosítják a sorrendet, nem csak az AI becslése
+    profile = izles.taste_profile(feedback)
+    for it in items:
+        delta, why = izles.taste(it, profile)
+        it["score"] = round(max(0.0, min(100.0, it["score"] + delta)), 1)
+        if why:
+            it["taste"] = why
     items.sort(key=lambda x: x["score"], reverse=True)
 
     # értékeletlen tételek pár napig maradnak, nem vesznek el
@@ -550,16 +559,45 @@ def main():
     ai_count = sum(1 for it in items if "ai" in it)
     health = build_health(counts, len(cands), len(items), ai_count)
 
+    all_items = izles.mark_top(items + carried, CFG.get("top_n", 5), CFG.get("min_match", 60))
+    archive = izles.archive_add(load("archive.json", {}), all_items, TODAY)
+    save("archive.json", archive)
+    save("weekly.json", izles.weekly(archive, feedback, TODAY, CFG.get("weekly_n", 7)))
+    idea_cards(feedback)
+
     save("repos.json", {
         "date": TODAY,
         "generated": dt.datetime.now(dt.timezone.utc).isoformat(timespec="minutes"),
         "model": ", ".join(models_used) if ai_count else "",
         "health": health,
-        "items": items + carried,
+        "items": all_items,
     })
     save("history.json", history)
     print(f"Kész: {len(items)} új + {len(carried)} korábbi, értékeletlen tétel. Állapot: {health['status']}")
     write_step_summary(health)
+
+
+# ---------------------------------------------------------------- ötletkártyák
+def idea_cards(feedback):
+    """A „Fejleszteném” repókból kártya az AURA Kanban Ötletek oszlopába. Kulcs nélkül nem csinál semmit."""
+    key = os.getenv("KANBAN_KEY", "")
+    if not key:
+        return
+    base = (os.getenv("KANBAN_URL") or "https://aura-kanban.netlify.app").rstrip("/")
+
+    def post(card):
+        # Nincs újrapróbálás: egy elveszett válasz után ne jöjjön létre kétszer ugyanaz a kártya.
+        r = fetch("POST", base + "/api/cards", tries=1, headers={"Authorization": f"Bearer {key}"}, json=card)
+        if r is None or not r.ok:
+            warn(f"Ötletkártya nem készült el (HTTP {r.status_code if r is not None else '-'}).")
+            return False
+        return True
+
+    sent = load("cards.json", {})
+    n = izles.send_cards(feedback, sent, TODAY, post)
+    if n:
+        save("cards.json", sent)
+    print(f"Ötletkártyák: {n} új")
 
 
 # ---------------------------------------------------------------- egészség

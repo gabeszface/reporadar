@@ -23,7 +23,11 @@ tanul, így a lista napról napra jobban rád szabott lesz.
 - **AI-összefoglaló magyarul:** cím, „mit csinál”, „mire jó neked”, kategória, „telefonról kipróbálható?”,
   egyezés % indoklással. Kulcs nélkül is működik, csak összefoglaló nélkül.
 - **Tanul a döntéseidből:** *Használnám / Fejleszteném / Később / Nem érdekel* – ezek bekerülnek a következő napi értékelésbe.
-- **Nem ismétel:** egy már látott repót 30 napig nem mutat újra; az értékeletlenek 3 napig „korábbi” kártyaként maradnak.
+- **A nap öt ajánlata:** alapból csak a legjobb ötöt mutatja, a többi egy gombbal nyitható.
+- **Saját ízlés:** két hasonló döntés után a programnyelv, a téma és a kategória is módosítja a sorrendet, és kiírja, miért.
+- **Heti fül:** az előző hét hét legjobb találata.
+- **Ötletkártya (elhagyható):** a „Fejleszteném” repókból kártya készül az AURA Kanban Ötletek oszlopába. Ehhez `KANBAN_KEY` nevű titok kell a repóban.
+- **Nem ismétel:** egy már látott repót 30 napig nem mutat újra; az értékeletlenek 2 napig „korábbi” kártyaként maradnak.
 - **Telefonon és gépen is:** reszponzív oldal (mobilon 2×2 gomb, széles kijelzőn két oszlop), sötét mód, billentyűzettel is kezelhető.
 - **Megbízható napi futás:** újrapróbálás, API-limitek kezelése, időkeret, tartalék AI-modell; hiányos futásnál piros a jelvény,
   az oldal pedig figyelmeztető sávot mutat.
@@ -43,6 +47,7 @@ GitHub Pages: index.html ──► beolvassa a data/repos.json-t
 | Fájl | Szerepe |
 |---|---|
 | `scanner.py` | A napi szkenner (Python 3.12, egyetlen függőség: `requests`). |
+| `izles.py`, `test_izles.py` | Ízlés szerinti pontozás, napi öt, heti lista, ötletkártyák, és a tesztjeik. |
 | `config.json` | Beállítások: érdeklődésed, témák, nyelvek, küszöbök, AI-modell. |
 | `index.html` | A teljes weboldal egy fájlban, keretrendszer nélkül. |
 | `.github/workflows/scan.yml` | A napi futás. |
