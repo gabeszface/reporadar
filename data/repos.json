@@ -1,8 +1,807 @@
 {
- "date": "2026-12-31",
- "generated": "2026-12-31T12:16+00:00",
+ "date": "2027-01-01",
+ "generated": "2027-01-01T12:39+00:00",
  "model": "gemini-flash-latest",
  "items": [
+  {
+   "full": "exoharness/firecracker-macos",
+   "url": "https://github.com/exoharness/firecracker-macos",
+   "desc": "Firecracker as a native macOS process on Apple Silicon, for development",
+   "lang": "Rust",
+   "stars": 115,
+   "forks": 9,
+   "growth": 115.0,
+   "hn_points": 47,
+   "hn_comments": 6,
+   "hn_url": "https://news.ycombinator.com/item?id=51140099",
+   "topics": [],
+   "created": "2026-12-31",
+   "pushed": "2027-01-01",
+   "license": "Apache-2.0",
+   "homepage": "",
+   "src": [
+    "új",
+    "hn"
+   ],
+   "buzz": 11.128,
+   "first_seen": "2027-01-01",
+   "downloads": 47,
+   "score": 100.0
+  },
+  {
+   "full": "kevinnbass/anthropic-political-money-and-network",
+   "url": "https://github.com/kevinnbass/anthropic-political-money-and-network",
+   "desc": "Anthropic's political money and its network in Congress and the states, from public records. Data, code, checks and audit record.",
+   "lang": "Python",
+   "stars": 14,
+   "forks": 3,
+   "growth": 0.0,
+   "hn_points": 328,
+   "hn_comments": 176,
+   "hn_url": "https://news.ycombinator.com/item?id=51137223",
+   "topics": [],
+   "created": "2026-12-01",
+   "pushed": "2027-01-01",
+   "license": "",
+   "homepage": "",
+   "src": [
+    "hn"
+   ],
+   "buzz": 9.567,
+   "first_seen": "2027-01-01",
+   "downloads": 0,
+   "score": 86.0
+  },
+  {
+   "full": "anomalyco/bleed",
+   "url": "https://github.com/anomalyco/bleed",
+   "desc": "A design tool in your browser. Layout, photo editing, live shaders, and code on one canvas, for people and agents. Free, no account.",
+   "lang": "",
+   "stars": 1506,
+   "forks": 85,
+   "growth": 502.0,
+   "hn_points": 0,
+   "hn_comments": 0,
+   "hn_url": "",
+   "topics": [
+    "blood",
+    "design-tool",
+    "graphics-editor",
+    "local-first",
+    "mcp",
+    "photo-editor"
+   ],
+   "created": "2026-12-29",
+   "pushed": "2027-01-01",
+   "license": "MIT",
+   "homepage": "https://bleed.build",
+   "src": [
+    "új"
+   ],
+   "buzz": 7.684,
+   "first_seen": "2027-01-01",
+   "downloads": 1843,
+   "ai": {
+    "cim": "Böngészős grafikai szerkesztő AI-ügynök támogatással",
+    "mit_csinal": "Ez egy böngészőből ingyenesen használható képszerkesztő és tervezőeszköz, amely nem igényel regisztrációt. Különlegessége, hogy közvetlenül képes együttműködni külső AI-ügynökökkel a tervek elkészítésében vagy módosításában. A kész felületeket azonnal átalakíthatod különféle programkódokká és stílusokká.",
+    "mire_jo": "Telefonról és gépről is gyorsan tervezhetsz vele felületeket az alkalmazásaidhoz, vagy összekötheted saját AI-ügynököddel automatizált dizájnkészítéshez.",
+    "kategoria": "web",
+    "telefonrol": "igen",
+    "egyezes": 85,
+    "miert": "Azonnal kipróbálható böngészőből, közvetlenül támogatja az AI-ügynököket, és kiváló app-tervezéshez."
+   },
+   "score": 78.6
+  },
+  {
+   "full": "destacalestari56/wan-motion-review",
+   "url": "https://github.com/destacalestari56/wan-motion-review",
+   "desc": "Best Free AI Image And Realistic Video Generation Tools: https://pornsamurai.com/",
+   "lang": "",
+   "stars": 996,
+   "forks": 1,
+   "growth": 996.0,
+   "hn_points": 0,
+   "hn_comments": 0,
+   "hn_url": "",
+   "topics": [
+    "image-to-video",
+    "text-to-video-generation",
+    "video-generation",
+    "wan-nsfw",
+    "wan2-2"
+   ],
+   "created": "2026-12-31",
+   "pushed": "2026-12-31",
+   "license": "",
+   "homepage": "",
+   "src": [
+    "új"
+   ],
+   "buzz": 8.286,
+   "first_seen": "2027-01-01",
+   "downloads": 0,
+   "score": 74.5
+  },
+  {
+   "full": "hatchet-dev/hatchet",
+   "url": "https://github.com/hatchet-dev/hatchet",
+   "desc": "🪓 An orchestration engine for background tasks, AI agents, and durable workflows",
+   "lang": "Go",
+   "stars": 8910,
+   "forks": 607,
+   "growth": 313.0,
+   "hn_points": 0,
+   "hn_comments": 0,
+   "hn_url": "",
+   "topics": [
+    "concurrency",
+    "dag",
+    "distributed",
+    "distributed-systems",
+    "durable-execution",
+    "event-driven"
+   ],
+   "created": "2023-12-15",
+   "pushed": "2026-12-31",
+   "license": "MIT",
+   "homepage": "https://hatchet.run",
+   "src": [
+    "trending"
+   ],
+   "buzz": 7.568,
+   "first_seen": "2027-01-01",
+   "downloads": 0,
+   "ai": {
+    "cim": "Munkafolyamat- és AI-ügynök vezérlő motor",
+    "mit_csinal": "Megbízható környezetet nyújt háttérfeladatok és bonyolult, több lépésből álló folyamatok ütemezésére. Kifejezetten jól használható olyan AI-ügynökökhöz, ahol fontos az automatikus újrapróbálkozás és a folyamatok állapotának megőrzése. Részletes felügyeleti felületet és naplózást ad a működés követésére.",
+    "mire_jo": "Központi háttérmotorként használhatod a saját AI-ügynökös projektjeid stabil, hibatűrő futtatására és felügyeletére.",
+    "kategoria": "AI",
+    "telefonrol": "részben",
+    "egyezes": 78,
+    "miert": "Kifejezetten AI-ügynökök és háttérfolyamatok koordinálására épült, felhős verzióján keresztül könnyen áttekinthető."
+   },
+   "score": 74.0
+  },
+  {
+   "full": "herdrdev/herdr",
+   "url": "https://github.com/herdrdev/herdr",
+   "desc": "the runtime your coding agents live on",
+   "lang": "Rust",
+   "stars": 57094,
+   "forks": 4586,
+   "growth": 121.4,
+   "hn_points": 0,
+   "hn_comments": 0,
+   "hn_url": "",
+   "topics": [
+    "agent",
+    "agent-orchestration",
+    "ai",
+    "ai-agents",
+    "claude-code",
+    "cli"
+   ],
+   "created": "2026-03-27",
+   "pushed": "2027-01-01",
+   "license": "Apache-2.0",
+   "homepage": "https://herdr.dev",
+   "src": [],
+   "buzz": 6.998,
+   "first_seen": "2027-01-01",
+   "downloads": 1676738,
+   "ai": {
+    "cim": "Terminálkezelő és futtatókörnyezet AI ügynököknek",
+    "mit_csinal": "Egy kifejezetten kódoló AI ügynökök futtatására tervezett terminálmultiplexer, amely a háttérben futva tartja a folyamatokat kapcsolatbontás után is. Egyetlen felületen mutatja a helyi és távoli gépeken dolgozó ügynököket, valamint jelzi, ha valamelyik elakadt vagy beavatkozásra vár. Az ágensek egy API-n keresztül maguk is tudnak benne új ablakokat nyitni vagy egymással kommunikálni.",
+    "mire_jo": "Párhuzamosan dolgozó kódoló AI ügynökök (pl. Claude Code) monitorozására és háttérben történő futtatására használható számítógépen.",
+    "kategoria": "AI",
+    "telefonrol": "nem",
+    "egyezes": 80,
+    "miert": "Kifejezetten az AI-ügynökökkel végzett kódolási munkafolyamatokat támogatja, ami pont beleillik a fejlesztői érdeklődésbe."
+   },
+   "score": 73.2
+  },
+  {
+   "full": "indahcajames65/wan-video-cost-comparison",
+   "url": "https://github.com/indahcajames65/wan-video-cost-comparison",
+   "desc": "Explore AI video tools and reviews at https://aicompanionexplorer.com . Compare Wan 2.2 text-to-video and image-to-video runs by cost per usable second. ",
+   "lang": "HTML",
+   "stars": 863,
+   "forks": 3,
+   "growth": 863.0,
+   "hn_points": 0,
+   "hn_comments": 0,
+   "hn_url": "",
+   "topics": [
+    "ai-futanari-generator",
+    "image-to-video",
+    "text-to-video-generation",
+    "video-generation",
+    "wan-nsfw",
+    "wan2-2"
+   ],
+   "created": "2026-12-31",
+   "pushed": "2026-12-31",
+   "license": "",
+   "homepage": "https://aicompanionexplorer.com",
+   "src": [
+    "új"
+   ],
+   "buzz": 8.114,
+   "first_seen": "2027-01-01",
+   "downloads": 0,
+   "score": 72.9
+  },
+  {
+   "full": "DavidHDev/react-bits",
+   "url": "https://github.com/DavidHDev/react-bits",
+   "desc": "The largest open-source library of animated, interactive, and customizable React & Next.js components for building standout web products and experiences. Built for humans and AI agents.",
+   "lang": "JavaScript",
+   "stars": 56135,
+   "forks": 2932,
+   "growth": 374.0,
+   "hn_points": 0,
+   "hn_comments": 0,
+   "hn_url": "",
+   "topics": [
+    "3d",
+    "animations",
+    "component-library",
+    "components",
+    "components-library",
+    "components-react"
+   ],
+   "created": "2024-08-06",
+   "pushed": "2027-01-01",
+   "license": "",
+   "homepage": "https://reactbits.dev",
+   "src": [
+    "trending"
+   ],
+   "buzz": 8.114,
+   "first_seen": "2027-01-01",
+   "downloads": 0,
+   "score": 72.9
+  },
+  {
+   "full": "t8y2/motty",
+   "url": "https://github.com/t8y2/motty",
+   "desc": "SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview. Also runs in a browser via Docker.",
+   "lang": "Go",
+   "stars": 6590,
+   "forks": 603,
+   "growth": 271.0,
+   "hn_points": 0,
+   "hn_comments": 0,
+   "hn_url": "",
+   "topics": [
+    "ai-assistant",
+    "docker",
+    "golang",
+    "homelab",
+    "nas",
+    "native"
+   ],
+   "created": "2026-10-22",
+   "pushed": "2027-01-01",
+   "license": "Apache-2.0",
+   "homepage": "https://motty.page",
+   "src": [
+    "trending"
+   ],
+   "buzz": 7.364,
+   "first_seen": "2027-01-01",
+   "downloads": 13818,
+   "ai": {
+    "cim": "Sokoldalú SSH kliens beépített AI-val",
+    "mit_csinal": "Egy asztali és böngészős terminálkliens, ami egyetlen felületen kezeli az SSH, SFTP és távoli asztal kapcsolatokat. Képes háttértárolókról vagy Dockerből is futni, és beépített AI asszisztenst tartalmaz, ami közvetlenül látja a terminál tartalmát. Segítségével átláthatóan felügyelhetők a szerverek és a hálózati alagutak.",
+    "mire_jo": "Kiváló eszköz lehet távoli gépek, szerverek vagy fejlesztői környezetek kezelésére, akár közvetlenül böngészőből vagy telefonos terminálon keresztül.",
+    "kategoria": "eszköz",
+    "telefonrol": "igen",
+    "egyezes": 75,
+    "miert": "A böngészős és Docker-alapú futtathatóság miatt telefonról és gépről is praktikus fejlesztői segédeszköz a szerverek kezeléséhez."
+   },
+   "score": 71.5
+  },
+  {
+   "full": "google/osv-scanner",
+   "url": "https://github.com/google/osv-scanner",
+   "desc": "Vulnerability scanner written in Go which uses the data provided by https://osv.dev",
+   "lang": "Go",
+   "stars": 12400,
+   "forks": 968,
+   "growth": 358.0,
+   "hn_points": 0,
+   "hn_comments": 0,
+   "hn_url": "",
+   "topics": [
+    "osv",
+    "osv-scanner",
+    "osv-schema",
+    "scanner",
+    "security-audit",
+    "security-tools"
+   ],
+   "created": "2022-11-14",
+   "pushed": "2026-12-31",
+   "license": "Apache-2.0",
+   "homepage": "https://google.github.io/osv-scanner/",
+   "src": [
+    "trending"
+   ],
+   "buzz": 7.768,
+   "first_seen": "2027-01-01",
+   "downloads": 18821799,
+   "ai": {
+    "cim": "Nyílt forráskódú sebezhetőség-kereső eszköz",
+    "mit_csinal": "Ez az eszköz átvizsgálja a projektjeidben használt külső csomagokat, és megkeresi a bennük rejlő ismert biztonsági hibákat. A Google nyílt adatbázisára támaszkodik, és rengeteg programozási nyelvet, köztük a Javát is támogatja. Segít automatikus frissítési javaslatokat adni a veszélyes függőségek javítására.",
+    "mire_jo": "Könnyen beépítheted a GitHub Actions munkafolyamataidba, hogy automatikusan ellenőrizze az Androidos projektjeid biztonságát minden build során.",
+    "kategoria": "biztonság",
+    "telefonrol": "igen",
+    "egyezes": 70,
+    "miert": "Hasznos kiegészítője lehet a GitHub Actions alapú fejlesztési folyamataidnak a függőségek ellenőrzésére."
+   },
+   "score": 69.9
+  },
+  {
+   "full": "toyxyz/Anime-Character-AI-Guide",
+   "url": "https://github.com/toyxyz/Anime-Character-AI-Guide",
+   "desc": "A 3D anime character modelling guide and Face Lab fitting toolkit for AI agents.",
+   "lang": "HTML",
+   "stars": 689,
+   "forks": 58,
+   "growth": 344.5,
+   "hn_points": 0,
+   "hn_comments": 0,
+   "hn_url": "",
+   "topics": [],
+   "created": "2026-12-30",
+   "pushed": "2026-12-31",
+   "license": "MIT",
+   "homepage": "",
+   "src": [
+    "új"
+   ],
+   "buzz": 7.152,
+   "first_seen": "2027-01-01",
+   "downloads": 305,
+   "ai": {
+    "cim": "3D anime karaktermodellezés AI ügynökökkel",
+    "mit_csinal": "Ez a projekt egy részletes útmutató és böngészős eszköztár 3D anime karakterek létrehozásához mesterséges intelligencia segítségével. AI ügynökök vezérlésével illeszti a 2D-s referencia rajzokat a 3D-s arc- és testmodellekre. Tartalmaz egy közvetlenül böngészőben nyitható Face Lab nézegetőt is.",
+    "mire_jo": "AI ügynökös projektekben inspirációként vagy 3D arckövetési/modellezési assetek előállítására használható.",
+    "kategoria": "AI",
+    "telefonrol": "részben",
+    "egyezes": 60,
+    "miert": "AI ügynökökkel és arcanalízissel dolgozik, de inkább 3D grafikai fókuszú, ami kevésbé illik az appfejlesztéshez."
+   },
+   "score": 61.7
+  },
+  {
+   "full": "tidain/YunX-Desktop",
+   "url": "https://github.com/tidain/YunX-Desktop",
+   "desc": "YunX（云析）的官方 windows 桌面端",
+   "lang": "Kotlin",
+   "stars": 10923,
+   "forks": 797,
+   "growth": 136.1,
+   "hn_points": 0,
+   "hn_comments": 0,
+   "hn_url": "",
+   "topics": [],
+   "created": "2026-09-05",
+   "pushed": "2026-12-26",
+   "license": "AGPL-3.0",
+   "homepage": "",
+   "src": [
+    "trending"
+   ],
+   "buzz": 6.78,
+   "first_seen": "2027-01-01",
+   "downloads": 871072,
+   "score": 60.9
+  },
+  {
+   "full": "NVIDIA/SkillEvaluator",
+   "url": "https://github.com/NVIDIA/SkillEvaluator",
+   "desc": "Multi-tier framework for evaluating AI agent skills and plugins with quality gates, security scanning, harness compatibility checks, semantic overlap detection, synthetic evaluation dataset generation, and live agent evaluation that measures how skills affect agent behavior. Ships reusable CI templates that bring every check to any repository.",
+   "lang": "Python",
+   "stars": 5424,
+   "forks": 487,
+   "growth": 153.0,
+   "hn_points": 0,
+   "hn_comments": 0,
+   "hn_url": "",
+   "topics": [
+    "agent-evaluation",
+    "agent-plugins",
+    "agent-security",
+    "agent-skills",
+    "agentic-ai",
+    "ai-agents"
+   ],
+   "created": "2026-06-24",
+   "pushed": "2027-01-01",
+   "license": "Apache-2.0",
+   "homepage": "https://docs.nvidia.com/skills/skillevaluator/",
+   "src": [
+    "trending"
+   ],
+   "buzz": 6.757,
+   "first_seen": "2027-01-01",
+   "downloads": 4501,
+   "score": 60.7
+  },
+  {
+   "full": "thumanggors/cancut",
+   "url": "https://github.com/thumanggors/cancut",
+   "desc": "Editor video open source untuk Windows dan Android, tanpa watermark | Free video editor in Rust",
+   "lang": "Rust",
+   "stars": 767,
+   "forks": 116,
+   "growth": 191.8,
+   "hn_points": 0,
+   "hn_comments": 0,
+   "hn_url": "",
+   "topics": [
+    "android",
+    "bahasa-indonesia",
+    "egui",
+    "ffmpeg",
+    "indonesia",
+    "open-source"
+   ],
+   "created": "2026-12-28",
+   "pushed": "2026-12-31",
+   "license": "GPL-3.0",
+   "homepage": "",
+   "src": [
+    "új"
+   ],
+   "buzz": 6.59,
+   "first_seen": "2027-01-01",
+   "downloads": 97792,
+   "score": 59.2
+  },
+  {
+   "full": "shibten/SOLBE",
+   "url": "https://github.com/shibten/SOLBE",
+   "desc": "Film simulation and single-photo lens bokeh for iPhone",
+   "lang": "Swift",
+   "stars": 594,
+   "forks": 58,
+   "growth": 297.0,
+   "hn_points": 0,
+   "hn_comments": 0,
+   "hn_url": "",
+   "topics": [],
+   "created": "2026-12-30",
+   "pushed": "2027-01-01",
+   "license": "GPL-3.0",
+   "homepage": "",
+   "src": [
+    "új"
+   ],
+   "buzz": 6.975,
+   "first_seen": "2027-01-01",
+   "downloads": 1522,
+   "ai": {
+    "cim": "Film- és mélységélesség-szimuláció fotókhoz",
+    "mit_csinal": "Egy fotós alkalmazás, amely nagy rekesznyílású objektívek mélységélességét (bokeh) és analóg filmek szemcsézettségét szimulálja okostelefonos képeken. Mesterséges intelligenciát használ a mélységtérkép megbecslésére és a háttér kitöltésére. Fizikai optikai modellezést és színspektrum-számításokat alkalmaz a látványos eredményhez.",
+    "mire_jo": "Ötleteket és algoritmusokat adhat mobil kamerás és képmélység-becslő funkciók megértéséhez vagy beépítéséhez.",
+    "kategoria": "kép",
+    "telefonrol": "nem",
+    "egyezes": 55,
+    "miert": "Bár kamerás képfeldolgozással és mélységbecsléssel foglalkozik, kifejezetten iOS/Swift platformra készült Android helyett."
+   },
+   "score": 58.1
+  },
+  {
+   "full": "flutter/flutter",
+   "url": "https://github.com/flutter/flutter",
+   "desc": "Flutter makes it easy and fast to build beautiful apps for mobile and beyond",
+   "lang": "Dart",
+   "stars": 181993,
+   "forks": 31547,
+   "growth": 52.0,
+   "hn_points": 0,
+   "hn_comments": 0,
+   "hn_url": "",
+   "topics": [
+    "android",
+    "app-framework",
+    "cross-platform",
+    "dart",
+    "dart-platform",
+    "desktop"
+   ],
+   "created": "2015-03-06",
+   "pushed": "2026-12-31",
+   "license": "BSD-3-Clause",
+   "homepage": "https://flutter.dev",
+   "src": [],
+   "buzz": 6.393,
+   "first_seen": "2027-01-01",
+   "downloads": 0,
+   "score": 57.4
+  },
+  {
+   "full": "elsyegvirre/Clipboard-crypto-guard",
+   "url": "https://github.com/elsyegvirre/Clipboard-crypto-guard",
+   "desc": "Real-time Windows clipboard security monitor that detects and blocks crypto-clipper malware and unauthorized clipboard hijacking.",
+   "lang": "",
+   "stars": 569,
+   "forks": 97,
+   "growth": 142.2,
+   "hn_points": 0,
+   "hn_comments": 0,
+   "hn_url": "",
+   "topics": [
+    "anti-malware",
+    "blue-team",
+    "clipboard-hijacker",
+    "crypto-security",
+    "infostealer-protection",
+    "windows-security"
+   ],
+   "created": "2026-12-28",
+   "pushed": "2026-12-28",
+   "license": "MIT",
+   "homepage": "",
+   "src": [
+    "új"
+   ],
+   "buzz": 6.234,
+   "first_seen": "2027-01-01",
+   "downloads": 23,
+   "score": 56.0
+  },
+  {
+   "full": "xiaojieonly/Ehviewer_CN_SXJ",
+   "url": "https://github.com/xiaojieonly/Ehviewer_CN_SXJ",
+   "desc": "ehviewer，用爱发电，快乐前行",
+   "lang": "C",
+   "stars": 31213,
+   "forks": 835,
+   "growth": 62.0,
+   "hn_points": 0,
+   "hn_comments": 0,
+   "hn_url": "",
+   "topics": [
+    "android",
+    "apk",
+    "c",
+    "cartoon",
+    "chinese",
+    "comics"
+   ],
+   "created": "2020-11-09",
+   "pushed": "2026-12-31",
+   "license": "",
+   "homepage": "",
+   "src": [],
+   "buzz": 6.213,
+   "first_seen": "2027-01-01",
+   "downloads": 2676746,
+   "score": 55.8
+  },
+  {
+   "full": "GopeedLab/gopeed",
+   "url": "https://github.com/GopeedLab/gopeed",
+   "desc": "  A fast, modern download manager for HTTP, BitTorrent, Magnet, HlS(m3u8), FTP and ed2k. Cross-platform, built with Golang and Flutter.",
+   "lang": "Go",
+   "stars": 30778,
+   "forks": 2023,
+   "growth": 54.0,
+   "hn_points": 0,
+   "hn_comments": 0,
+   "hn_url": "",
+   "topics": [
+    "android",
+    "bittorrent",
+    "cross-platform",
+    "download-manger",
+    "downloader",
+    "downloadmanager"
+   ],
+   "created": "2019-04-21",
+   "pushed": "2027-01-01",
+   "license": "GPL-3.0",
+   "homepage": "https://gopeed.com",
+   "src": [],
+   "buzz": 6.074,
+   "first_seen": "2027-01-01",
+   "downloads": 1666525,
+   "score": 54.6
+  },
+  {
+   "full": "pgmesa/raxis",
+   "url": "https://github.com/pgmesa/raxis",
+   "desc": "A readable re-implementation of PyTorch's core (ATen tensors + autograd) in C++20 with Python bindings, aiming at PyTorch-level performance.",
+   "lang": "C++",
+   "stars": 69,
+   "forks": 5,
+   "growth": 0.0,
+   "hn_points": 51,
+   "hn_comments": 2,
+   "hn_url": "https://news.ycombinator.com/item?id=51119028",
+   "topics": [
+    "aten",
+    "autograd",
+    "cpp20",
+    "deep-learning",
+    "educational",
+    "pybind11"
+   ],
+   "created": "2025-12-18",
+   "pushed": "2026-12-04",
+   "license": "MIT",
+   "homepage": "",
+   "src": [
+    "hn"
+   ],
+   "buzz": 6.031,
+   "first_seen": "2027-01-01",
+   "downloads": 133,
+   "score": 54.2
+  },
+  {
+   "full": "Zefan-Cai/LastKV",
+   "url": "https://github.com/Zefan-Cai/LastKV",
+   "desc": "",
+   "lang": "Python",
+   "stars": 844,
+   "forks": 110,
+   "growth": 422.0,
+   "hn_points": 0,
+   "hn_comments": 0,
+   "hn_url": "",
+   "topics": [],
+   "created": "2026-12-30",
+   "pushed": "2027-01-01",
+   "license": "MIT",
+   "homepage": "",
+   "src": [
+    "új"
+   ],
+   "buzz": 7.395,
+   "first_seen": "2027-01-01",
+   "downloads": 0,
+   "ai": {
+    "cim": "Memóriatakarékos gyorsítótár nagy nyelvi modellekhez",
+    "mit_csinal": "Egy mélytanulási optimalizációs könyvtár, amely drasztikusan lecsökkenti a nagy nyelvi modellek memóriahasználatát a kontextus tömörítésével. Segítségével kisebb hardverigény mellett futtathatók összetett szöveg- és videógeneráló modellek. Nagyon alacsony szintű GPU-kódokkal dolgozik a sebesség növelése érdekében.",
+    "mire_jo": "Saját szerveren futó nagy méretű nyelvi modellek hardverigényének lefaragására építheted be a modellkiszolgáló rétegbe.",
+    "kategoria": "AI",
+    "telefonrol": "nem",
+    "egyezes": 45,
+    "miert": "Bár AI témájú, túlságosan elméleti és csúcskategóriás GPU-t igénylő infrastruktúra, ami nehezen hasznosítható mindennapi projektekben."
+   },
+   "score": 53.6
+  },
+  {
+   "full": "mem0ai/mem0",
+   "url": "https://github.com/mem0ai/mem0",
+   "desc": "The Memory Layer for AI Agents - Drop-in memory infrastructure for AI agents and apps. Context that persists. Built for production.",
+   "lang": "Python",
+   "stars": 71254,
+   "forks": 8551,
+   "growth": 38.0,
+   "hn_points": 0,
+   "hn_comments": 0,
+   "hn_url": "",
+   "topics": [
+    "agentic-memory",
+    "agentic-memory-system",
+    "agents",
+    "ai",
+    "ai-agents",
+    "chatgpt"
+   ],
+   "created": "2023-06-20",
+   "pushed": "2027-01-01",
+   "license": "Apache-2.0",
+   "homepage": "https://mem0.ai",
+   "src": [],
+   "buzz": 5.898,
+   "first_seen": "2027-01-01",
+   "downloads": 0,
+   "score": 53.0
+  },
+  {
+   "full": "jotage0410/genealogia-brasil",
+   "url": "https://github.com/jotage0410/genealogia-brasil",
+   "desc": "Métodos, listas de arquivos e ajuda para pesquisar a história da sua família no Brasil. Mande o link no Claude e converse. Cresce com quem usa e contribui.",
+   "lang": "Python",
+   "stars": 600,
+   "forks": 223,
+   "growth": 100.0,
+   "hn_points": 0,
+   "hn_comments": 0,
+   "hn_url": "",
+   "topics": [
+    "arquivos-publicos",
+    "brasil",
+    "brazil",
+    "claude",
+    "claude-code",
+    "family-history"
+   ],
+   "created": "2026-12-26",
+   "pushed": "2027-01-01",
+   "license": "MIT",
+   "homepage": "",
+   "src": [
+    "új"
+   ],
+   "buzz": 5.895,
+   "first_seen": "2027-01-01",
+   "downloads": 0,
+   "score": 53.0
+  },
+  {
+   "full": "luisMDev/game-mechanics-skill",
+   "url": "https://github.com/luisMDev/game-mechanics-skill",
+   "desc": "Claude Code skill with 20 game design mechanics that make games fun, transcribed from a post by @gognaa",
+   "lang": "",
+   "stars": 652,
+   "forks": 50,
+   "growth": 326.0,
+   "hn_points": 0,
+   "hn_comments": 0,
+   "hn_url": "",
+   "topics": [],
+   "created": "2026-12-30",
+   "pushed": "2026-12-31",
+   "license": "",
+   "homepage": "",
+   "src": [
+    "új"
+   ],
+   "buzz": 7.086,
+   "first_seen": "2027-01-01",
+   "downloads": 0,
+   "ai": {
+    "cim": "Játéktervezési ötlettár Claude Code-hoz",
+    "mit_csinal": "Egy bővítmény Claude Code AI-hoz, amely 20 bevált játékmechanikát tartalmaz a játékok szórakoztatóbbá tételéhez. Ha a fejlesztő megkérdezi, hogyan javíthatna a játékán, az AI kiválasztja a megfelelő mechanikát és konkrét megvalósítási javaslatot ad. Segít elkerülni a tipikus játéktervezési hibákat.",
+    "mire_jo": "Játékfejlesztési ötleteléshez és játékmechanikák beépítéséhez ad közvetlen segítséget AI kódolási asszisztensben.",
+    "kategoria": "játék",
+    "telefonrol": "nem",
+    "egyezes": 45,
+    "miert": "Bár AI-alapú skill, kifejezetten asztali Claude Code parancssorhoz kötött és játéktervezésre korlátozódik."
+   },
+   "score": 52.5
+  },
+  {
+   "full": "RoanBrand/espix",
+   "url": "https://github.com/RoanBrand/espix",
+   "desc": "A Unix(-like) kernel/runtime environment for ESP32, built on ESP-IDF.",
+   "lang": "C",
+   "stars": 240,
+   "forks": 21,
+   "growth": 0.0,
+   "hn_points": 93,
+   "hn_comments": 18,
+   "hn_url": "https://news.ycombinator.com/item?id=51128948",
+   "topics": [],
+   "created": "2026-08-20",
+   "pushed": "2026-12-30",
+   "license": "MIT",
+   "homepage": "",
+   "src": [
+    "hn"
+   ],
+   "buzz": 7.727,
+   "first_seen": "2027-01-01",
+   "downloads": 3697,
+   "ai": {
+    "cim": "Unix-szerű operációs rendszer ESP32 mikrovezérlőkre",
+    "mit_csinal": "Egy apró, Unix-szerű operációs rendszert valósít meg ESP32 mikrokontrollereken. Asztali grafikus felületet, parancssort és folyamatkezelést biztosít egy bélyegméretű lapkán. Képes egyszerűbb C, Python vagy Go nyelven írt programok futtatására.",
+    "mire_jo": "Olcsó mikrokontrolleres barkácsprojektekhez vagy apró hálózati miniszolgáltatások futtatására használhatod, ha rendelkezel ESP32 hardverrel.",
+    "kategoria": "eszköz",
+    "telefonrol": "nem",
+    "egyezes": 25,
+    "miert": "Külön hardvert igényel, és távol áll az AI, a kamerás felismerés vagy az Android témaköreitől."
+   },
+   "score": 42.8
+  },
   {
    "full": "xraymemory/shrooms.md",
    "url": "https://github.com/xraymemory/shrooms.md",
@@ -32,7 +831,8 @@
    "buzz": 17.869,
    "first_seen": "2026-12-31",
    "downloads": 0,
-   "score": 100.0
+   "score": 100.0,
+   "old": true
   },
   {
    "full": "DavidBellamy/claude-sift-beacon-evidence",
@@ -57,7 +857,8 @@
    "buzz": 15.467,
    "first_seen": "2026-12-31",
    "downloads": 0,
-   "score": 86.6
+   "score": 86.6,
+   "old": true
   },
   {
    "full": "OpenBMB/MiniCPM-o",
@@ -95,7 +896,8 @@
     "egyezes": 92,
     "miert": "Pontosan lefedi az AI-ügynökök, a kamerás látás és az interaktív eszközök iránti érdeklődésedet."
    },
-   "score": 71.7
+   "score": 71.7,
+   "old": true
   },
   {
    "full": "mvanhorn/last30days-skill",
@@ -135,7 +937,8 @@
     "egyezes": 88,
     "miert": "Pontosan illeszkedik az AI-ügynökök iránti érdeklődésedhez, és böngészős/felhős környezetből is használható."
    },
-   "score": 71.3
+   "score": 71.3,
+   "old": true
   },
   {
    "full": "huggingface/speech-to-speech",
@@ -175,7 +978,8 @@
     "egyezes": 88,
     "miert": "Kiváló alap saját hangalapú AI-ügynökök építéséhez, és a nyílt protokoll révén könnyen köthető mobilappokhoz."
    },
-   "score": 69.1
+   "score": 69.1,
+   "old": true
   },
   {
    "full": "pengchujin/aerial-tv",
@@ -208,7 +1012,8 @@
     "egyezes": 88,
     "miert": "Kifejezetten jól passzol az érdeklődésedhez, mert tiszta Kotlin Android projekt, amit GitHub Actions segítségével is lefordíthatsz és mindennapi használatra bevethetsz."
    },
-   "score": 68.2
+   "score": 68.2,
+   "old": true
   },
   {
    "full": "garrytan/gstack",
@@ -245,7 +1050,8 @@
     "egyezes": 82,
     "miert": "Közvetlenül használható segédeszköz a mindennapi fejlesztési munkafolyamatok és az AI-kódolóügynökök hatékonyabbá tételéhez."
    },
-   "score": 65.2
+   "score": 65.2,
+   "old": true
   },
   {
    "full": "SenmuuuuW/dsh-Grind",
@@ -285,7 +1091,8 @@
     "egyezes": 80,
     "miert": "Kifejezetten izgalmas és fejlett AI-ügynök koncepció, bár jelenleg főként kínai nyelvű ökoszisztémára és a DeepSeek Harnessre épül."
    },
-   "score": 63.3
+   "score": 63.3,
+   "old": true
   },
   {
    "full": "cloudflare/kitesurf",
@@ -321,7 +1128,8 @@
     "egyezes": 76,
     "miert": "Nagyon ígéretes infrastruktúra az AI-ügynökök világában, ám a helyi kipróbálása és felhős futtatása összetett előfeltételeket támaszt."
    },
-   "score": 60.8
+   "score": 60.8,
+   "old": true
   },
   {
    "full": "AmaLS367/AmaFloat",
@@ -362,7 +1170,8 @@
     "egyezes": 68,
     "miert": "Érdekel az AI, de ez kifejezetten erős PC-s hardvert és dedikált GPU-t igényel."
    },
-   "score": 59.6
+   "score": 59.6,
+   "old": true
   },
   {
    "full": "sunmodza/picgrep",
@@ -394,7 +1203,8 @@
    "buzz": 10.393,
    "first_seen": "2026-12-31",
    "downloads": 190,
-   "score": 58.2
+   "score": 58.2,
+   "old": true
   },
   {
    "full": "DeadInternetStudios/wet-pixels",
@@ -425,7 +1235,8 @@
    "buzz": 9.699,
    "first_seen": "2026-12-31",
    "downloads": 205,
-   "score": 54.3
+   "score": 54.3,
+   "old": true
   },
   {
    "full": "soxoj/maigret",
@@ -465,7 +1276,8 @@
     "egyezes": 60,
     "miert": "Érdekes adatgyűjtő rendszer opcionális AI profilozással és Telegram bottal, de távolabb áll a kamera- és mobilfejlesztési fókuszodtól."
    },
-   "score": 51.8
+   "score": 51.8,
+   "old": true
   },
   {
    "full": "s-kris/transfuse",
@@ -503,7 +1315,8 @@
     "egyezes": 55,
     "miert": "Hasznos fejlesztői segédeszköz a mindennapokban, de nem kapcsolódik az AI-hoz vagy az Androidhoz, és mobilon nem futtatható."
    },
-   "score": 48.8
+   "score": 48.8,
+   "old": true
   },
   {
    "full": "Spynovastaple/Lossless-Scaling-Desktop",
@@ -532,7 +1345,8 @@
    "buzz": 8.462,
    "first_seen": "2026-12-31",
    "downloads": 0,
-   "score": 47.4
+   "score": 47.4,
+   "old": true
   },
   {
    "full": "AffPapa/Kaban",
@@ -572,7 +1386,8 @@
     "egyezes": 35,
     "miert": "Kizárólag macOS alatt fut, így PC-n, Androidon és telefonon egyáltalán nem használható."
    },
-   "score": 39.5
+   "score": 39.5,
+   "old": true
   },
   {
    "full": "stlin256/paper-broadside",
@@ -605,7 +1420,8 @@
     "egyezes": 35,
     "miert": "Bár AI-promptokat használ, inkább tudományos tényellenőrzésre való, mintsem közvetlenül beépíthető szoftverfejlesztési eszköz."
    },
-   "score": 37.7
+   "score": 37.7,
+   "old": true
   },
   {
    "full": "kevinzhow/mili-tts",
@@ -629,7 +1445,8 @@
    "buzz": 6.684,
    "first_seen": "2026-12-31",
    "downloads": 644,
-   "score": 37.4
+   "score": 37.4,
+   "old": true
   },
   {
    "full": "nexu-io/openmotion",
@@ -660,7 +1477,8 @@
    "buzz": 6.662,
    "first_seen": "2026-12-31",
    "downloads": 0,
-   "score": 37.3
+   "score": 37.3,
+   "old": true
   },
   {
    "full": "fahadalijaved/OneOS",
@@ -691,7 +1509,8 @@
    "buzz": 6.641,
    "first_seen": "2026-12-31",
    "downloads": 278832,
-   "score": 37.2
+   "score": 37.2,
+   "old": true
   },
   {
    "full": "google-gemini/gemini-cli",
@@ -720,7 +1539,8 @@
    "buzz": 6.481,
    "first_seen": "2026-12-31",
    "downloads": 6332,
-   "score": 36.3
+   "score": 36.3,
+   "old": true
   },
   {
    "full": "Dafenxz0/blooddesk",
@@ -751,7 +1571,8 @@
    "buzz": 6.218,
    "first_seen": "2026-12-31",
    "downloads": 2715,
-   "score": 34.8
+   "score": 34.8,
+   "old": true
   },
   {
    "full": "xorvoid/sectorc",
@@ -784,7 +1605,8 @@
     "egyezes": 20,
     "miert": "Bár technikai bravúr, távol áll az Android-fejlesztéstől, a hasznos appoktól és az AI témaköröktől."
    },
-   "score": 29.9
+   "score": 29.9,
+   "old": true
   },
   {
    "full": "mino-minomushi/NatuPy",
@@ -817,7 +1639,8 @@
     "egyezes": 15,
     "miert": "Túlságosan szűk réteget célzó 3D fizikai eszköz, ami nem kapcsolódik az AI-ügynökökhöz, a képelemzéshez vagy a mobilfejlesztéshez."
    },
-   "score": 25.6
+   "score": 25.6,
+   "old": true
   },
   {
    "full": "34306/jinsb",
@@ -850,7 +1673,8 @@
     "egyezes": 10,
     "miert": "Kizárólag iOS eszközökre készült, miközben te Android alkalmazásokat fejlesztesz."
    },
-   "score": 23.5
+   "score": 23.5,
+   "old": true
   },
   {
    "full": "simeronAI/marlin",
@@ -2554,749 +3378,6 @@
     "miert": "Kizárólag modern Mac gépeken futó, régi Intel szoftvereket mentő eszköz, így nem illeszkedik a fejlesztői profilodhoz."
    },
    "score": 36.3,
-   "old": true
-  },
-  {
-   "full": "LiteLoaderCC/LiteloaderCC",
-   "url": "https://github.com/LiteLoaderCC/LiteloaderCC",
-   "desc": "轻量简洁的Claude Code桌面端插件框架，内置反检测插件。Fuck Claude! (╬▔皿▔)╯",
-   "lang": "JavaScript",
-   "stars": 2065,
-   "forks": 237,
-   "growth": 1525.0,
-   "hn_points": 39,
-   "hn_comments": 8,
-   "hn_url": "https://news.ycombinator.com/item?id=51081082",
-   "topics": [],
-   "created": "2026-12-23",
-   "pushed": "2026-12-28",
-   "license": "",
-   "homepage": "https://liteloadercc.github.io/LiteloaderCC/",
-   "src": [
-    "új",
-    "hn"
-   ],
-   "buzz": 14.163,
-   "first_seen": "2026-12-28",
-   "downloads": 2224,
-   "score": 100.0,
-   "old": true
-  },
-  {
-   "full": "openai/math",
-   "url": "https://github.com/openai/math",
-   "desc": "",
-   "lang": "Lean",
-   "stars": 22280,
-   "forks": 2352,
-   "growth": 120.7,
-   "hn_points": 107,
-   "hn_comments": 28,
-   "hn_url": "https://news.ycombinator.com/item?id=51072320",
-   "topics": [],
-   "created": "2026-10-06",
-   "pushed": "2026-12-27",
-   "license": "Apache-2.0",
-   "homepage": "",
-   "src": [
-    "hn"
-   ],
-   "buzz": 13.77,
-   "first_seen": "2026-12-28",
-   "downloads": 0,
-   "score": 97.2,
-   "old": true
-  },
-  {
-   "full": "thisnick/agent-wechat",
-   "url": "https://github.com/thisnick/agent-wechat",
-   "desc": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端",
-   "lang": "Rust",
-   "stars": 2910,
-   "forks": 1359,
-   "growth": 1183.0,
-   "hn_points": 0,
-   "hn_comments": 0,
-   "hn_url": "",
-   "topics": [],
-   "created": "2026-02-01",
-   "pushed": "2026-12-28",
-   "license": "MIT",
-   "homepage": "https://thisnick.github.io/agent-wechat/",
-   "src": [
-    "trending"
-   ],
-   "buzz": 8.672,
-   "first_seen": "2026-12-28",
-   "downloads": 13733,
-   "score": 61.2,
-   "old": true
-  },
-  {
-   "full": "MuhammadSadiyev/zllm",
-   "url": "https://github.com/MuhammadSadiyev/zllm",
-   "desc": "Fast local LLM inference & SSD document memory in C",
-   "lang": "C",
-   "stars": 42,
-   "forks": 6,
-   "growth": 21.0,
-   "hn_points": 31,
-   "hn_comments": 3,
-   "hn_url": "https://news.ycombinator.com/item?id=51066020",
-   "topics": [
-    "avx-512",
-    "cpu",
-    "gpu",
-    "inference",
-    "kv-cache",
-    "llm"
-   ],
-   "created": "2026-12-26",
-   "pushed": "2026-12-28",
-   "license": "",
-   "homepage": "",
-   "src": [
-    "új",
-    "hn"
-   ],
-   "buzz": 8.557,
-   "first_seen": "2026-12-28",
-   "downloads": 0,
-   "score": 60.4,
-   "old": true
-  },
-  {
-   "full": "lusor-ai/lusor",
-   "url": "https://github.com/lusor-ai/lusor",
-   "desc": "Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.",
-   "lang": "TypeScript",
-   "stars": 2238,
-   "forks": 369,
-   "growth": 967.0,
-   "hn_points": 0,
-   "hn_comments": 0,
-   "hn_url": "",
-   "topics": [
-    "android",
-    "android-automation",
-    "blood",
-    "herdr-layout",
-    "herdr-mod",
-    "ios-automation"
-   ],
-   "created": "2026-10-01",
-   "pushed": "2026-12-28",
-   "license": "MIT",
-   "homepage": "https://lusor.ai",
-   "src": [
-    "trending"
-   ],
-   "buzz": 8.418,
-   "first_seen": "2026-12-28",
-   "downloads": 0,
-   "score": 59.4,
-   "old": true
-  },
-  {
-   "full": "anhao/ai-pose-gallery-zh",
-   "url": "https://github.com/anhao/ai-pose-gallery-zh",
-   "desc": "Open-source AI Character Reference Workbench & ComfyUI Plugin — 4-in-1 gallery with 1,000 Original Character Sheets (3-view + outfit breakdown), Pose (Depth), Costume & Portrait + GPT Image, Gemini, Qwen, Doubao, PixAI & ComfyUI Studio (中文 / EN / ไทย)",
-   "lang": "TypeScript",
-   "stars": 12496,
-   "forks": 3199,
-   "growth": 492.0,
-   "hn_points": 0,
-   "hn_comments": 0,
-   "hn_url": "",
-   "topics": [
-    "ai-art",
-    "character-design",
-    "character-reference",
-    "character-sheet",
-    "chinese",
-    "cloudflare-pages"
-   ],
-   "created": "2026-10-27",
-   "pushed": "2026-12-24",
-   "license": "MIT",
-   "homepage": "https://ai-pose-gallery.anhao.app",
-   "src": [
-    "trending"
-   ],
-   "buzz": 8.087,
-   "first_seen": "2026-12-28",
-   "downloads": 0,
-   "score": 57.1,
-   "old": true
-  },
-  {
-   "full": "OpenBMB/VoxCPM",
-   "url": "https://github.com/OpenBMB/VoxCPM",
-   "desc": "VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning",
-   "lang": "Python",
-   "stars": 45069,
-   "forks": 5134,
-   "growth": 298.0,
-   "hn_points": 0,
-   "hn_comments": 0,
-   "hn_url": "",
-   "topics": [
-    "audio",
-    "deeplearning",
-    "minicpm",
-    "multilingual",
-    "python",
-    "pytorch"
-   ],
-   "created": "2025-09-16",
-   "pushed": "2026-11-09",
-   "license": "Apache-2.0",
-   "homepage": "https://voxcpm.com",
-   "src": [
-    "trending"
-   ],
-   "buzz": 7.844,
-   "first_seen": "2026-12-28",
-   "downloads": 0,
-   "score": 55.4,
-   "old": true
-  },
-  {
-   "full": "shanraisshan/claude-code-best-practice",
-   "url": "https://github.com/shanraisshan/claude-code-best-practice",
-   "desc": "from vibe coding to agentic engineering - practice makes claude perfect",
-   "lang": "HTML",
-   "stars": 76562,
-   "forks": 7378,
-   "growth": 236.3,
-   "hn_points": 0,
-   "hn_comments": 0,
-   "hn_url": "",
-   "topics": [
-    "agentic-ai",
-    "agentic-coding",
-    "agentic-engineering",
-    "agentic-workflow",
-    "ai",
-    "ai-agents"
-   ],
-   "created": "2025-10-31",
-   "pushed": "2026-12-28",
-   "license": "MIT",
-   "homepage": "https://linkedin.com/in/shanraisshan",
-   "src": [],
-   "buzz": 7.718,
-   "first_seen": "2026-12-28",
-   "downloads": 0,
-   "score": 54.5,
-   "old": true
-  },
-  {
-   "full": "canaone-ca/canada-one",
-   "url": "https://github.com/canaone-ca/canada-one",
-   "desc": "Explore nine mini apps for life in Canada, with English and Russian guides to transit, weather and local services.",
-   "lang": "JavaScript",
-   "stars": 1955,
-   "forks": 4,
-   "growth": 488.8,
-   "hn_points": 0,
-   "hn_comments": 0,
-   "hn_url": "",
-   "topics": [
-    "accessibility",
-    "canada",
-    "city-guide",
-    "classifieds",
-    "english-language",
-    "local-news"
-   ],
-   "created": "2026-12-24",
-   "pushed": "2026-12-28",
-   "license": "CC-BY-4.0",
-   "homepage": "https://canaone.ca/demo/",
-   "src": [
-    "új"
-   ],
-   "buzz": 7.71,
-   "first_seen": "2026-12-28",
-   "downloads": 76,
-   "score": 54.4,
-   "old": true
-  },
-  {
-   "full": "infiniflow/ragflow",
-   "url": "https://github.com/infiniflow/ragflow",
-   "desc": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
-   "lang": "Go",
-   "stars": 96137,
-   "forks": 11787,
-   "growth": 198.0,
-   "hn_points": 0,
-   "hn_comments": 0,
-   "hn_url": "",
-   "topics": [
-    "agent-harness",
-    "agent-native-database",
-    "agentic-ai",
-    "agentic-retrieval",
-    "agentic-search",
-    "ai"
-   ],
-   "created": "2023-12-12",
-   "pushed": "2026-12-28",
-   "license": "Apache-2.0",
-   "homepage": "https://ragflow.io",
-   "src": [],
-   "buzz": 7.588,
-   "first_seen": "2026-12-28",
-   "downloads": 18455,
-   "score": 53.6,
-   "old": true
-  },
-  {
-   "full": "unslothai/unsloth",
-   "url": "https://github.com/unslothai/unsloth",
-   "desc": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.",
-   "lang": "Python",
-   "stars": 85535,
-   "forks": 8034,
-   "growth": 170.8,
-   "hn_points": 0,
-   "hn_comments": 0,
-   "hn_url": "",
-   "topics": [
-    "agent",
-    "ai",
-    "chatgpt",
-    "deepseek",
-    "fine-tuning",
-    "gemma"
-   ],
-   "created": "2023-11-29",
-   "pushed": "2026-12-28",
-   "license": "Apache-2.0",
-   "homepage": "https://unsloth.ai",
-   "src": [],
-   "buzz": 7.418,
-   "first_seen": "2026-12-28",
-   "downloads": 2125258,
-   "score": 52.4,
-   "old": true
-  },
-  {
-   "full": "Companion-Inc/feynman",
-   "url": "https://github.com/Companion-Inc/feynman",
-   "desc": "The open source AI research agent.",
-   "lang": "TypeScript",
-   "stars": 10821,
-   "forks": 1146,
-   "growth": 238.0,
-   "hn_points": 0,
-   "hn_comments": 0,
-   "hn_url": "",
-   "topics": [
-    "ai-agent",
-    "arxiv",
-    "cli",
-    "literature-review",
-    "pi-coding-agent",
-    "research"
-   ],
-   "created": "2026-03-19",
-   "pushed": "2026-12-26",
-   "license": "MIT",
-   "homepage": "https://feynman.is",
-   "src": [
-    "trending"
-   ],
-   "buzz": 7.334,
-   "first_seen": "2026-12-28",
-   "downloads": 2703,
-   "score": 51.8,
-   "old": true
-  },
-  {
-   "full": "andrewtdiz/anime-pilot",
-   "url": "https://github.com/andrewtdiz/anime-pilot",
-   "desc": "An anime character built from code in Clay Engine",
-   "lang": "TypeScript",
-   "stars": 769,
-   "forks": 86,
-   "growth": 384.5,
-   "hn_points": 0,
-   "hn_comments": 0,
-   "hn_url": "",
-   "topics": [],
-   "created": "2026-12-26",
-   "pushed": "2026-12-26",
-   "license": "MIT",
-   "homepage": "",
-   "src": [
-    "új"
-   ],
-   "buzz": 7.284,
-   "first_seen": "2026-12-28",
-   "downloads": 0,
-   "score": 51.4,
-   "old": true
-  },
-  {
-   "full": "iptv-org/iptv",
-   "url": "https://github.com/iptv-org/iptv",
-   "desc": "Collection of publicly available IPTV channels from all over the world",
-   "lang": "TypeScript",
-   "stars": 147846,
-   "forks": 8825,
-   "growth": 126.0,
-   "hn_points": 0,
-   "hn_comments": 0,
-   "hn_url": "",
-   "topics": [
-    "iptv",
-    "m3u",
-    "playlist",
-    "streams",
-    "tv"
-   ],
-   "created": "2018-11-14",
-   "pushed": "2026-12-28",
-   "license": "Unlicense",
-   "homepage": "https://iptv-org.github.io",
-   "src": [
-    "trending"
-   ],
-   "buzz": 7.225,
-   "first_seen": "2026-12-28",
-   "downloads": 0,
-   "score": 51.0,
-   "old": true
-  },
-  {
-   "full": "milind-soni/OpenMausBot",
-   "url": "https://github.com/milind-soni/OpenMausBot",
-   "desc": "Open-source Grok Bot alternative with a virtual machine that bots can use",
-   "lang": "TypeScript",
-   "stars": 33457,
-   "forks": 4856,
-   "growth": 158.9,
-   "hn_points": 0,
-   "hn_comments": 0,
-   "hn_url": "",
-   "topics": [
-    "ai-agents",
-    "claude-code",
-    "codex",
-    "computer-use",
-    "docker",
-    "electron"
-   ],
-   "created": "2026-08-11",
-   "pushed": "2026-12-28",
-   "license": "Apache-2.0",
-   "homepage": "https://www.mausbot.com/",
-   "src": [],
-   "buzz": 7.158,
-   "first_seen": "2026-12-28",
-   "downloads": 775315,
-   "score": 50.5,
-   "old": true
-  },
-  {
-   "full": "Ping-2o/lara-f2",
-   "url": "https://github.com/Ping-2o/lara-f2",
-   "desc": "lara customization toolbox ported to the ANE kernel R/W exploit.",
-   "lang": "Objective-C",
-   "stars": 618,
-   "forks": 96,
-   "growth": 309.0,
-   "hn_points": 0,
-   "hn_comments": 0,
-   "hn_url": "",
-   "topics": [],
-   "created": "2026-12-26",
-   "pushed": "2026-12-28",
-   "license": "AGPL-3.0",
-   "homepage": "",
-   "src": [
-    "új"
-   ],
-   "buzz": 7.022,
-   "first_seen": "2026-12-28",
-   "downloads": 7303,
-   "score": 49.6,
-   "old": true
-  },
-  {
-   "full": "bytedance/deer-flow",
-   "url": "https://github.com/bytedance/deer-flow",
-   "desc": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.",
-   "lang": "Python",
-   "stars": 86933,
-   "forks": 12440,
-   "growth": 110.0,
-   "hn_points": 0,
-   "hn_comments": 0,
-   "hn_url": "",
-   "topics": [
-    "agent",
-    "agentic",
-    "agentic-framework",
-    "agentic-workflow",
-    "ai",
-    "ai-agents"
-   ],
-   "created": "2025-05-07",
-   "pushed": "2026-12-28",
-   "license": "MIT",
-   "homepage": "https://deerflow.tech",
-   "src": [],
-   "buzz": 6.984,
-   "first_seen": "2026-12-28",
-   "downloads": 0,
-   "score": 49.3,
-   "old": true
-  },
-  {
-   "full": "SimplifyJobs/Summer2027-Internships",
-   "url": "https://github.com/SimplifyJobs/Summer2027-Internships",
-   "desc": "Summer 2027 software engineering, data science, AI, quant, product management, and hardware internship postings. Updated daily by Simplify and Pitt CSC.",
-   "lang": "Python",
-   "stars": 48878,
-   "forks": 3274,
-   "growth": 114.0,
-   "hn_points": 0,
-   "hn_comments": 0,
-   "hn_url": "",
-   "topics": [
-    "data-science",
-    "fall-2026",
-    "github",
-    "internship",
-    "internships",
-    "interview-preparation"
-   ],
-   "created": "2020-05-23",
-   "pushed": "2026-12-28",
-   "license": "",
-   "homepage": "https://swelist.com/",
-   "src": [
-    "trending"
-   ],
-   "buzz": 6.904,
-   "first_seen": "2026-12-28",
-   "downloads": 0,
-   "score": 48.7,
-   "old": true
-  },
-  {
-   "full": "AgentlyLabs/OpenFactory",
-   "url": "https://github.com/AgentlyLabs/OpenFactory",
-   "desc": "The open standard for AI factories, running on the AI plans you already pay for. Connect Claude Code, Codex, Grok and more in one terminal: one AI builds, another reviews, and you make the decisions.",
-   "lang": "JavaScript",
-   "stars": 807,
-   "forks": 96,
-   "growth": 201.8,
-   "hn_points": 0,
-   "hn_comments": 0,
-   "hn_url": "",
-   "topics": [
-    "agents-md",
-    "claude-code",
-    "codex",
-    "coding-agents",
-    "software-factory"
-   ],
-   "created": "2026-12-24",
-   "pushed": "2026-12-28",
-   "license": "MIT",
-   "homepage": "https://openfactory.agently.dev",
-   "src": [
-    "új"
-   ],
-   "buzz": 6.651,
-   "first_seen": "2026-12-28",
-   "downloads": 0,
-   "score": 47.0,
-   "old": true
-  },
-  {
-   "full": "samyin999/busy-clawd",
-   "url": "https://github.com/samyin999/busy-clawd",
-   "desc": "A small Clawd on Claude Code's message box who acts out what Claude is doing",
-   "lang": "TypeScript",
-   "stars": 610,
-   "forks": 49,
-   "growth": 203.3,
-   "hn_points": 0,
-   "hn_comments": 0,
-   "hn_url": "",
-   "topics": [],
-   "created": "2026-12-25",
-   "pushed": "2026-12-28",
-   "license": "MIT",
-   "homepage": "",
-   "src": [
-    "új"
-   ],
-   "buzz": 6.603,
-   "first_seen": "2026-12-28",
-   "downloads": 0,
-   "score": 46.6,
-   "old": true
-  },
-  {
-   "full": "DenisSergeevitch/ex-ussr-kinship-research",
-   "url": "https://github.com/DenisSergeevitch/ex-ussr-kinship-research",
-   "desc": "Evidence-first genealogy skill for AI agents (Codex, Claude Code): church books, civil, military, deportation and repression records across the former USSR. Replies in your language.",
-   "lang": "Python",
-   "stars": 3690,
-   "forks": 388,
-   "growth": 129.0,
-   "hn_points": 0,
-   "hn_comments": 0,
-   "hn_url": "",
-   "topics": [
-    "agent-skills",
-    "archives",
-    "claude-code",
-    "codex",
-    "family-history",
-    "familysearch"
-   ],
-   "created": "2026-10-25",
-   "pushed": "2026-12-27",
-   "license": "MIT",
-   "homepage": "",
-   "src": [
-    "trending"
-   ],
-   "buzz": 6.51,
-   "first_seen": "2026-12-28",
-   "downloads": 0,
-   "score": 46.0,
-   "old": true
-  },
-  {
-   "full": "Bennettxai/FounderOS",
-   "url": "https://github.com/Bennettxai/FounderOS",
-   "desc": "An open-source, single-operator business command center: run a one-person operated company as AI-assisted departments (comms, funnel, social, finances, agents, and a knowledge graph) from one live dashboard.",
-   "lang": "TypeScript",
-   "stars": 2639,
-   "forks": 614,
-   "growth": 135.0,
-   "hn_points": 0,
-   "hn_comments": 0,
-   "hn_url": "",
-   "topics": [
-    "ai-agents",
-    "dashboard",
-    "founder-os",
-    "nextjs",
-    "open-source",
-    "operator-os"
-   ],
-   "created": "2026-07-07",
-   "pushed": "2026-12-28",
-   "license": "Apache-2.0",
-   "homepage": "https://founderos.sh",
-   "src": [
-    "trending"
-   ],
-   "buzz": 6.488,
-   "first_seen": "2026-12-28",
-   "downloads": 0,
-   "score": 45.8,
-   "old": true
-  },
-  {
-   "full": "geliatikah/robrun",
-   "url": "https://github.com/geliatikah/robrun",
-   "desc": "Powerful, free utility designed for enhancing your experience across popular titles on multiple platforms.",
-   "lang": "CSS",
-   "stars": 841,
-   "forks": 4,
-   "growth": 168.2,
-   "hn_points": 0,
-   "hn_comments": 0,
-   "hn_url": "",
-   "topics": [
-    "rob-run-cheat-overlay"
-   ],
-   "created": "2026-12-23",
-   "pushed": "2026-12-28",
-   "license": "",
-   "homepage": "",
-   "src": [
-    "új"
-   ],
-   "buzz": 6.478,
-   "first_seen": "2026-12-28",
-   "downloads": 0,
-   "score": 45.7,
-   "old": true
-  },
-  {
-   "full": "Het-Bhavsar/loop0",
-   "url": "https://github.com/Het-Bhavsar/loop0",
-   "desc": "An open wrist band with no screen: pulse light, ECG, motion and skin temperature, with your raw data. Boards, case, firmware and SDK.",
-   "lang": "Dart",
-   "stars": 693,
-   "forks": 123,
-   "growth": 173.2,
-   "hn_points": 0,
-   "hn_comments": 0,
-   "hn_url": "",
-   "topics": [
-    "easyeda",
-    "ecg",
-    "health-data",
-    "heart-rate-variability",
-    "open-source-hardware",
-    "ppg"
-   ],
-   "created": "2026-12-24",
-   "pushed": "2026-12-28",
-   "license": "CERN-OHL-S-2.0",
-   "homepage": "",
-   "src": [
-    "új"
-   ],
-   "buzz": 6.469,
-   "first_seen": "2026-12-28",
-   "downloads": 0,
-   "score": 45.7,
-   "old": true
-  },
-  {
-   "full": "devzeroo/PacketTriage",
-   "url": "https://github.com/devzeroo/PacketTriage",
-   "desc": "See what is wrong with your network, from a PCAP. More than 300 signatures for troubleshooting and DFIR, root cause, investigation graph, world map of the traffic, asset inventory, incident timeline, topology and before/after comparison. Runs entirely in your browser.",
-   "lang": "JavaScript",
-   "stars": 767,
-   "forks": 8,
-   "growth": 153.4,
-   "hn_points": 0,
-   "hn_comments": 0,
-   "hn_url": "",
-   "topics": [
-    "dfir",
-    "dfir-platform",
-    "dfir-tools",
-    "network-analysis",
-    "networking",
-    "timeline-analysis"
-   ],
-   "created": "2026-12-23",
-   "pushed": "2026-12-28",
-   "license": "AGPL-3.0",
-   "homepage": "https://packettriage.com",
-   "src": [
-    "új"
-   ],
-   "buzz": 6.368,
-   "first_seen": "2026-12-28",
-   "downloads": 128,
-   "score": 45.0,
    "old": true
   }
  ]
